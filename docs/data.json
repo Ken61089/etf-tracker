@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 02:23",
+  "generated_at": "2026-11-30 18:32",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -184,24 +184,24 @@
     ],
     "diverge": [
       {
-        "ticker": "6274",
-        "name": "台燿",
+        "ticker": "6515",
+        "name": "穎崴",
         "buyers": [
           {
-            "etfid": "00996A",
-            "fund_name": "主動兆豐台灣豐收",
-            "delta": 10000,
+            "etfid": "00403A",
+            "fund_name": "主動統一升級50",
+            "delta": 40000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "sellers": [
           {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": -30000,
+            "etfid": "00992A",
+            "fund_name": "主動群益科技創新",
+            "delta": -19000,
             "is_new": false,
-            "is_removed": false
+            "is_removed": true
           }
         ],
         "buy_count": 1,
@@ -232,24 +232,24 @@
         "sell_count": 1
       },
       {
-        "ticker": "6515",
-        "name": "穎崴",
+        "ticker": "6274",
+        "name": "台燿",
         "buyers": [
           {
-            "etfid": "00403A",
-            "fund_name": "主動統一升級50",
-            "delta": 40000,
+            "etfid": "00996A",
+            "fund_name": "主動兆豐台灣豐收",
+            "delta": 10000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "sellers": [
           {
-            "etfid": "00992A",
-            "fund_name": "主動群益科技創新",
-            "delta": -19000,
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": -30000,
             "is_new": false,
-            "is_removed": true
+            "is_removed": false
           }
         ],
         "buy_count": 1,
@@ -214062,1171 +214062,908 @@
     }
   ],
   "trust": {
-    "data_date": "2026-11-27",
+    "data_date": "2026-11-30",
     "twse": {
       "buy": [
         {
           "ticker": "2890",
           "name": "永豐金",
-          "lots": 35386,
-          "close": 35.05,
-          "chg": "-0.5",
+          "lots": 38898,
+          "close": 35.2,
+          "chg": "0.15",
           "rank": 1,
-          "etfs": []
-        },
-        {
-          "ticker": "2892",
-          "name": "第一金",
-          "lots": 32550,
-          "close": 35.7,
-          "chg": "-0.95",
-          "rank": 2,
-          "etfs": []
-        },
-        {
-          "ticker": "2412",
-          "name": "中華電",
-          "lots": 22766,
-          "close": 165.5,
-          "chg": "-1",
-          "rank": 3,
           "etfs": []
         },
         {
           "ticker": "2886",
           "name": "兆豐金",
-          "lots": 21203,
-          "close": 47.05,
-          "chg": "-1.2",
+          "lots": 38238,
+          "close": 47.9,
+          "chg": "0.85",
+          "rank": 2,
+          "etfs": []
+        },
+        {
+          "ticker": "2892",
+          "name": "第一金",
+          "lots": 36880,
+          "close": 35.75,
+          "chg": "0.05",
+          "rank": 3,
+          "etfs": []
+        },
+        {
+          "ticker": "2412",
+          "name": "中華電",
+          "lots": 21111,
+          "close": 165.0,
+          "chg": "-0.5",
           "rank": 4,
           "etfs": []
         },
         {
           "ticker": "2303",
           "name": "聯電",
-          "lots": 18670,
-          "close": 87.5,
-          "chg": "-1.3",
+          "lots": 19266,
+          "close": 91.6,
+          "chg": "4.1",
           "rank": 5,
           "etfs": []
         },
         {
           "ticker": "2618",
           "name": "長榮航",
-          "lots": 10074,
-          "close": 45.45,
-          "chg": "-0.6",
+          "lots": 11869,
+          "close": 49.95,
+          "chg": "4.5",
           "rank": 6,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": 3000000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
-          "ticker": "2883",
-          "name": "凱基金",
-          "lots": 9339,
-          "close": 29.95,
-          "chg": "-1.15",
+          "ticker": "2301",
+          "name": "光寶科",
+          "lots": 7647,
+          "close": 210.5,
+          "chg": "15",
           "rank": 7,
           "etfs": []
         },
         {
           "ticker": "1216",
           "name": "統一",
-          "lots": 7541,
-          "close": 77.9,
-          "chg": "-0.6",
+          "lots": 7031,
+          "close": 77.6,
+          "chg": "-0.3",
           "rank": 8,
           "etfs": []
         },
         {
-          "ticker": "2105",
-          "name": "正新",
-          "lots": 7334,
-          "close": 29.35,
-          "chg": "0.85",
-          "rank": 9,
-          "etfs": []
-        },
-        {
-          "ticker": "1102",
-          "name": "亞泥",
-          "lots": 5684,
-          "close": 33.2,
-          "chg": "0.15",
-          "rank": 10,
-          "etfs": []
-        },
-        {
-          "ticker": "1402",
-          "name": "遠東新",
-          "lots": 4832,
-          "close": 26.35,
-          "chg": "-0.1",
-          "rank": 11,
-          "etfs": []
-        },
-        {
-          "ticker": "2385",
-          "name": "群光",
-          "lots": 3622,
-          "close": 101.0,
-          "chg": "9",
-          "rank": 12,
-          "etfs": []
-        },
-        {
-          "ticker": "3702",
-          "name": "大聯大",
-          "lots": 3385,
-          "close": 78.7,
-          "chg": "0.4",
-          "rank": 13,
-          "etfs": []
-        },
-        {
-          "ticker": "2301",
-          "name": "光寶科",
-          "lots": 3315,
-          "close": 195.5,
-          "chg": "-3",
-          "rank": 14,
-          "etfs": []
-        },
-        {
-          "ticker": "2885",
-          "name": "元大金",
-          "lots": 3154,
-          "close": 63.2,
-          "chg": "-0.6",
-          "rank": 15,
-          "etfs": []
-        },
-        {
-          "ticker": "2344",
-          "name": "華邦電",
-          "lots": 3015,
-          "close": 104.0,
-          "chg": "0.5",
-          "rank": 16,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 2935000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "3036",
-          "name": "文曄",
-          "lots": 2755,
-          "close": 173.0,
-          "chg": "4.5",
-          "rank": 17,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 1095000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
           "ticker": "2610",
           "name": "華航",
-          "lots": 2600,
-          "close": 21.6,
-          "chg": "-0.2",
-          "rank": 18,
-          "etfs": []
-        },
-        {
-          "ticker": "2313",
-          "name": "華通",
-          "lots": 2423,
-          "close": 184.5,
-          "chg": "16.5",
-          "rank": 19,
-          "etfs": []
-        },
-        {
-          "ticker": "2451",
-          "name": "創見",
-          "lots": 2195,
-          "close": 239.0,
-          "chg": "2",
-          "rank": 20,
+          "lots": 6411,
+          "close": 22.85,
+          "chg": "1.25",
+          "rank": 9,
           "etfs": []
         },
         {
           "ticker": "0050",
           "name": "元大台灣50",
-          "lots": 2150,
-          "close": 92.4,
-          "chg": "-0.45",
-          "rank": 21,
+          "lots": 5617,
+          "close": 96.9,
+          "chg": "4.5",
+          "rank": 10,
+          "etfs": []
+        },
+        {
+          "ticker": "1101",
+          "name": "台泥",
+          "lots": 5029,
+          "close": 25.55,
+          "chg": "0.5",
+          "rank": 11,
+          "etfs": []
+        },
+        {
+          "ticker": "3711",
+          "name": "日月光投控",
+          "lots": 4547,
+          "close": 563.0,
+          "chg": "49",
+          "rank": 12,
+          "etfs": []
+        },
+        {
+          "ticker": "6285",
+          "name": "啟碁",
+          "lots": 3687,
+          "close": 216.0,
+          "chg": "15",
+          "rank": 13,
+          "etfs": []
+        },
+        {
+          "ticker": "2347",
+          "name": "聯強",
+          "lots": 3353,
+          "close": 73.7,
+          "chg": "1.1",
+          "rank": 14,
+          "etfs": []
+        },
+        {
+          "ticker": "2313",
+          "name": "華通",
+          "lots": 2884,
+          "close": 202.5,
+          "chg": "18",
+          "rank": 15,
+          "etfs": []
+        },
+        {
+          "ticker": "0056",
+          "name": "元大高股息",
+          "lots": 2426,
+          "close": 48.19,
+          "chg": "1.22",
+          "rank": 16,
+          "etfs": []
+        },
+        {
+          "ticker": "6278",
+          "name": "台表科",
+          "lots": 2145,
+          "close": 184.0,
+          "chg": "16.5",
+          "rank": 17,
+          "etfs": []
+        },
+        {
+          "ticker": "1303",
+          "name": "南亞",
+          "lots": 1705,
+          "close": 259.0,
+          "chg": "18",
+          "rank": 18,
           "etfs": []
         },
         {
           "ticker": "3045",
           "name": "台灣大",
-          "lots": 2139,
-          "close": 123.5,
-          "chg": "-1",
+          "lots": 1666,
+          "close": 124.5,
+          "chg": "1",
+          "rank": 19,
+          "etfs": []
+        },
+        {
+          "ticker": "2345",
+          "name": "智邦",
+          "lots": 1362,
+          "close": 1620.0,
+          "chg": "65",
+          "rank": 20,
+          "etfs": []
+        },
+        {
+          "ticker": "2330",
+          "name": "台積電",
+          "lots": 1241,
+          "close": 2280.0,
+          "chg": "100",
+          "rank": 21,
+          "etfs": []
+        },
+        {
+          "ticker": "3481",
+          "name": "群創",
+          "lots": 1226,
+          "close": 35.45,
+          "chg": "2.9",
           "rank": 22,
           "etfs": []
         },
         {
           "ticker": "2316",
           "name": "楠梓電",
-          "lots": 1927,
-          "close": 122.5,
-          "chg": "11",
+          "lots": 1050,
+          "close": 128.5,
+          "chg": "6",
           "rank": 23,
-          "etfs": [
-            {
-              "fund_name": "主動群益台灣強棒",
-              "delta": 1032000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
-          "ticker": "2606",
-          "name": "裕民",
-          "lots": 1859,
-          "close": 66.5,
-          "chg": "-1.7",
+          "ticker": "00981A",
+          "name": "主動統一台股增長",
+          "lots": 800,
+          "close": 23.04,
+          "chg": "1.46",
           "rank": 24,
           "etfs": []
         },
         {
-          "ticker": "2609",
-          "name": "陽明",
-          "lots": 1473,
-          "close": 55.4,
-          "chg": "-0.9",
+          "ticker": "2451",
+          "name": "創見",
+          "lots": 781,
+          "close": 247.0,
+          "chg": "8",
           "rank": 25,
           "etfs": []
         },
         {
-          "ticker": "4938",
-          "name": "和碩",
-          "lots": 1412,
-          "close": 84.4,
-          "chg": "-0.7",
+          "ticker": "3033",
+          "name": "威健",
+          "lots": 712,
+          "close": 35.9,
+          "chg": "1.1",
           "rank": 26,
           "etfs": []
         },
         {
-          "ticker": "4958",
-          "name": "臻鼎-KY",
-          "lots": 1402,
-          "close": 346.5,
-          "chg": "-9",
+          "ticker": "3665",
+          "name": "貿聯-KY",
+          "lots": 672,
+          "close": 1825.0,
+          "chg": "145",
           "rank": 27,
-          "etfs": [
-            {
-              "fund_name": "主動群益科技創新",
-              "delta": -359000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "6285",
-          "name": "啟碁",
-          "lots": 1307,
-          "close": 201.0,
-          "chg": "8",
-          "rank": 28,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 544000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": 75000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "2855",
-          "name": "統一證",
-          "lots": 1280,
-          "close": 44.4,
-          "chg": "-0.85",
-          "rank": 29,
           "etfs": []
         },
         {
-          "ticker": "2408",
-          "name": "南亞科",
-          "lots": 1253,
-          "close": 308.0,
-          "chg": "2",
-          "rank": 30,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 1090000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "1560",
-          "name": "中砂",
-          "lots": 1049,
-          "close": 655.0,
-          "chg": "16",
-          "rank": 31,
-          "etfs": [
-            {
-              "fund_name": "主動群益科技創新",
-              "delta": 590000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": 17000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動兆豐台灣豐收",
-              "delta": 13000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "2330",
-          "name": "台積電",
-          "lots": 912,
-          "close": 2180.0,
-          "chg": "35",
-          "rank": 32,
-          "etfs": [
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": 100000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": 6000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "3037",
-          "name": "欣興",
-          "lots": 859,
-          "close": 646.0,
-          "chg": "3",
-          "rank": 33,
-          "etfs": [
-            {
-              "fund_name": "主動凱基台灣",
-              "delta": 60000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": -20000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "2345",
-          "name": "智邦",
-          "lots": 849,
-          "close": 1555.0,
-          "chg": "-65",
-          "rank": 34,
+          "ticker": "2454",
+          "name": "聯發科",
+          "lots": 653,
+          "close": 3995.0,
+          "chg": "315",
+          "rank": 28,
           "etfs": []
         },
         {
           "ticker": "3017",
           "name": "奇鋐",
-          "lots": 830,
-          "close": 2805.0,
-          "chg": "10",
-          "rank": 35,
-          "etfs": [
-            {
-              "fund_name": "主動統一升級50",
-              "delta": 80000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動凱基台灣",
-              "delta": 14000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動永豐科技趨勢",
-              "delta": 9000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "lots": 636,
+          "close": 3020.0,
+          "chg": "215",
+          "rank": 29,
+          "etfs": []
         },
         {
-          "ticker": "2356",
-          "name": "英業達",
-          "lots": 826,
-          "close": 41.9,
-          "chg": "0",
-          "rank": 36,
+          "ticker": "4958",
+          "name": "臻鼎-KY",
+          "lots": 625,
+          "close": 381.0,
+          "chg": "34.5",
+          "rank": 30,
+          "etfs": []
+        },
+        {
+          "ticker": "1560",
+          "name": "中砂",
+          "lots": 555,
+          "close": 720.0,
+          "chg": "65",
+          "rank": 31,
+          "etfs": []
+        },
+        {
+          "ticker": "00991A",
+          "name": "主動復華未來50",
+          "lots": 550,
+          "close": 13.25,
+          "chg": "0.93",
+          "rank": 32,
+          "etfs": []
+        },
+        {
+          "ticker": "4938",
+          "name": "和碩",
+          "lots": 505,
+          "close": 85.6,
+          "chg": "1.2",
+          "rank": 33,
+          "etfs": []
+        },
+        {
+          "ticker": "2383",
+          "name": "台光電",
+          "lots": 492,
+          "close": 3965.0,
+          "chg": "360",
+          "rank": 34,
+          "etfs": []
+        },
+        {
+          "ticker": "3037",
+          "name": "欣興",
+          "lots": 479,
+          "close": 710.0,
+          "chg": "64",
+          "rank": 35,
           "etfs": []
         },
         {
           "ticker": "00935",
           "name": "野村臺灣新科技50",
-          "lots": 771,
-          "close": 44.8,
-          "chg": "-0.32",
-          "rank": 37,
-          "etfs": []
-        },
-        {
-          "ticker": "3711",
-          "name": "日月光投控",
-          "lots": 666,
-          "close": 514.0,
-          "chg": "3",
-          "rank": 38,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 506000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動凱基台灣",
-              "delta": 50000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "3665",
-          "name": "貿聯-KY",
-          "lots": 652,
-          "close": 1680.0,
-          "chg": "-110",
-          "rank": 39,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": 134000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "8926",
-          "name": "台汽電",
-          "lots": 634,
-          "close": 44.9,
-          "chg": "0.4",
-          "rank": 40,
+          "lots": 471,
+          "close": 47.61,
+          "chg": "2.81",
+          "rank": 36,
           "etfs": []
         },
         {
           "ticker": "2368",
           "name": "金像電",
-          "lots": 551,
-          "close": 929.0,
-          "chg": "-66",
-          "rank": 41,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": 100000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "1303",
-          "name": "南亞",
-          "lots": 527,
-          "close": 241.0,
-          "chg": "-3",
-          "rank": 42,
-          "etfs": [
-            {
-              "fund_name": "主動凱基台灣",
-              "delta": 100000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "1519",
-          "name": "華城",
-          "lots": 512,
-          "close": 484.0,
-          "chg": "8",
-          "rank": 43,
-          "etfs": [
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": 500000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "2395",
-          "name": "研華",
-          "lots": 496,
-          "close": 601.0,
-          "chg": "12",
-          "rank": 44,
+          "lots": 456,
+          "close": 1020.0,
+          "chg": "91",
+          "rank": 37,
           "etfs": []
         },
         {
-          "ticker": "00713",
-          "name": "元大台灣高息低波",
-          "lots": 484,
-          "close": 59.75,
-          "chg": "-0.25",
-          "rank": 45,
-          "etfs": []
-        },
-        {
-          "ticker": "2474",
-          "name": "可成",
-          "lots": 464,
-          "close": 199.5,
-          "chg": "1.5",
-          "rank": 46,
+          "ticker": "6669",
+          "name": "緯穎",
+          "lots": 444,
+          "close": 1735.0,
+          "chg": "65",
+          "rank": 38,
           "etfs": []
         },
         {
           "ticker": "3596",
           "name": "智易",
-          "lots": 440,
-          "close": 137.0,
-          "chg": "1.5",
+          "lots": 441,
+          "close": 140.0,
+          "chg": "3",
+          "rank": 39,
+          "etfs": []
+        },
+        {
+          "ticker": "2455",
+          "name": "全新",
+          "lots": 436,
+          "close": 315.5,
+          "chg": "28.5",
+          "rank": 40,
+          "etfs": []
+        },
+        {
+          "ticker": "4915",
+          "name": "致伸",
+          "lots": 424,
+          "close": 44.8,
+          "chg": "1.15",
+          "rank": 41,
+          "etfs": []
+        },
+        {
+          "ticker": "009827",
+          "name": "玉山未來全球算力",
+          "lots": 400,
+          "close": 9.06,
+          "chg": "0.11",
+          "rank": 42,
+          "etfs": []
+        },
+        {
+          "ticker": "6271",
+          "name": "同欣電",
+          "lots": 393,
+          "close": 204.0,
+          "chg": "18.5",
+          "rank": 43,
+          "etfs": []
+        },
+        {
+          "ticker": "6505",
+          "name": "台塑化",
+          "lots": 335,
+          "close": 90.1,
+          "chg": "3.8",
+          "rank": 44,
+          "etfs": []
+        },
+        {
+          "ticker": "2492",
+          "name": "華新科",
+          "lots": 325,
+          "close": 229.0,
+          "chg": "20.5",
+          "rank": 45,
+          "etfs": []
+        },
+        {
+          "ticker": "6442",
+          "name": "光聖",
+          "lots": 307,
+          "close": 1040.0,
+          "chg": "94",
+          "rank": 46,
+          "etfs": []
+        },
+        {
+          "ticker": "2855",
+          "name": "統一證",
+          "lots": 300,
+          "close": 46.75,
+          "chg": "2.35",
           "rank": 47,
           "etfs": []
         },
         {
           "ticker": "2027",
           "name": "大成鋼",
-          "lots": 361,
-          "close": 43.95,
-          "chg": "-0.05",
+          "lots": 286,
+          "close": 45.0,
+          "chg": "1.05",
           "rank": 48,
           "etfs": []
         },
         {
-          "ticker": "6669",
-          "name": "緯穎",
-          "lots": 358,
-          "close": 1670.0,
-          "chg": "100",
+          "ticker": "2439",
+          "name": "美律",
+          "lots": 271,
+          "close": 62.7,
+          "chg": "0.7",
           "rank": 49,
           "etfs": []
         },
         {
-          "ticker": "2317",
-          "name": "鴻海",
-          "lots": 275,
-          "close": 219.0,
-          "chg": "2.5",
+          "ticker": "00646",
+          "name": "元大S＆P500",
+          "lots": 270,
+          "close": 76.3,
+          "chg": "0.4",
           "rank": 50,
           "etfs": []
         }
       ],
       "sell": [
         {
+          "ticker": "2891",
+          "name": "中信金",
+          "lots": -25157,
+          "close": 68.8,
+          "chg": "-0.1",
+          "rank": 1,
+          "etfs": []
+        },
+        {
           "ticker": "2882",
           "name": "國泰金",
-          "lots": -20933,
-          "close": 102.0,
-          "chg": "-2.5",
-          "rank": 1,
+          "lots": -24671,
+          "close": 104.5,
+          "chg": "2.5",
+          "rank": 2,
           "etfs": []
         },
         {
           "ticker": "2887",
           "name": "台新新光金",
-          "lots": -18579,
-          "close": 34.7,
-          "chg": "-0.6",
-          "rank": 2,
+          "lots": -21315,
+          "close": 34.8,
+          "chg": "0.1",
+          "rank": 3,
           "etfs": []
         },
         {
           "ticker": "2603",
           "name": "長榮",
-          "lots": -15513,
-          "close": 249.0,
-          "chg": "-5",
-          "rank": 3,
-          "etfs": []
-        },
-        {
-          "ticker": "5876",
-          "name": "上海商銀",
-          "lots": -15065,
-          "close": 49.8,
-          "chg": "0.05",
+          "lots": -20319,
+          "close": 254.5,
+          "chg": "5.5",
           "rank": 4,
-          "etfs": []
-        },
-        {
-          "ticker": "2891",
-          "name": "中信金",
-          "lots": -14892,
-          "close": 68.9,
-          "chg": "0",
-          "rank": 5,
           "etfs": []
         },
         {
           "ticker": "2880",
           "name": "華南金",
-          "lots": -11257,
-          "close": 42.15,
-          "chg": "-2.05",
-          "rank": 6,
+          "lots": -13386,
+          "close": 45.3,
+          "chg": "3.15",
+          "rank": 5,
           "etfs": []
         },
         {
           "ticker": "5871",
           "name": "中租-KY",
-          "lots": -10731,
-          "close": 99.7,
-          "chg": "-1.3",
+          "lots": -13317,
+          "close": 98.5,
+          "chg": "-1.2",
+          "rank": 6,
+          "etfs": []
+        },
+        {
+          "ticker": "2881",
+          "name": "富邦金",
+          "lots": -8196,
+          "close": 141.0,
+          "chg": "1",
           "rank": 7,
           "etfs": []
         },
         {
-          "ticker": "2884",
-          "name": "玉山金",
-          "lots": -10425,
-          "close": 40.5,
+          "ticker": "2356",
+          "name": "英業達",
+          "lots": -6874,
+          "close": 42.4,
           "chg": "0.5",
           "rank": 8,
           "etfs": []
         },
         {
-          "ticker": "2633",
-          "name": "台灣高鐵",
-          "lots": -10130,
-          "close": 25.95,
-          "chg": "0.5",
+          "ticker": "5876",
+          "name": "上海商銀",
+          "lots": -6554,
+          "close": 53.1,
+          "chg": "3.3",
           "rank": 9,
           "etfs": []
         },
         {
-          "ticker": "9904",
-          "name": "寶成",
-          "lots": -5455,
-          "close": 25.1,
-          "chg": "0.25",
+          "ticker": "2885",
+          "name": "元大金",
+          "lots": -3070,
+          "close": 64.2,
+          "chg": "1",
           "rank": 10,
           "etfs": []
         },
         {
-          "ticker": "2353",
-          "name": "宏碁",
-          "lots": -4728,
-          "close": 27.65,
-          "chg": "-0.05",
+          "ticker": "1802",
+          "name": "台玻",
+          "lots": -2707,
+          "close": 62.0,
+          "chg": "5.6",
           "rank": 11,
           "etfs": []
         },
         {
           "ticker": "8046",
           "name": "南電",
-          "lots": -3463,
-          "close": 713.0,
-          "chg": "-18",
+          "lots": -2398,
+          "close": 747.0,
+          "chg": "34",
           "rank": 12,
-          "etfs": [
-            {
-              "fund_name": "主動統一台股增長",
-              "delta": -2467000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": -24000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": -20000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
-          "ticker": "2542",
-          "name": "興富發",
-          "lots": -3228,
-          "close": 37.35,
-          "chg": "0",
+          "ticker": "8150",
+          "name": "南茂",
+          "lots": -2030,
+          "close": 73.6,
+          "chg": "5",
           "rank": 13,
           "etfs": []
         },
         {
-          "ticker": "3026",
-          "name": "禾伸堂",
-          "lots": -2798,
-          "close": 353.0,
-          "chg": "-11",
+          "ticker": "2344",
+          "name": "華邦電",
+          "lots": -1902,
+          "close": 114.0,
+          "chg": "10",
           "rank": 14,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": -500000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
-          "ticker": "2881",
-          "name": "富邦金",
-          "lots": -2535,
-          "close": 140.0,
-          "chg": "1.5",
+          "ticker": "1301",
+          "name": "台塑",
+          "lots": -1850,
+          "close": 62.5,
+          "chg": "2.4",
           "rank": 15,
           "etfs": []
         },
         {
-          "ticker": "2347",
-          "name": "聯強",
-          "lots": -2450,
-          "close": 72.6,
-          "chg": "0",
+          "ticker": "3036",
+          "name": "文曄",
+          "lots": -1842,
+          "close": 174.5,
+          "chg": "1.5",
           "rank": 16,
           "etfs": []
         },
         {
-          "ticker": "9910",
-          "name": "豐泰",
-          "lots": -2295,
-          "close": 55.4,
-          "chg": "0.4",
+          "ticker": "2408",
+          "name": "南亞科",
+          "lots": -1465,
+          "close": 338.5,
+          "chg": "30.5",
           "rank": 17,
-          "etfs": []
-        },
-        {
-          "ticker": "2357",
-          "name": "華碩",
-          "lots": -1775,
-          "close": 799.0,
-          "chg": "0",
-          "rank": 18,
-          "etfs": []
-        },
-        {
-          "ticker": "3231",
-          "name": "緯創",
-          "lots": -1517,
-          "close": 162.0,
-          "chg": "-5",
-          "rank": 19,
-          "etfs": [
-            {
-              "fund_name": "主動凱基台灣",
-              "delta": 500000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "2912",
-          "name": "統一超",
-          "lots": -1096,
-          "close": 207.5,
-          "chg": "0",
-          "rank": 20,
-          "etfs": []
-        },
-        {
-          "ticker": "2382",
-          "name": "廣達",
-          "lots": -878,
-          "close": 278.0,
-          "chg": "-3",
-          "rank": 21,
-          "etfs": []
-        },
-        {
-          "ticker": "2327",
-          "name": "國巨*",
-          "lots": -750,
-          "close": 344.0,
-          "chg": "4.5",
-          "rank": 22,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": -300000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
-        },
-        {
-          "ticker": "009828",
-          "name": "中信台日韓PCB",
-          "lots": -730,
-          "close": 6.7,
-          "chg": "-0.03",
-          "rank": 23,
-          "etfs": []
-        },
-        {
-          "ticker": "2351",
-          "name": "順德",
-          "lots": -721,
-          "close": 113.0,
-          "chg": "-3.5",
-          "rank": 24,
-          "etfs": [
-            {
-              "fund_name": "主動群益台灣強棒",
-              "delta": -40000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "2379",
-          "name": "瑞昱",
-          "lots": -717,
-          "close": 755.0,
-          "chg": "25",
-          "rank": 25,
-          "etfs": []
-        },
-        {
-          "ticker": "3034",
-          "name": "聯詠",
-          "lots": -673,
-          "close": 443.0,
-          "chg": "-3",
-          "rank": 26,
-          "etfs": []
-        },
-        {
-          "ticker": "1477",
-          "name": "聚陽",
-          "lots": -585,
-          "close": 235.0,
-          "chg": "2",
-          "rank": 27,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": 500000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "3450",
-          "name": "聯鈞",
-          "lots": -530,
-          "close": 280.0,
-          "chg": "-12",
-          "rank": 28,
-          "etfs": [
-            {
-              "fund_name": "主動統一升級50",
-              "delta": -300000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "2492",
-          "name": "華新科",
-          "lots": -472,
-          "close": 208.5,
-          "chg": "-1.5",
-          "rank": 29,
-          "etfs": []
-        },
-        {
-          "ticker": "1476",
-          "name": "儒鴻",
-          "lots": -329,
-          "close": 369.0,
-          "chg": "0.5",
-          "rank": 30,
-          "etfs": []
-        },
-        {
-          "ticker": "2615",
-          "name": "萬海",
-          "lots": -289,
-          "close": 99.0,
-          "chg": "-1",
-          "rank": 31,
-          "etfs": []
-        },
-        {
-          "ticker": "7769",
-          "name": "鴻勁",
-          "lots": -274,
-          "close": 3055.0,
-          "chg": "-95",
-          "rank": 32,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": -40000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
-        },
-        {
-          "ticker": "00927",
-          "name": "群益半導體收益",
-          "lots": -261,
-          "close": 28.4,
-          "chg": "-0.17",
-          "rank": 33,
-          "etfs": []
-        },
-        {
-          "ticker": "2481",
-          "name": "強茂",
-          "lots": -260,
-          "close": 91.8,
-          "chg": "-1.8",
-          "rank": 34,
           "etfs": []
         },
         {
           "ticker": "2376",
           "name": "技嘉",
-          "lots": -233,
-          "close": 273.5,
-          "chg": "0",
-          "rank": 35,
-          "etfs": [
-            {
-              "fund_name": "主動群益科技創新",
-              "delta": -29000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "2360",
-          "name": "致茂",
-          "lots": -195,
-          "close": 1070.0,
-          "chg": "-25",
-          "rank": 36,
-          "etfs": [
-            {
-              "fund_name": "主動兆豐台灣豐收",
-              "delta": 8000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "2377",
-          "name": "微星",
-          "lots": -158,
-          "close": 130.5,
-          "chg": "2",
-          "rank": 37,
+          "lots": -1440,
+          "close": 270.5,
+          "chg": "-3",
+          "rank": 18,
           "etfs": []
         },
         {
-          "ticker": "3653",
-          "name": "健策",
-          "lots": -108,
-          "close": 4885.0,
-          "chg": "300",
-          "rank": 38,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": -163000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "ticker": "2382",
+          "name": "廣達",
+          "lots": -1408,
+          "close": 277.5,
+          "chg": "-0.5",
+          "rank": 19,
+          "etfs": []
+        },
+        {
+          "ticker": "3026",
+          "name": "禾伸堂",
+          "lots": -1400,
+          "close": 388.0,
+          "chg": "35",
+          "rank": 20,
+          "etfs": []
+        },
+        {
+          "ticker": "2883",
+          "name": "凱基金",
+          "lots": -1395,
+          "close": 30.65,
+          "chg": "0.7",
+          "rank": 21,
+          "etfs": []
+        },
+        {
+          "ticker": "3034",
+          "name": "聯詠",
+          "lots": -1338,
+          "close": 456.5,
+          "chg": "13.5",
+          "rank": 22,
+          "etfs": []
+        },
+        {
+          "ticker": "2379",
+          "name": "瑞昱",
+          "lots": -1311,
+          "close": 736.0,
+          "chg": "-19",
+          "rank": 23,
+          "etfs": []
+        },
+        {
+          "ticker": "2357",
+          "name": "華碩",
+          "lots": -1256,
+          "close": 818.0,
+          "chg": "19",
+          "rank": 24,
+          "etfs": []
+        },
+        {
+          "ticker": "6213",
+          "name": "聯茂",
+          "lots": -1241,
+          "close": 447.0,
+          "chg": "31",
+          "rank": 25,
+          "etfs": []
+        },
+        {
+          "ticker": "2327",
+          "name": "國巨*",
+          "lots": -1209,
+          "close": 373.0,
+          "chg": "29",
+          "rank": 26,
+          "etfs": []
+        },
+        {
+          "ticker": "2912",
+          "name": "統一超",
+          "lots": -1201,
+          "close": 208.0,
+          "chg": "0.5",
+          "rank": 27,
+          "etfs": []
+        },
+        {
+          "ticker": "8112",
+          "name": "至上",
+          "lots": -816,
+          "close": 79.0,
+          "chg": "0.5",
+          "rank": 28,
+          "etfs": []
         },
         {
           "ticker": "6531",
           "name": "愛普*",
-          "lots": -84,
-          "close": 519.0,
-          "chg": "-14",
-          "rank": 39,
+          "lots": -756,
+          "close": 551.0,
+          "chg": "32",
+          "rank": 29,
+          "etfs": []
+        },
+        {
+          "ticker": "2801",
+          "name": "彰銀",
+          "lots": -717,
+          "close": 25.8,
+          "chg": "0.25",
+          "rank": 30,
+          "etfs": []
+        },
+        {
+          "ticker": "2317",
+          "name": "鴻海",
+          "lots": -614,
+          "close": 227.5,
+          "chg": "8.5",
+          "rank": 31,
+          "etfs": []
+        },
+        {
+          "ticker": "00631L",
+          "name": "元大台灣50正2",
+          "lots": -600,
+          "close": 27.73,
+          "chg": "2.33",
+          "rank": 32,
+          "etfs": []
+        },
+        {
+          "ticker": "4904",
+          "name": "遠傳",
+          "lots": -599,
+          "close": 105.0,
+          "chg": "1",
+          "rank": 33,
           "etfs": []
         },
         {
           "ticker": "3189",
           "name": "景碩",
-          "lots": -66,
-          "close": 528.0,
-          "chg": "-2",
-          "rank": 40,
-          "etfs": [
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": -30000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "lots": -569,
+          "close": 579.0,
+          "chg": "51",
+          "rank": 34,
+          "etfs": []
         },
         {
-          "ticker": "2436",
-          "name": "偉詮電",
-          "lots": -66,
-          "close": 46.25,
-          "chg": "-0.75",
+          "ticker": "2884",
+          "name": "玉山金",
+          "lots": -554,
+          "close": 39.55,
+          "chg": "-0.95",
+          "rank": 35,
+          "etfs": []
+        },
+        {
+          "ticker": "3044",
+          "name": "健鼎",
+          "lots": -412,
+          "close": 508.0,
+          "chg": "24.5",
+          "rank": 36,
+          "etfs": []
+        },
+        {
+          "ticker": "2474",
+          "name": "可成",
+          "lots": -405,
+          "close": 199.0,
+          "chg": "-0.5",
+          "rank": 37,
+          "etfs": []
+        },
+        {
+          "ticker": "3532",
+          "name": "台勝科",
+          "lots": -345,
+          "close": 200.5,
+          "chg": "18",
+          "rank": 38,
+          "etfs": []
+        },
+        {
+          "ticker": "1402",
+          "name": "遠東新",
+          "lots": -305,
+          "close": 26.2,
+          "chg": "-0.15",
+          "rank": 39,
+          "etfs": []
+        },
+        {
+          "ticker": "1590",
+          "name": "亞德客-KY",
+          "lots": -255,
+          "close": 1005.0,
+          "chg": "20",
+          "rank": 40,
+          "etfs": []
+        },
+        {
+          "ticker": "2393",
+          "name": "億光",
+          "lots": -247,
+          "close": 59.9,
+          "chg": "-0.1",
           "rank": 41,
           "etfs": []
         },
         {
-          "ticker": "2851",
-          "name": "中再保",
-          "lots": -54,
-          "close": 41.05,
-          "chg": "-0.05",
+          "ticker": "6239",
+          "name": "力成",
+          "lots": -228,
+          "close": 216.5,
+          "chg": "13",
           "rank": 42,
           "etfs": []
         },
         {
-          "ticker": "3443",
-          "name": "創意",
-          "lots": -53,
-          "close": 5090.0,
-          "chg": "-300",
+          "ticker": "2606",
+          "name": "裕民",
+          "lots": -228,
+          "close": 67.5,
+          "chg": "1",
           "rank": 43,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": -30000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
-          "ticker": "0052",
-          "name": "富邦科技",
-          "lots": -40,
-          "close": 53.45,
-          "chg": "0",
+          "ticker": "3450",
+          "name": "聯鈞",
+          "lots": -225,
+          "close": 302.5,
+          "chg": "22.5",
           "rank": 44,
           "etfs": []
         },
         {
-          "ticker": "2072",
-          "name": "世紀能源",
-          "lots": -38,
-          "close": 72.6,
-          "chg": "-0.4",
+          "ticker": "3406",
+          "name": "玉晶光",
+          "lots": -211,
+          "close": 778.0,
+          "chg": "70",
           "rank": 45,
           "etfs": []
         },
         {
-          "ticker": "8021",
-          "name": "尖點",
-          "lots": -23,
-          "close": 257.5,
-          "chg": "-4",
+          "ticker": "2377",
+          "name": "微星",
+          "lots": -184,
+          "close": 132.0,
+          "chg": "1.5",
           "rank": 46,
           "etfs": []
         },
         {
-          "ticker": "8996",
-          "name": "高力",
-          "lots": -23,
-          "close": 921.0,
-          "chg": "-35",
+          "ticker": "6414",
+          "name": "樺漢",
+          "lots": -173,
+          "close": 312.0,
+          "chg": "-0.5",
           "rank": 47,
           "etfs": []
         },
         {
-          "ticker": "4763",
-          "name": "材料*-KY",
-          "lots": -15,
-          "close": 34.4,
-          "chg": "-0.1",
+          "ticker": "2542",
+          "name": "興富發",
+          "lots": -169,
+          "close": 37.75,
+          "chg": "0.4",
           "rank": 48,
           "etfs": []
         },
         {
-          "ticker": "5434",
-          "name": "崇越",
-          "lots": -12,
-          "close": 428.5,
-          "chg": "-5.5",
+          "ticker": "6409",
+          "name": "旭隼",
+          "lots": -163,
+          "close": 737.0,
+          "chg": "-12",
           "rank": 49,
           "etfs": []
         },
         {
-          "ticker": "3005",
-          "name": "神基",
-          "lots": -11,
-          "close": 100.5,
-          "chg": "0",
+          "ticker": "2441",
+          "name": "超豐",
+          "lots": -154,
+          "close": 101.0,
+          "chg": "4",
           "rank": 50,
           "etfs": []
         }
@@ -215237,165 +214974,199 @@
         {
           "ticker": "8299",
           "name": "群聯",
-          "lots": 2569,
-          "close": 1580.0,
-          "chg": "-50",
+          "lots": 2236,
+          "close": 1735.0,
+          "chg": "155",
           "rank": 1,
-          "etfs": []
-        },
-        {
-          "ticker": "3260",
-          "name": "威剛",
-          "lots": 2397,
-          "close": 275.5,
-          "chg": "12.5",
-          "rank": 2,
           "etfs": []
         },
         {
           "ticker": "3105",
           "name": "穩懋",
-          "lots": 1041,
-          "close": 444.5,
-          "chg": "0",
-          "rank": 3,
-          "etfs": [
-            {
-              "fund_name": "主動永豐科技趨勢",
-              "delta": 80000,
-              "is_new": true,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": 8000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "lots": 1884,
+          "close": 488.5,
+          "chg": "44",
+          "rank": 2,
+          "etfs": []
         },
         {
-          "ticker": "6548",
-          "name": "長科*",
-          "lots": 240,
-          "close": 58.7,
-          "chg": "0",
+          "ticker": "3260",
+          "name": "威剛",
+          "lots": 744,
+          "close": 282.0,
+          "chg": "6.5",
+          "rank": 3,
+          "etfs": []
+        },
+        {
+          "ticker": "3211",
+          "name": "順達",
+          "lots": 545,
+          "close": 197.5,
+          "chg": "12.5",
           "rank": 4,
           "etfs": []
         },
         {
-          "ticker": "8155",
-          "name": "博智",
-          "lots": 200,
-          "close": 210.5,
-          "chg": "-1",
+          "ticker": "3491",
+          "name": "昇達科",
+          "lots": 515,
+          "close": 1625.0,
+          "chg": "145",
           "rank": 5,
           "etfs": []
         },
         {
-          "ticker": "6147",
-          "name": "頎邦",
-          "lots": 158,
-          "close": 129.5,
-          "chg": "-2.5",
+          "ticker": "6121",
+          "name": "新普",
+          "lots": 112,
+          "close": 281.5,
+          "chg": "-2",
           "rank": 6,
           "etfs": []
         },
         {
-          "ticker": "4174",
-          "name": "浩鼎",
-          "lots": 157,
-          "close": 65.5,
-          "chg": "5.9",
+          "ticker": "6187",
+          "name": "萬潤",
+          "lots": 87,
+          "close": 762.0,
+          "chg": "69",
           "rank": 7,
           "etfs": []
         },
         {
-          "ticker": "5483",
-          "name": "中美晶",
-          "lots": 99,
-          "close": 141.5,
-          "chg": "-2",
+          "ticker": "6290",
+          "name": "良維",
+          "lots": 71,
+          "close": 169.0,
+          "chg": "14",
           "rank": 8,
           "etfs": []
         },
         {
-          "ticker": "6584",
-          "name": "南俊國際",
-          "lots": 79,
-          "close": 286.0,
-          "chg": "-8.5",
+          "ticker": "8069",
+          "name": "元太",
+          "lots": 57,
+          "close": 128.5,
+          "chg": "4",
           "rank": 9,
           "etfs": []
         },
         {
-          "ticker": "3227",
-          "name": "原相",
-          "lots": 59,
-          "close": 186.5,
-          "chg": "-1.5",
+          "ticker": "3293",
+          "name": "鈊象",
+          "lots": 55,
+          "close": 810.0,
+          "chg": "29",
           "rank": 10,
+          "etfs": []
+        },
+        {
+          "ticker": "6664",
+          "name": "群翊",
+          "lots": 47,
+          "close": 271.5,
+          "chg": "14",
+          "rank": 11,
+          "etfs": []
+        },
+        {
+          "ticker": "4966",
+          "name": "譜瑞-KY",
+          "lots": 34,
+          "close": 384.5,
+          "chg": "-2",
+          "rank": 12,
+          "etfs": []
+        },
+        {
+          "ticker": "3680",
+          "name": "家登",
+          "lots": 34,
+          "close": 374.0,
+          "chg": "25.5",
+          "rank": 13,
+          "etfs": []
+        },
+        {
+          "ticker": "5439",
+          "name": "高技",
+          "lots": 27,
+          "close": 135.0,
+          "chg": "7.5",
+          "rank": 14,
+          "etfs": []
+        },
+        {
+          "ticker": "6223",
+          "name": "旺矽",
+          "lots": 24,
+          "close": 4320.0,
+          "chg": "390",
+          "rank": 15,
+          "etfs": []
+        },
+        {
+          "ticker": "4979",
+          "name": "華星光",
+          "lots": 21,
+          "close": 296.0,
+          "chg": "26.5",
+          "rank": 16,
           "etfs": []
         },
         {
           "ticker": "5009",
           "name": "榮剛",
-          "lots": 50,
-          "close": 28.65,
-          "chg": "-0.2",
-          "rank": 11,
+          "lots": 20,
+          "close": 28.6,
+          "chg": "-0.05",
+          "rank": 17,
+          "etfs": []
+        },
+        {
+          "ticker": "00694B",
+          "name": "富邦美債1-3",
+          "lots": 20,
+          "close": 43.07,
+          "chg": "-0.04",
+          "rank": 18,
           "etfs": []
         },
         {
           "ticker": "5274",
           "name": "信驊",
           "lots": 19,
-          "close": 9600.0,
-          "chg": "220",
-          "rank": 12,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": 15000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "6223",
-          "name": "旺矽",
-          "lots": 16,
-          "close": 3930.0,
-          "chg": "-185",
-          "rank": 13,
+          "close": 10560.0,
+          "chg": "960",
+          "rank": 19,
           "etfs": []
         },
         {
-          "ticker": "4966",
-          "name": "譜瑞-KY",
+          "ticker": "6146",
+          "name": "耕興",
+          "lots": 18,
+          "close": 204.0,
+          "chg": "7.5",
+          "rank": 20,
+          "etfs": []
+        },
+        {
+          "ticker": "6510",
+          "name": "精測",
           "lots": 13,
-          "close": 386.5,
-          "chg": "-2",
-          "rank": 14,
+          "close": 2605.0,
+          "chg": "235",
+          "rank": 21,
           "etfs": []
         },
         {
-          "ticker": "3152",
-          "name": "璟德",
-          "lots": 5,
-          "close": 188.0,
-          "chg": "-2",
-          "rank": 15,
-          "etfs": []
-        },
-        {
-          "ticker": "3131",
-          "name": "弘塑",
-          "lots": 1,
-          "close": 1460.0,
-          "chg": "-45",
-          "rank": 16,
+          "ticker": "5536",
+          "name": "聖暉*",
+          "lots": 10,
+          "close": 659.0,
+          "chg": "42",
+          "rank": 22,
           "etfs": []
         }
       ],
@@ -215403,1933 +215174,1331 @@
         {
           "ticker": "5347",
           "name": "世界",
-          "lots": -3059,
-          "close": 121.5,
-          "chg": "2",
+          "lots": -3454,
+          "close": 128.5,
+          "chg": "7",
           "rank": 1,
           "etfs": []
         },
         {
           "ticker": "3264",
           "name": "欣銓",
-          "lots": -931,
-          "close": 153.0,
-          "chg": "-3",
+          "lots": -3044,
+          "close": 164.0,
+          "chg": "11",
           "rank": 2,
           "etfs": []
         },
         {
-          "ticker": "6187",
-          "name": "萬潤",
-          "lots": -713,
-          "close": 693.0,
-          "chg": "-22",
+          "ticker": "6147",
+          "name": "頎邦",
+          "lots": -1742,
+          "close": 139.5,
+          "chg": "10",
           "rank": 3,
-          "etfs": [
-            {
-              "fund_name": "主動群益科技創新",
-              "delta": -92000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
-        },
-        {
-          "ticker": "6121",
-          "name": "新普",
-          "lots": -464,
-          "close": 283.5,
-          "chg": "-3",
-          "rank": 4,
-          "etfs": []
-        },
-        {
-          "ticker": "3293",
-          "name": "鈊象",
-          "lots": -428,
-          "close": 781.0,
-          "chg": "-3",
-          "rank": 5,
-          "etfs": []
-        },
-        {
-          "ticker": "4979",
-          "name": "華星光",
-          "lots": -419,
-          "close": 269.5,
-          "chg": "-9.5",
-          "rank": 6,
           "etfs": []
         },
         {
           "ticker": "6274",
           "name": "台燿",
-          "lots": -373,
-          "close": 759.0,
-          "chg": "-35",
-          "rank": 7,
-          "etfs": [
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": -30000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動兆豐台灣豐收",
-              "delta": 10000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "lots": -672,
+          "close": 800.0,
+          "chg": "41",
+          "rank": 4,
+          "etfs": []
+        },
+        {
+          "ticker": "5483",
+          "name": "中美晶",
+          "lots": -556,
+          "close": 149.0,
+          "chg": "7.5",
+          "rank": 5,
+          "etfs": []
+        },
+        {
+          "ticker": "1815",
+          "name": "富喬",
+          "lots": -264,
+          "close": 113.5,
+          "chg": "10",
+          "rank": 6,
+          "etfs": []
         },
         {
           "ticker": "3324",
           "name": "雙鴻",
-          "lots": -311,
-          "close": 801.0,
-          "chg": "-57",
+          "lots": -200,
+          "close": 872.0,
+          "chg": "71",
+          "rank": 7,
+          "etfs": []
+        },
+        {
+          "ticker": "00679B",
+          "name": "元大美債20年",
+          "lots": -195,
+          "close": 26.37,
+          "chg": "-0.16",
           "rank": 8,
           "etfs": []
         },
         {
-          "ticker": "6488",
-          "name": "環球晶",
-          "lots": -252,
-          "close": 511.0,
-          "chg": "-7",
+          "ticker": "3227",
+          "name": "原相",
+          "lots": -96,
+          "close": 188.0,
+          "chg": "1.5",
           "rank": 9,
           "etfs": []
         },
         {
-          "ticker": "6620",
-          "name": "漢達",
-          "lots": -150,
-          "close": 79.5,
-          "chg": "-3.8",
+          "ticker": "6138",
+          "name": "茂達",
+          "lots": -59,
+          "close": 198.0,
+          "chg": "6",
           "rank": 10,
-          "etfs": []
-        },
-        {
-          "ticker": "3081",
-          "name": "聯亞",
-          "lots": -142,
-          "close": 1395.0,
-          "chg": "-150",
-          "rank": 11,
-          "etfs": []
-        },
-        {
-          "ticker": "6510",
-          "name": "精測",
-          "lots": -53,
-          "close": 2370.0,
-          "chg": "-55",
-          "rank": 12,
-          "etfs": []
-        },
-        {
-          "ticker": "5289",
-          "name": "宜鼎",
-          "lots": -51,
-          "close": 784.0,
-          "chg": "-11",
-          "rank": 13,
-          "etfs": [
-            {
-              "fund_name": "主動群益科技創新",
-              "delta": -51000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "6203",
-          "name": "海韻電",
-          "lots": -40,
-          "close": 44.45,
-          "chg": "-2",
-          "rank": 14,
           "etfs": []
         },
         {
           "ticker": "6683",
           "name": "雍智科技",
-          "lots": -32,
-          "close": 697.0,
-          "chg": "-33",
-          "rank": 15,
-          "etfs": [
-            {
-              "fund_name": "主動兆豐台灣豐收",
-              "delta": -21000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "lots": -52,
+          "close": 766.0,
+          "chg": "69",
+          "rank": 11,
+          "etfs": []
+        },
+        {
+          "ticker": "3577",
+          "name": "泓格",
+          "lots": -49,
+          "close": 73.2,
+          "chg": "1.8",
+          "rank": 12,
+          "etfs": []
+        },
+        {
+          "ticker": "7734",
+          "name": "印能科技",
+          "lots": -40,
+          "close": 1605.0,
+          "chg": "145",
+          "rank": 13,
+          "etfs": []
         },
         {
           "ticker": "4549",
           "name": "桓達",
-          "lots": -30,
-          "close": 79.0,
-          "chg": "-2.5",
+          "lots": -37,
+          "close": 79.4,
+          "chg": "0.4",
+          "rank": 14,
+          "etfs": []
+        },
+        {
+          "ticker": "4933",
+          "name": "友輝",
+          "lots": -33,
+          "close": 34.0,
+          "chg": "-0.15",
+          "rank": 15,
+          "etfs": []
+        },
+        {
+          "ticker": "6203",
+          "name": "海韻電",
+          "lots": -33,
+          "close": 44.5,
+          "chg": "0.05",
           "rank": 16,
+          "etfs": []
+        },
+        {
+          "ticker": "3081",
+          "name": "聯亞",
+          "lots": -26,
+          "close": 1530.0,
+          "chg": "135",
+          "rank": 17,
+          "etfs": []
+        },
+        {
+          "ticker": "7751",
+          "name": "竑騰",
+          "lots": -23,
+          "close": 928.0,
+          "chg": "84",
+          "rank": 18,
+          "etfs": []
+        },
+        {
+          "ticker": "5904",
+          "name": "寶雅*",
+          "lots": -22,
+          "close": 69.2,
+          "chg": "0.5",
+          "rank": 19,
+          "etfs": []
+        },
+        {
+          "ticker": "3131",
+          "name": "弘塑",
+          "lots": -13,
+          "close": 1605.0,
+          "chg": "145",
+          "rank": 20,
+          "etfs": []
+        },
+        {
+          "ticker": "6026",
+          "name": "福邦證",
+          "lots": -8,
+          "close": 14.4,
+          "chg": "0.2",
+          "rank": 21,
+          "etfs": []
+        },
+        {
+          "ticker": "6548",
+          "name": "長科*",
+          "lots": -6,
+          "close": 62.5,
+          "chg": "3.8",
+          "rank": 22,
+          "etfs": []
+        },
+        {
+          "ticker": "5289",
+          "name": "宜鼎",
+          "lots": -5,
+          "close": 849.0,
+          "chg": "65",
+          "rank": 23,
+          "etfs": []
+        },
+        {
+          "ticker": "3078",
+          "name": "僑威",
+          "lots": -4,
+          "close": 33.25,
+          "chg": "-0.15",
+          "rank": 24,
+          "etfs": []
+        },
+        {
+          "ticker": "1785",
+          "name": "光洋科",
+          "lots": -4,
+          "close": 84.3,
+          "chg": "5.8",
+          "rank": 25,
+          "etfs": []
+        },
+        {
+          "ticker": "4105",
+          "name": "東洋",
+          "lots": -4,
+          "close": 80.2,
+          "chg": "0.3",
+          "rank": 26,
+          "etfs": []
+        },
+        {
+          "ticker": "8938",
+          "name": "明安",
+          "lots": -2,
+          "close": 40.95,
+          "chg": "0.2",
+          "rank": 27,
+          "etfs": []
+        },
+        {
+          "ticker": "6122",
+          "name": "擎邦",
+          "lots": -1,
+          "close": 52.4,
+          "chg": "2.85",
+          "rank": 28,
+          "etfs": []
+        },
+        {
+          "ticker": "8358",
+          "name": "金居",
+          "lots": -1,
+          "close": 287.0,
+          "chg": "26",
+          "rank": 29,
+          "etfs": []
+        },
+        {
+          "ticker": "5386",
+          "name": "青雲",
+          "lots": -1,
+          "close": 141.0,
+          "chg": "8",
+          "rank": 30,
+          "etfs": []
+        },
+        {
+          "ticker": "6188",
+          "name": "廣明",
+          "lots": -1,
+          "close": 46.05,
+          "chg": "3.6",
+          "rank": 31,
+          "etfs": []
+        },
+        {
+          "ticker": "8924",
+          "name": "大田",
+          "lots": -1,
+          "close": 35.5,
+          "chg": "0.05",
+          "rank": 32,
+          "etfs": []
+        },
+        {
+          "ticker": "3147",
+          "name": "大綜",
+          "lots": -1,
+          "close": 275.0,
+          "chg": "18.5",
+          "rank": 33,
+          "etfs": []
+        },
+        {
+          "ticker": "6488",
+          "name": "環球晶",
+          "lots": -1,
+          "close": 562.0,
+          "chg": "51",
+          "rank": 34,
+          "etfs": []
+        },
+        {
+          "ticker": "5287",
+          "name": "數字",
+          "lots": -1,
+          "close": 119.0,
+          "chg": "-1",
+          "rank": 35,
+          "etfs": []
+        },
+        {
+          "ticker": "6811",
+          "name": "宏碁資訊",
+          "lots": -1,
+          "close": 225.5,
+          "chg": "9.5",
+          "rank": 36,
+          "etfs": []
+        },
+        {
+          "ticker": "6703",
+          "name": "軒郁",
+          "lots": 0,
+          "close": 94.4,
+          "chg": "1",
+          "rank": 37,
+          "etfs": []
+        },
+        {
+          "ticker": "2718",
+          "name": "全心投控",
+          "lots": 0,
+          "close": 32.85,
+          "chg": "-0.95",
+          "rank": 38,
+          "etfs": []
+        },
+        {
+          "ticker": "4420",
+          "name": "光明",
+          "lots": 0,
+          "close": 33.5,
+          "chg": "0",
+          "rank": 39,
           "etfs": []
         },
         {
           "ticker": "3374",
           "name": "精材",
           "lots": 0,
-          "close": 330.5,
-          "chg": "-9.5",
-          "rank": 17,
+          "close": 362.5,
+          "chg": "32",
+          "rank": 40,
           "etfs": []
         },
         {
-          "ticker": "4933",
-          "name": "友輝",
-          "lots": -25,
-          "close": 34.15,
-          "chg": "-1.35",
-          "rank": 18,
+          "ticker": "6577",
+          "name": "勁豐",
+          "lots": 0,
+          "close": 74.6,
+          "chg": "-1.2",
+          "rank": 41,
+          "etfs": []
+        },
+        {
+          "ticker": "5209",
+          "name": "新鼎",
+          "lots": 0,
+          "close": 194.5,
+          "chg": "7",
+          "rank": 42,
+          "etfs": []
+        },
+        {
+          "ticker": "4749",
+          "name": "新應材",
+          "lots": 0,
+          "close": 645.0,
+          "chg": "58",
+          "rank": 43,
           "etfs": []
         },
         {
           "ticker": "3529",
           "name": "力旺",
           "lots": 0,
-          "close": 1865.0,
-          "chg": "-105",
-          "rank": 19,
-          "etfs": []
-        },
-        {
-          "ticker": "3577",
-          "name": "泓格",
-          "lots": -25,
-          "close": 71.4,
-          "chg": "-2.5",
-          "rank": 20,
-          "etfs": []
-        },
-        {
-          "ticker": "7751",
-          "name": "竑騰",
-          "lots": -25,
-          "close": 844.0,
-          "chg": "-50",
-          "rank": 21,
-          "etfs": [
-            {
-              "fund_name": "主動兆豐台灣豐收",
-              "delta": -15000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "5904",
-          "name": "寶雅*",
-          "lots": -23,
-          "close": 68.7,
-          "chg": "-0.9",
-          "rank": 22,
-          "etfs": []
-        },
-        {
-          "ticker": "8358",
-          "name": "金居",
-          "lots": -22,
-          "close": 261.0,
-          "chg": "-7.5",
-          "rank": 23,
-          "etfs": []
-        },
-        {
-          "ticker": "6138",
-          "name": "茂達",
-          "lots": -17,
-          "close": 192.0,
-          "chg": "-6.5",
-          "rank": 24,
-          "etfs": []
-        },
-        {
-          "ticker": "5536",
-          "name": "聖暉*",
-          "lots": -7,
-          "close": 617.0,
-          "chg": "-7",
-          "rank": 25,
-          "etfs": []
-        },
-        {
-          "ticker": "4991",
-          "name": "環宇-KY",
-          "lots": -5,
-          "close": 244.5,
-          "chg": "-15.5",
-          "rank": 26,
-          "etfs": []
-        },
-        {
-          "ticker": "8069",
-          "name": "元太",
-          "lots": -2,
-          "close": 124.5,
-          "chg": "-2.5",
-          "rank": 27,
+          "close": 2050.0,
+          "chg": "185",
+          "rank": 44,
           "etfs": []
         }
       ]
     },
     "cross": {
-      "buy": [
-        {
-          "ticker": "1560",
-          "name": "中砂",
-          "lots": 1049,
-          "close": 655.0,
-          "chg": "16",
-          "rank": 31,
-          "etfs": [
-            {
-              "fund_name": "主動群益科技創新",
-              "delta": 590000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": 17000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動兆豐台灣豐收",
-              "delta": 13000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3017",
-          "name": "奇鋐",
-          "lots": 830,
-          "close": 2805.0,
-          "chg": "10",
-          "rank": 35,
-          "etfs": [
-            {
-              "fund_name": "主動統一升級50",
-              "delta": 80000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動凱基台灣",
-              "delta": 14000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動永豐科技趨勢",
-              "delta": 9000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "6285",
-          "name": "啟碁",
-          "lots": 1307,
-          "close": 201.0,
-          "chg": "8",
-          "rank": 28,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 544000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": 75000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3105",
-          "name": "穩懋",
-          "lots": 1041,
-          "close": 444.5,
-          "chg": "0",
-          "rank": 3,
-          "etfs": [
-            {
-              "fund_name": "主動永豐科技趨勢",
-              "delta": 80000,
-              "is_new": true,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": 8000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "2330",
-          "name": "台積電",
-          "lots": 912,
-          "close": 2180.0,
-          "chg": "35",
-          "rank": 32,
-          "etfs": [
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": 100000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": 6000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3711",
-          "name": "日月光投控",
-          "lots": 666,
-          "close": 514.0,
-          "chg": "3",
-          "rank": 38,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 506000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動凱基台灣",
-              "delta": 50000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2618",
-          "name": "長榮航",
-          "lots": 10074,
-          "close": 45.45,
-          "chg": "-0.6",
-          "rank": 6,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": 3000000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2344",
-          "name": "華邦電",
-          "lots": 3015,
-          "close": 104.0,
-          "chg": "0.5",
-          "rank": 16,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 2935000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3036",
-          "name": "文曄",
-          "lots": 2755,
-          "close": 173.0,
-          "chg": "4.5",
-          "rank": 17,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 1095000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2316",
-          "name": "楠梓電",
-          "lots": 1927,
-          "close": 122.5,
-          "chg": "11",
-          "rank": 23,
-          "etfs": [
-            {
-              "fund_name": "主動群益台灣強棒",
-              "delta": 1032000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2408",
-          "name": "南亞科",
-          "lots": 1253,
-          "close": 308.0,
-          "chg": "2",
-          "rank": 30,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 1090000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3037",
-          "name": "欣興",
-          "lots": 859,
-          "close": 646.0,
-          "chg": "3",
-          "rank": 33,
-          "etfs": [
-            {
-              "fund_name": "主動凱基台灣",
-              "delta": 60000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3665",
-          "name": "貿聯-KY",
-          "lots": 652,
-          "close": 1680.0,
-          "chg": "-110",
-          "rank": 39,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": 134000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2368",
-          "name": "金像電",
-          "lots": 551,
-          "close": 929.0,
-          "chg": "-66",
-          "rank": 41,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": 100000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "1303",
-          "name": "南亞",
-          "lots": 527,
-          "close": 241.0,
-          "chg": "-3",
-          "rank": 42,
-          "etfs": [
-            {
-              "fund_name": "主動凱基台灣",
-              "delta": 100000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "1519",
-          "name": "華城",
-          "lots": 512,
-          "close": 484.0,
-          "chg": "8",
-          "rank": 43,
-          "etfs": [
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": 500000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "5274",
-          "name": "信驊",
-          "lots": 19,
-          "close": 9600.0,
-          "chg": "220",
-          "rank": 12,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": 15000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        }
-      ],
-      "sell": [
-        {
-          "ticker": "8046",
-          "name": "南電",
-          "lots": -3463,
-          "close": 713.0,
-          "chg": "-18",
-          "rank": 12,
-          "etfs": [
-            {
-              "fund_name": "主動統一台股增長",
-              "delta": -2467000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": -24000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": -20000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3026",
-          "name": "禾伸堂",
-          "lots": -2798,
-          "close": 353.0,
-          "chg": "-11",
-          "rank": 14,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": -500000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2327",
-          "name": "國巨*",
-          "lots": -750,
-          "close": 344.0,
-          "chg": "4.5",
-          "rank": 22,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": -300000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2351",
-          "name": "順德",
-          "lots": -721,
-          "close": 113.0,
-          "chg": "-3.5",
-          "rank": 24,
-          "etfs": [
-            {
-              "fund_name": "主動群益台灣強棒",
-              "delta": -40000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "6187",
-          "name": "萬潤",
-          "lots": -713,
-          "close": 693.0,
-          "chg": "-22",
-          "rank": 3,
-          "etfs": [
-            {
-              "fund_name": "主動群益科技創新",
-              "delta": -92000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "3450",
-          "name": "聯鈞",
-          "lots": -530,
-          "close": 280.0,
-          "chg": "-12",
-          "rank": 28,
-          "etfs": [
-            {
-              "fund_name": "主動統一升級50",
-              "delta": -300000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "6274",
-          "name": "台燿",
-          "lots": -373,
-          "close": 759.0,
-          "chg": "-35",
-          "rank": 7,
-          "etfs": [
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": -30000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "7769",
-          "name": "鴻勁",
-          "lots": -274,
-          "close": 3055.0,
-          "chg": "-95",
-          "rank": 32,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": -40000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2376",
-          "name": "技嘉",
-          "lots": -233,
-          "close": 273.5,
-          "chg": "0",
-          "rank": 35,
-          "etfs": [
-            {
-              "fund_name": "主動群益科技創新",
-              "delta": -29000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3653",
-          "name": "健策",
-          "lots": -108,
-          "close": 4885.0,
-          "chg": "300",
-          "rank": 38,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": -163000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3189",
-          "name": "景碩",
-          "lots": -66,
-          "close": 528.0,
-          "chg": "-2",
-          "rank": 40,
-          "etfs": [
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": -30000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3443",
-          "name": "創意",
-          "lots": -53,
-          "close": 5090.0,
-          "chg": "-300",
-          "rank": 43,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": -30000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "5289",
-          "name": "宜鼎",
-          "lots": -51,
-          "close": 784.0,
-          "chg": "-11",
-          "rank": 13,
-          "etfs": [
-            {
-              "fund_name": "主動群益科技創新",
-              "delta": -51000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "6683",
-          "name": "雍智科技",
-          "lots": -32,
-          "close": 697.0,
-          "chg": "-33",
-          "rank": 15,
-          "etfs": [
-            {
-              "fund_name": "主動兆豐台灣豐收",
-              "delta": -21000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "7751",
-          "name": "竑騰",
-          "lots": -25,
-          "close": 844.0,
-          "chg": "-50",
-          "rank": 21,
-          "etfs": [
-            {
-              "fund_name": "主動兆豐台灣豐收",
-              "delta": -15000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        }
-      ]
+      "buy": [],
+      "sell": []
     },
-    "etf_same_day": [
-      "00401A",
-      "00403A",
-      "00406A",
-      "00407A",
-      "00408A",
-      "00410A",
-      "00418A",
-      "00981A",
-      "00982A",
-      "00985A",
-      "00991A",
-      "00992A",
-      "00993A",
-      "00994A",
-      "00995A",
-      "00996A"
-    ],
+    "etf_same_day": [],
     "etf_other_day": [
+      "00401A(2026-11-27)",
+      "00403A(2026-11-27)",
+      "00406A(2026-11-27)",
+      "00407A(2026-11-27)",
+      "00408A(2026-11-27)",
       "00409A(2026-11-26)",
+      "00410A(2026-11-27)",
       "00412A(2026-11-26)",
-      "00990A(2026-11-26)"
+      "00418A(2026-11-27)",
+      "00981A(2026-11-27)",
+      "00982A(2026-11-27)",
+      "00985A(2026-11-27)",
+      "00990A(2026-11-26)",
+      "00991A(2026-11-27)",
+      "00992A(2026-11-27)",
+      "00993A(2026-11-27)",
+      "00994A(2026-11-27)",
+      "00995A(2026-11-27)",
+      "00996A(2026-11-27)"
     ]
   },
   "foreign": {
-    "data_date": "2026-11-27",
+    "data_date": "2026-11-30",
     "twse": {
       "buy": [
         {
-          "ticker": "00403A",
-          "name": "主動統一升級50",
-          "lots": 27462,
-          "close": 7.85,
-          "chg": "-0.07",
+          "ticker": "00981A",
+          "name": "主動統一台股增長",
+          "lots": 74161,
+          "close": 23.04,
+          "chg": "1.46",
           "rank": 1,
           "etfs": []
         },
         {
-          "ticker": "2882",
-          "name": "國泰金",
-          "lots": 19902,
-          "close": 102.0,
-          "chg": "-2.5",
+          "ticker": "00403A",
+          "name": "主動統一升級50",
+          "lots": 61911,
+          "close": 8.32,
+          "chg": "0.47",
           "rank": 2,
           "etfs": []
         },
         {
-          "ticker": "2891",
-          "name": "中信金",
-          "lots": 17634,
-          "close": 68.9,
-          "chg": "0",
+          "ticker": "00406A",
+          "name": "主動中信台灣收益",
+          "lots": 55839,
+          "close": 7.04,
+          "chg": "0.42",
           "rank": 3,
-          "etfs": []
-        },
-        {
-          "ticker": "2887",
-          "name": "台新新光金",
-          "lots": 16802,
-          "close": 34.7,
-          "chg": "-0.6",
-          "rank": 4,
-          "etfs": []
-        },
-        {
-          "ticker": "5876",
-          "name": "上海商銀",
-          "lots": 15577,
-          "close": 49.8,
-          "chg": "0.05",
-          "rank": 5,
-          "etfs": []
-        },
-        {
-          "ticker": "2603",
-          "name": "長榮",
-          "lots": 12914,
-          "close": 249.0,
-          "chg": "-5",
-          "rank": 6,
-          "etfs": []
-        },
-        {
-          "ticker": "00632R",
-          "name": "元大台灣50反1",
-          "lots": 12444,
-          "close": 11.25,
-          "chg": "0.06",
-          "rank": 7,
           "etfs": []
         },
         {
           "ticker": "0050",
           "name": "元大台灣50",
-          "lots": 11484,
-          "close": 92.4,
-          "chg": "-0.45",
-          "rank": 8,
+          "lots": 42643,
+          "close": 96.9,
+          "chg": "4.5",
+          "rank": 4,
           "etfs": []
         },
         {
-          "ticker": "0052",
-          "name": "富邦科技",
-          "lots": 9854,
-          "close": 53.45,
-          "chg": "0",
-          "rank": 9,
+          "ticker": "2618",
+          "name": "長榮航",
+          "lots": 25604,
+          "close": 49.95,
+          "chg": "4.5",
+          "rank": 5,
           "etfs": []
         },
         {
-          "ticker": "00631L",
-          "name": "元大台灣50正2",
-          "lots": 9084,
-          "close": 25.4,
-          "chg": "-0.1",
-          "rank": 10,
-          "etfs": []
-        },
-        {
-          "ticker": "2884",
-          "name": "玉山金",
-          "lots": 8722,
-          "close": 40.5,
-          "chg": "0.5",
-          "rank": 11,
-          "etfs": []
-        },
-        {
-          "ticker": "2317",
-          "name": "鴻海",
-          "lots": 8216,
-          "close": 219.0,
+          "ticker": "2882",
+          "name": "國泰金",
+          "lots": 24854,
+          "close": 104.5,
           "chg": "2.5",
-          "rank": 12,
+          "rank": 6,
           "etfs": []
         },
         {
-          "ticker": "5871",
-          "name": "中租-KY",
-          "lots": 7239,
-          "close": 99.7,
-          "chg": "-1.3",
-          "rank": 13,
+          "ticker": "3481",
+          "name": "群創",
+          "lots": 22983,
+          "close": 35.45,
+          "chg": "2.9",
+          "rank": 7,
           "etfs": []
         },
         {
-          "ticker": "2353",
-          "name": "宏碁",
-          "lots": 7107,
-          "close": 27.65,
-          "chg": "-0.05",
-          "rank": 14,
-          "etfs": []
-        },
-        {
-          "ticker": "00981A",
-          "name": "主動統一台股增長",
-          "lots": 7007,
-          "close": 21.58,
-          "chg": "-0.31",
-          "rank": 15,
-          "etfs": []
-        },
-        {
-          "ticker": "2633",
-          "name": "台灣高鐵",
-          "lots": 6693,
-          "close": 25.95,
-          "chg": "0.5",
-          "rank": 16,
-          "etfs": []
-        },
-        {
-          "ticker": "00712",
-          "name": "復華富時不動產",
-          "lots": 6534,
-          "close": 6.92,
-          "chg": "0.01",
-          "rank": 17,
-          "etfs": []
-        },
-        {
-          "ticker": "00982A",
-          "name": "主動群益台灣強棒",
-          "lots": 6298,
-          "close": 15.76,
-          "chg": "-0.2",
-          "rank": 18,
-          "etfs": []
-        },
-        {
-          "ticker": "9904",
-          "name": "寶成",
-          "lots": 6221,
-          "close": 25.1,
-          "chg": "0.25",
-          "rank": 19,
-          "etfs": []
-        },
-        {
-          "ticker": "009828",
-          "name": "中信台日韓PCB",
-          "lots": 6220,
-          "close": 6.7,
-          "chg": "-0.03",
-          "rank": 20,
+          "ticker": "00400A",
+          "name": "主動國泰動能高息",
+          "lots": 22937,
+          "close": 11.75,
+          "chg": "0.72",
+          "rank": 8,
           "etfs": []
         },
         {
           "ticker": "2002",
           "name": "中鋼",
-          "lots": 4728,
-          "close": 17.25,
-          "chg": "-0.1",
-          "rank": 21,
+          "lots": 22133,
+          "close": 18.45,
+          "chg": "1.2",
+          "rank": 9,
           "etfs": []
         },
         {
-          "ticker": "2408",
-          "name": "南亞科",
-          "lots": 4582,
-          "close": 308.0,
-          "chg": "2",
-          "rank": 22,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 1090000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "ticker": "2603",
+          "name": "長榮",
+          "lots": 20911,
+          "close": 254.5,
+          "chg": "5.5",
+          "rank": 10,
+          "etfs": []
         },
         {
-          "ticker": "2881",
-          "name": "富邦金",
-          "lots": 4478,
-          "close": 140.0,
-          "chg": "1.5",
-          "rank": 23,
+          "ticker": "00415A",
+          "name": "主動群益核心50",
+          "lots": 16692,
+          "close": 7.28,
+          "chg": "0.56",
+          "rank": 11,
           "etfs": []
         },
         {
           "ticker": "2880",
           "name": "華南金",
-          "lots": 4352,
-          "close": 42.15,
-          "chg": "-2.05",
+          "lots": 16348,
+          "close": 45.3,
+          "chg": "3.15",
+          "rank": 12,
+          "etfs": []
+        },
+        {
+          "ticker": "009828",
+          "name": "中信台日韓PCB",
+          "lots": 16045,
+          "close": 7.24,
+          "chg": "0.54",
+          "rank": 13,
+          "etfs": []
+        },
+        {
+          "ticker": "2891",
+          "name": "中信金",
+          "lots": 14796,
+          "close": 68.8,
+          "chg": "-0.1",
+          "rank": 14,
+          "etfs": []
+        },
+        {
+          "ticker": "2409",
+          "name": "友達",
+          "lots": 14134,
+          "close": 26.2,
+          "chg": "1.3",
+          "rank": 15,
+          "etfs": []
+        },
+        {
+          "ticker": "00407A",
+          "name": "主動凱基台灣",
+          "lots": 12832,
+          "close": 7.69,
+          "chg": "0.56",
+          "rank": 16,
+          "etfs": []
+        },
+        {
+          "ticker": "00685L",
+          "name": "群益臺灣加權正2",
+          "lots": 12756,
+          "close": 8.91,
+          "chg": "0.73",
+          "rank": 17,
+          "etfs": []
+        },
+        {
+          "ticker": "00992A",
+          "name": "主動群益科技創新",
+          "lots": 12576,
+          "close": 13.33,
+          "chg": "0.94",
+          "rank": 18,
+          "etfs": []
+        },
+        {
+          "ticker": "2887",
+          "name": "台新新光金",
+          "lots": 12448,
+          "close": 34.8,
+          "chg": "0.1",
+          "rank": 19,
+          "etfs": []
+        },
+        {
+          "ticker": "00631L",
+          "name": "元大台灣50正2",
+          "lots": 12351,
+          "close": 27.73,
+          "chg": "2.33",
+          "rank": 20,
+          "etfs": []
+        },
+        {
+          "ticker": "2303",
+          "name": "聯電",
+          "lots": 12242,
+          "close": 91.6,
+          "chg": "4.1",
+          "rank": 21,
+          "etfs": []
+        },
+        {
+          "ticker": "1802",
+          "name": "台玻",
+          "lots": 11697,
+          "close": 62.0,
+          "chg": "5.6",
+          "rank": 22,
+          "etfs": []
+        },
+        {
+          "ticker": "00982A",
+          "name": "主動群益台灣強棒",
+          "lots": 10881,
+          "close": 16.89,
+          "chg": "1.13",
+          "rank": 23,
+          "etfs": []
+        },
+        {
+          "ticker": "00405A",
+          "name": "主動富邦台灣龍耀",
+          "lots": 10493,
+          "close": 6.8,
+          "chg": "0.42",
           "rank": 24,
           "etfs": []
         },
         {
-          "ticker": "1101",
-          "name": "台泥",
-          "lots": 4010,
-          "close": 25.05,
-          "chg": "0.1",
+          "ticker": "6770",
+          "name": "力積電",
+          "lots": 9985,
+          "close": 53.7,
+          "chg": "3.2",
           "rank": 25,
+          "etfs": []
+        },
+        {
+          "ticker": "2610",
+          "name": "華航",
+          "lots": 9536,
+          "close": 22.85,
+          "chg": "1.25",
+          "rank": 26,
+          "etfs": []
+        },
+        {
+          "ticker": "00416A",
+          "name": "主動台新臺灣中小",
+          "lots": 8921,
+          "close": 8.19,
+          "chg": "0.64",
+          "rank": 27,
+          "etfs": []
+        },
+        {
+          "ticker": "5876",
+          "name": "上海商銀",
+          "lots": 8574,
+          "close": 53.1,
+          "chg": "3.3",
+          "rank": 28,
+          "etfs": []
+        },
+        {
+          "ticker": "2408",
+          "name": "南亞科",
+          "lots": 8206,
+          "close": 338.5,
+          "chg": "30.5",
+          "rank": 29,
           "etfs": []
         },
         {
           "ticker": "2344",
           "name": "華邦電",
-          "lots": 3938,
-          "close": 104.0,
-          "chg": "0.5",
-          "rank": 26,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 2935000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "00940",
-          "name": "元大台灣價值高息",
-          "lots": 3649,
-          "close": 11.27,
-          "chg": "-0.02",
-          "rank": 27,
-          "etfs": []
-        },
-        {
-          "ticker": "2313",
-          "name": "華通",
-          "lots": 3505,
-          "close": 184.5,
-          "chg": "16.5",
-          "rank": 28,
-          "etfs": []
-        },
-        {
-          "ticker": "009816",
-          "name": "凱基台灣TOP50",
-          "lots": 3317,
-          "close": 13.67,
-          "chg": "-0.04",
-          "rank": 29,
-          "etfs": []
-        },
-        {
-          "ticker": "00891",
-          "name": "中信關鍵半導體",
-          "lots": 3149,
-          "close": 27.02,
-          "chg": "-0.11",
+          "lots": 8166,
+          "close": 114.0,
+          "chg": "10",
           "rank": 30,
           "etfs": []
         },
         {
-          "ticker": "2324",
-          "name": "仁寶",
-          "lots": 2982,
-          "close": 26.85,
-          "chg": "0.3",
+          "ticker": "00985A",
+          "name": "主動野村台灣50",
+          "lots": 6682,
+          "close": 18.0,
+          "chg": "1.16",
           "rank": 31,
-          "etfs": []
-        },
-        {
-          "ticker": "2542",
-          "name": "興富發",
-          "lots": 2839,
-          "close": 37.35,
-          "chg": "0",
-          "rank": 32,
-          "etfs": []
-        },
-        {
-          "ticker": "00409A",
-          "name": "主動復華全球50",
-          "lots": 2791,
-          "close": 6.63,
-          "chg": "0.08",
-          "rank": 33,
           "etfs": []
         },
         {
           "ticker": "1301",
           "name": "台塑",
-          "lots": 2559,
-          "close": 60.1,
-          "chg": "-0.1",
+          "lots": 6533,
+          "close": 62.5,
+          "chg": "2.4",
+          "rank": 32,
+          "etfs": []
+        },
+        {
+          "ticker": "2885",
+          "name": "元大金",
+          "lots": 6531,
+          "close": 64.2,
+          "chg": "1",
+          "rank": 33,
+          "etfs": []
+        },
+        {
+          "ticker": "00410A",
+          "name": "主動永豐科技趨勢",
+          "lots": 6482,
+          "close": 9.84,
+          "chg": "0.76",
           "rank": 34,
           "etfs": []
         },
         {
-          "ticker": "3189",
-          "name": "景碩",
-          "lots": 2529,
-          "close": 528.0,
-          "chg": "-2",
+          "ticker": "2355",
+          "name": "敬鵬",
+          "lots": 6396,
+          "close": 65.1,
+          "chg": "5.9",
           "rank": 35,
-          "etfs": [
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": -30000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
-          "ticker": "6505",
-          "name": "台塑化",
-          "lots": 2456,
-          "close": 86.3,
-          "chg": "0.4",
+          "ticker": "2356",
+          "name": "英業達",
+          "lots": 6393,
+          "close": 42.4,
+          "chg": "0.5",
           "rank": 36,
           "etfs": []
         },
         {
           "ticker": "2323",
           "name": "中環",
-          "lots": 2360,
-          "close": 11.05,
-          "chg": "-0.1",
+          "lots": 6053,
+          "close": 11.65,
+          "chg": "0.6",
           "rank": 37,
           "etfs": []
         },
         {
-          "ticker": "3481",
-          "name": "群創",
-          "lots": 2290,
-          "close": 32.55,
-          "chg": "-0.25",
+          "ticker": "00712",
+          "name": "復華富時不動產",
+          "lots": 6008,
+          "close": 6.94,
+          "chg": "0.02",
           "rank": 38,
           "etfs": []
         },
         {
-          "ticker": "9910",
-          "name": "豐泰",
-          "lots": 2280,
-          "close": 55.4,
-          "chg": "0.4",
+          "ticker": "00993A",
+          "name": "主動安聯台灣",
+          "lots": 5974,
+          "close": 10.01,
+          "chg": "0.77",
           "rank": 39,
           "etfs": []
         },
         {
-          "ticker": "00412A",
-          "name": "主動安聯亞半導體",
-          "lots": 2267,
-          "close": 6.83,
-          "chg": "0.05",
+          "ticker": "00892",
+          "name": "富邦台灣半導體",
+          "lots": 5405,
+          "close": 29.21,
+          "chg": "1.88",
           "rank": 40,
           "etfs": []
         },
         {
-          "ticker": "8046",
-          "name": "南電",
-          "lots": 2148,
-          "close": 713.0,
-          "chg": "-18",
+          "ticker": "00947",
+          "name": "台新臺灣IC設計",
+          "lots": 5203,
+          "close": 28.5,
+          "chg": "2.33",
           "rank": 41,
-          "etfs": [
-            {
-              "fund_name": "主動統一台股增長",
-              "delta": -2467000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": -24000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": -20000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
-          "ticker": "00400A",
-          "name": "主動國泰動能高息",
-          "lots": 2135,
-          "close": 11.03,
-          "chg": "-0.14",
+          "ticker": "9933",
+          "name": "中鼎",
+          "lots": 5178,
+          "close": 58.3,
+          "chg": "4.2",
           "rank": 42,
+          "etfs": []
+        },
+        {
+          "ticker": "2881",
+          "name": "富邦金",
+          "lots": 5049,
+          "close": 141.0,
+          "chg": "1",
+          "rank": 43,
+          "etfs": []
+        },
+        {
+          "ticker": "5871",
+          "name": "中租-KY",
+          "lots": 5038,
+          "close": 98.5,
+          "chg": "-1.2",
+          "rank": 44,
+          "etfs": []
+        },
+        {
+          "ticker": "00891",
+          "name": "中信關鍵半導體",
+          "lots": 4931,
+          "close": 28.76,
+          "chg": "1.74",
+          "rank": 45,
+          "etfs": []
+        },
+        {
+          "ticker": "8150",
+          "name": "南茂",
+          "lots": 4358,
+          "close": 73.6,
+          "chg": "5",
+          "rank": 46,
           "etfs": []
         },
         {
           "ticker": "4916",
           "name": "事欣科",
-          "lots": 2117,
-          "close": 99.9,
-          "chg": "9",
-          "rank": 43,
-          "etfs": []
-        },
-        {
-          "ticker": "6443",
-          "name": "元晶",
-          "lots": 2047,
-          "close": 25.7,
-          "chg": "1.5",
-          "rank": 44,
-          "etfs": []
-        },
-        {
-          "ticker": "009813",
-          "name": "貝萊德標普卓越50",
-          "lots": 2005,
-          "close": 10.95,
-          "chg": "0.14",
-          "rank": 45,
-          "etfs": []
-        },
-        {
-          "ticker": "2357",
-          "name": "華碩",
-          "lots": 1927,
-          "close": 799.0,
-          "chg": "0",
-          "rank": 46,
-          "etfs": []
-        },
-        {
-          "ticker": "2337",
-          "name": "旺宏",
-          "lots": 1910,
-          "close": 65.4,
-          "chg": "0.2",
+          "lots": 4157,
+          "close": 109.5,
+          "chg": "9.6",
           "rank": 47,
           "etfs": []
         },
         {
-          "ticker": "009821",
-          "name": "野村稀土關鍵資源",
-          "lots": 1757,
-          "close": 10.6,
-          "chg": "0.34",
+          "ticker": "2317",
+          "name": "鴻海",
+          "lots": 4027,
+          "close": 227.5,
+          "chg": "8.5",
           "rank": 48,
           "etfs": []
         },
         {
-          "ticker": "3715",
-          "name": "定穎投控",
-          "lots": 1633,
-          "close": 139.5,
-          "chg": "-4",
+          "ticker": "1605",
+          "name": "華新",
+          "lots": 3725,
+          "close": 30.3,
+          "chg": "1.35",
           "rank": 49,
           "etfs": []
         },
         {
-          "ticker": "00990A",
-          "name": "主動元大AI新經濟",
-          "lots": 1576,
-          "close": 12.22,
-          "chg": "0.14",
+          "ticker": "2327",
+          "name": "國巨*",
+          "lots": 3672,
+          "close": 373.0,
+          "chg": "29",
           "rank": 50,
           "etfs": []
         }
       ],
       "sell": [
         {
-          "ticker": "00406A",
-          "name": "主動中信台灣收益",
-          "lots": -150280,
-          "close": 6.62,
-          "chg": "-0.11",
-          "rank": 1,
-          "etfs": []
-        },
-        {
           "ticker": "2890",
           "name": "永豐金",
-          "lots": -43961,
-          "close": 35.05,
-          "chg": "-0.5",
-          "rank": 2,
+          "lots": -51165,
+          "close": 35.2,
+          "chg": "0.15",
+          "rank": 1,
           "etfs": []
         },
         {
           "ticker": "2892",
           "name": "第一金",
-          "lots": -37921,
-          "close": 35.7,
-          "chg": "-0.95",
-          "rank": 3,
+          "lots": -42662,
+          "close": 35.75,
+          "chg": "0.05",
+          "rank": 2,
           "etfs": []
         },
         {
           "ticker": "2886",
           "name": "兆豐金",
-          "lots": -27460,
-          "close": 47.05,
-          "chg": "-1.2",
+          "lots": -32201,
+          "close": 47.9,
+          "chg": "0.85",
+          "rank": 3,
+          "etfs": []
+        },
+        {
+          "ticker": "00991A",
+          "name": "主動復華未來50",
+          "lots": -27301,
+          "close": 13.25,
+          "chg": "0.93",
           "rank": 4,
+          "etfs": []
+        },
+        {
+          "ticker": "2615",
+          "name": "萬海",
+          "lots": -13405,
+          "close": 97.0,
+          "chg": "-2",
+          "rank": 5,
+          "etfs": []
+        },
+        {
+          "ticker": "2324",
+          "name": "仁寶",
+          "lots": -11036,
+          "close": 26.95,
+          "chg": "0.1",
+          "rank": 6,
+          "etfs": []
+        },
+        {
+          "ticker": "2884",
+          "name": "玉山金",
+          "lots": -10079,
+          "close": 39.55,
+          "chg": "-0.95",
+          "rank": 7,
           "etfs": []
         },
         {
           "ticker": "2412",
           "name": "中華電",
-          "lots": -24273,
-          "close": 165.5,
-          "chg": "-1",
-          "rank": 5,
-          "etfs": []
-        },
-        {
-          "ticker": "2303",
-          "name": "聯電",
-          "lots": -17426,
-          "close": 87.5,
-          "chg": "-1.3",
-          "rank": 6,
-          "etfs": []
-        },
-        {
-          "ticker": "2409",
-          "name": "友達",
-          "lots": -13864,
-          "close": 24.9,
-          "chg": "-0.8",
-          "rank": 7,
-          "etfs": []
-        },
-        {
-          "ticker": "2618",
-          "name": "長榮航",
-          "lots": -12052,
-          "close": 45.45,
-          "chg": "-0.6",
+          "lots": -9926,
+          "close": 165.0,
+          "chg": "-0.5",
           "rank": 8,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": 3000000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "2355",
-          "name": "敬鵬",
-          "lots": -10302,
-          "close": 59.2,
-          "chg": "-1",
-          "rank": 9,
-          "etfs": []
-        },
-        {
-          "ticker": "2330",
-          "name": "台積電",
-          "lots": -8711,
-          "close": 2180.0,
-          "chg": "35",
-          "rank": 10,
-          "etfs": [
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": 100000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": 6000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "2883",
-          "name": "凱基金",
-          "lots": -8275,
-          "close": 29.95,
-          "chg": "-1.15",
-          "rank": 11,
-          "etfs": []
-        },
-        {
-          "ticker": "00992A",
-          "name": "主動群益科技創新",
-          "lots": -8150,
-          "close": 12.39,
-          "chg": "-0.34",
-          "rank": 12,
           "etfs": []
         },
         {
           "ticker": "1216",
           "name": "統一",
-          "lots": -6571,
-          "close": 77.9,
-          "chg": "-0.6",
-          "rank": 13,
-          "etfs": []
-        },
-        {
-          "ticker": "2885",
-          "name": "元大金",
-          "lots": -6017,
-          "close": 63.2,
-          "chg": "-0.6",
-          "rank": 14,
-          "etfs": []
-        },
-        {
-          "ticker": "2367",
-          "name": "燿華",
-          "lots": -5990,
-          "close": 34.1,
-          "chg": "0.15",
-          "rank": 15,
-          "etfs": []
-        },
-        {
-          "ticker": "1402",
-          "name": "遠東新",
-          "lots": -5578,
-          "close": 26.35,
-          "chg": "-0.1",
-          "rank": 16,
-          "etfs": []
-        },
-        {
-          "ticker": "00985A",
-          "name": "主動野村台灣50",
-          "lots": -5048,
-          "close": 16.84,
-          "chg": "-0.24",
-          "rank": 17,
-          "etfs": []
-        },
-        {
-          "ticker": "6285",
-          "name": "啟碁",
-          "lots": -4720,
-          "close": 201.0,
-          "chg": "8",
-          "rank": 18,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 544000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": 75000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "1102",
-          "name": "亞泥",
-          "lots": -4198,
-          "close": 33.2,
-          "chg": "0.15",
-          "rank": 19,
-          "etfs": []
-        },
-        {
-          "ticker": "00415A",
-          "name": "主動群益核心50",
-          "lots": -4150,
-          "close": 6.72,
-          "chg": "-0.11",
-          "rank": 20,
-          "etfs": []
-        },
-        {
-          "ticker": "2105",
-          "name": "正新",
-          "lots": -3849,
-          "close": 29.35,
-          "chg": "0.85",
-          "rank": 21,
-          "etfs": []
-        },
-        {
-          "ticker": "2327",
-          "name": "國巨*",
-          "lots": -3561,
-          "close": 344.0,
-          "chg": "4.5",
-          "rank": 22,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": -300000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
-        },
-        {
-          "ticker": "8150",
-          "name": "南茂",
-          "lots": -3409,
-          "close": 68.6,
-          "chg": "-2.7",
-          "rank": 23,
-          "etfs": []
-        },
-        {
-          "ticker": "3702",
-          "name": "大聯大",
-          "lots": -3290,
-          "close": 78.7,
-          "chg": "0.4",
-          "rank": 24,
-          "etfs": []
-        },
-        {
-          "ticker": "2609",
-          "name": "陽明",
-          "lots": -3109,
-          "close": 55.4,
-          "chg": "-0.9",
-          "rank": 25,
-          "etfs": []
-        },
-        {
-          "ticker": "1802",
-          "name": "台玻",
-          "lots": -3017,
-          "close": 56.4,
-          "chg": "-3.3",
-          "rank": 26,
-          "etfs": []
-        },
-        {
-          "ticker": "00662",
-          "name": "富邦NASDAQ",
-          "lots": -2860,
-          "close": 22.64,
-          "chg": "0.37",
-          "rank": 27,
-          "etfs": []
-        },
-        {
-          "ticker": "00405A",
-          "name": "主動富邦台灣龍耀",
-          "lots": -2808,
-          "close": 6.38,
-          "chg": "-0.15",
-          "rank": 28,
-          "etfs": []
-        },
-        {
-          "ticker": "00993A",
-          "name": "主動安聯台灣",
-          "lots": -2733,
-          "close": 9.24,
-          "chg": "-0.15",
-          "rank": 29,
-          "etfs": []
-        },
-        {
-          "ticker": "3045",
-          "name": "台灣大",
-          "lots": -2693,
-          "close": 123.5,
-          "chg": "-1",
-          "rank": 30,
-          "etfs": []
-        },
-        {
-          "ticker": "3037",
-          "name": "欣興",
-          "lots": -2595,
-          "close": 646.0,
-          "chg": "3",
-          "rank": 31,
-          "etfs": [
-            {
-              "fund_name": "主動凱基台灣",
-              "delta": 60000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": -20000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "00999A",
-          "name": "主動野村臺灣高息",
-          "lots": -2455,
-          "close": 8.4,
-          "chg": "-0.14",
-          "rank": 32,
-          "etfs": []
-        },
-        {
-          "ticker": "00738U",
-          "name": "期元大道瓊白銀",
-          "lots": -2363,
-          "close": 34.49,
-          "chg": "1.54",
-          "rank": 33,
-          "etfs": []
-        },
-        {
-          "ticker": "4958",
-          "name": "臻鼎-KY",
-          "lots": -2348,
-          "close": 346.5,
-          "chg": "-9",
-          "rank": 34,
-          "etfs": [
-            {
-              "fund_name": "主動群益科技創新",
-              "delta": -359000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "00918",
-          "name": "大華優利高填息30",
-          "lots": -2341,
-          "close": 30.18,
-          "chg": "-0.12",
-          "rank": 35,
-          "etfs": []
-        },
-        {
-          "ticker": "2308",
-          "name": "台達電",
-          "lots": -2084,
-          "close": 1125.0,
-          "chg": "5",
-          "rank": 36,
-          "etfs": []
-        },
-        {
-          "ticker": "00407A",
-          "name": "主動凱基台灣",
-          "lots": -2073,
-          "close": 7.13,
-          "chg": "-0.12",
-          "rank": 37,
-          "etfs": []
-        },
-        {
-          "ticker": "00995A",
-          "name": "主動中信台灣卓越",
-          "lots": -2045,
-          "close": 12.0,
-          "chg": "-0.19",
-          "rank": 38,
-          "etfs": []
-        },
-        {
-          "ticker": "3036",
-          "name": "文曄",
-          "lots": -2039,
-          "close": 173.0,
-          "chg": "4.5",
-          "rank": 39,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 1095000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "00929",
-          "name": "復華台灣科技優息",
-          "lots": -1958,
-          "close": 22.89,
-          "chg": "-0.18",
-          "rank": 40,
-          "etfs": []
-        },
-        {
-          "ticker": "2606",
-          "name": "裕民",
-          "lots": -1898,
-          "close": 66.5,
-          "chg": "-1.7",
-          "rank": 41,
+          "lots": -7621,
+          "close": 77.6,
+          "chg": "-0.3",
+          "rank": 9,
           "etfs": []
         },
         {
           "ticker": "2834",
           "name": "臺企銀",
-          "lots": -1852,
-          "close": 16.35,
-          "chg": "-0.15",
-          "rank": 42,
+          "lots": -6295,
+          "close": 16.45,
+          "chg": "0.1",
+          "rank": 10,
           "etfs": []
         },
         {
-          "ticker": "2855",
-          "name": "統一證",
-          "lots": -1829,
-          "close": 44.4,
-          "chg": "-0.85",
-          "rank": 43,
-          "etfs": []
-        },
-        {
-          "ticker": "2451",
-          "name": "創見",
-          "lots": -1668,
-          "close": 239.0,
-          "chg": "2",
-          "rank": 44,
-          "etfs": []
-        },
-        {
-          "ticker": "1718",
-          "name": "中纖",
-          "lots": -1566,
-          "close": 7.81,
-          "chg": "-0.2",
-          "rank": 45,
-          "etfs": []
-        },
-        {
-          "ticker": "00985B",
-          "name": "群益ESG投等債0-5",
-          "lots": -1563,
-          "close": 10.44,
-          "chg": "0.01",
-          "rank": 46,
-          "etfs": []
-        },
-        {
-          "ticker": "2449",
-          "name": "京元電子",
-          "lots": -1559,
-          "close": 184.0,
-          "chg": "-4",
-          "rank": 47,
-          "etfs": []
-        },
-        {
-          "ticker": "00418A",
-          "name": "主動復華台灣新星",
-          "lots": -1537,
-          "close": 8.45,
-          "chg": "-0.14",
-          "rank": 48,
+          "ticker": "1102",
+          "name": "亞泥",
+          "lots": -5404,
+          "close": 32.8,
+          "chg": "-0.4",
+          "rank": 11,
           "etfs": []
         },
         {
           "ticker": "00984D",
           "name": "主動聯博全球非投",
-          "lots": -1529,
-          "close": 9.63,
-          "chg": "-0.01",
-          "rank": 49,
+          "lots": -5271,
+          "close": 9.66,
+          "chg": "0.03",
+          "rank": 12,
+          "etfs": []
+        },
+        {
+          "ticker": "2301",
+          "name": "光寶科",
+          "lots": -5233,
+          "close": 210.5,
+          "chg": "15",
+          "rank": 13,
+          "etfs": []
+        },
+        {
+          "ticker": "2889",
+          "name": "國票金",
+          "lots": -4839,
+          "close": 14.55,
+          "chg": "-0.2",
+          "rank": 14,
+          "etfs": []
+        },
+        {
+          "ticker": "2812",
+          "name": "台中銀",
+          "lots": -4339,
+          "close": 16.05,
+          "chg": "-0.05",
+          "rank": 15,
+          "etfs": []
+        },
+        {
+          "ticker": "2801",
+          "name": "彰銀",
+          "lots": -4237,
+          "close": 25.8,
+          "chg": "0.25",
+          "rank": 16,
+          "etfs": []
+        },
+        {
+          "ticker": "00919",
+          "name": "群益台灣精選高息",
+          "lots": -4078,
+          "close": 28.92,
+          "chg": "0.2",
+          "rank": 17,
+          "etfs": []
+        },
+        {
+          "ticker": "2633",
+          "name": "台灣高鐵",
+          "lots": -4021,
+          "close": 25.35,
+          "chg": "-0.6",
+          "rank": 18,
+          "etfs": []
+        },
+        {
+          "ticker": "2845",
+          "name": "遠東銀",
+          "lots": -3871,
+          "close": 12.1,
+          "chg": "-0.05",
+          "rank": 19,
+          "etfs": []
+        },
+        {
+          "ticker": "6285",
+          "name": "啟碁",
+          "lots": -3757,
+          "close": 216.0,
+          "chg": "15",
+          "rank": 20,
+          "etfs": []
+        },
+        {
+          "ticker": "1314",
+          "name": "中石化",
+          "lots": -3442,
+          "close": 6.79,
+          "chg": "0.01",
+          "rank": 21,
+          "etfs": []
+        },
+        {
+          "ticker": "00409A",
+          "name": "主動復華全球50",
+          "lots": -3213,
+          "close": 6.83,
+          "chg": "0.2",
+          "rank": 22,
+          "etfs": []
+        },
+        {
+          "ticker": "2347",
+          "name": "聯強",
+          "lots": -3123,
+          "close": 73.7,
+          "chg": "1.1",
+          "rank": 23,
+          "etfs": []
+        },
+        {
+          "ticker": "1402",
+          "name": "遠東新",
+          "lots": -2774,
+          "close": 26.2,
+          "chg": "-0.15",
+          "rank": 24,
+          "etfs": []
+        },
+        {
+          "ticker": "2345",
+          "name": "智邦",
+          "lots": -2362,
+          "close": 1620.0,
+          "chg": "65",
+          "rank": 25,
           "etfs": []
         },
         {
           "ticker": "3701",
           "name": "大眾控",
-          "lots": -1508,
-          "close": 58.1,
-          "chg": "5.2",
+          "lots": -2153,
+          "close": 63.9,
+          "chg": "5.8",
+          "rank": 26,
+          "etfs": []
+        },
+        {
+          "ticker": "00830",
+          "name": "國泰費城半導體",
+          "lots": -2026,
+          "close": 68.6,
+          "chg": "1.15",
+          "rank": 27,
+          "etfs": []
+        },
+        {
+          "ticker": "0056",
+          "name": "元大高股息",
+          "lots": -2012,
+          "close": 48.19,
+          "chg": "1.22",
+          "rank": 28,
+          "etfs": []
+        },
+        {
+          "ticker": "3702",
+          "name": "大聯大",
+          "lots": -1899,
+          "close": 80.3,
+          "chg": "1.6",
+          "rank": 29,
+          "etfs": []
+        },
+        {
+          "ticker": "2105",
+          "name": "正新",
+          "lots": -1889,
+          "close": 29.65,
+          "chg": "0.3",
+          "rank": 30,
+          "etfs": []
+        },
+        {
+          "ticker": "00676R",
+          "name": "富邦臺灣加權反1",
+          "lots": -1886,
+          "close": 5.9,
+          "chg": "-0.28",
+          "rank": 31,
+          "etfs": []
+        },
+        {
+          "ticker": "2023",
+          "name": "燁輝",
+          "lots": -1812,
+          "close": 13.2,
+          "chg": "-0.8",
+          "rank": 32,
+          "etfs": []
+        },
+        {
+          "ticker": "2313",
+          "name": "華通",
+          "lots": -1798,
+          "close": 202.5,
+          "chg": "18",
+          "rank": 33,
+          "etfs": []
+        },
+        {
+          "ticker": "2383",
+          "name": "台光電",
+          "lots": -1755,
+          "close": 3965.0,
+          "chg": "360",
+          "rank": 34,
+          "etfs": []
+        },
+        {
+          "ticker": "00918",
+          "name": "大華優利高填息30",
+          "lots": -1622,
+          "close": 30.62,
+          "chg": "0.44",
+          "rank": 35,
+          "etfs": []
+        },
+        {
+          "ticker": "00637L",
+          "name": "元大滬深300正2",
+          "lots": -1558,
+          "close": 16.99,
+          "chg": "0.31",
+          "rank": 36,
+          "etfs": []
+        },
+        {
+          "ticker": "009829",
+          "name": "大華韓國KOSPI50",
+          "lots": -1557,
+          "close": 8.34,
+          "chg": "0.54",
+          "rank": 37,
+          "etfs": []
+        },
+        {
+          "ticker": "2457",
+          "name": "飛宏",
+          "lots": -1482,
+          "close": 15.7,
+          "chg": "0.65",
+          "rank": 38,
+          "etfs": []
+        },
+        {
+          "ticker": "1909",
+          "name": "榮成",
+          "lots": -1462,
+          "close": 8.22,
+          "chg": "0",
+          "rank": 39,
+          "etfs": []
+        },
+        {
+          "ticker": "2308",
+          "name": "台達電",
+          "lots": -1451,
+          "close": 1165.0,
+          "chg": "40",
+          "rank": 40,
+          "etfs": []
+        },
+        {
+          "ticker": "1722",
+          "name": "台肥",
+          "lots": -1446,
+          "close": 36.9,
+          "chg": "-1.1",
+          "rank": 41,
+          "etfs": []
+        },
+        {
+          "ticker": "1708",
+          "name": "東鹼",
+          "lots": -1353,
+          "close": 46.8,
+          "chg": "1.8",
+          "rank": 42,
+          "etfs": []
+        },
+        {
+          "ticker": "00632R",
+          "name": "元大台灣50反1",
+          "lots": -1286,
+          "close": 10.74,
+          "chg": "-0.51",
+          "rank": 43,
+          "etfs": []
+        },
+        {
+          "ticker": "2316",
+          "name": "楠梓電",
+          "lots": -1159,
+          "close": 128.5,
+          "chg": "6",
+          "rank": 44,
+          "etfs": []
+        },
+        {
+          "ticker": "6278",
+          "name": "台表科",
+          "lots": -1104,
+          "close": 184.0,
+          "chg": "16.5",
+          "rank": 45,
+          "etfs": []
+        },
+        {
+          "ticker": "1434",
+          "name": "福懋",
+          "lots": -1099,
+          "close": 15.95,
+          "chg": "-0.2",
+          "rank": 46,
+          "etfs": []
+        },
+        {
+          "ticker": "00982T",
+          "name": "平衡兆豐台美動能",
+          "lots": -1078,
+          "close": 12.77,
+          "chg": "0.09",
+          "rank": 47,
+          "etfs": []
+        },
+        {
+          "ticker": "6669",
+          "name": "緯穎",
+          "lots": -1017,
+          "close": 1735.0,
+          "chg": "65",
+          "rank": 48,
+          "etfs": []
+        },
+        {
+          "ticker": "2385",
+          "name": "群光",
+          "lots": -957,
+          "close": 97.6,
+          "chg": "-3.4",
+          "rank": 49,
+          "etfs": []
+        },
+        {
+          "ticker": "9904",
+          "name": "寶成",
+          "lots": -952,
+          "close": 25.1,
+          "chg": "0",
           "rank": 50,
           "etfs": []
         }
@@ -217340,934 +216509,901 @@
         {
           "ticker": "00937B",
           "name": "群益ESG投等債20+",
-          "lots": 8699,
-          "close": 14.26,
-          "chg": "-0.05",
+          "lots": 14768,
+          "close": 14.24,
+          "chg": "-0.02",
           "rank": 1,
           "etfs": []
         },
         {
-          "ticker": "00795B",
-          "name": "中信美國公債20年",
-          "lots": 8370,
-          "close": 26.65,
-          "chg": "-0.07",
+          "ticker": "1815",
+          "name": "富喬",
+          "lots": 6570,
+          "close": 113.5,
+          "chg": "10",
           "rank": 2,
-          "etfs": []
-        },
-        {
-          "ticker": "00687B",
-          "name": "國泰20年美債",
-          "lots": 4061,
-          "close": 27.82,
-          "chg": "-0.16",
-          "rank": 3,
-          "etfs": []
-        },
-        {
-          "ticker": "00948B",
-          "name": "中信優息投資級債",
-          "lots": 3359,
-          "close": 9.21,
-          "chg": "-0.02",
-          "rank": 4,
-          "etfs": []
-        },
-        {
-          "ticker": "5347",
-          "name": "世界",
-          "lots": 2557,
-          "close": 121.5,
-          "chg": "2",
-          "rank": 5,
-          "etfs": []
-        },
-        {
-          "ticker": "00933B",
-          "name": "國泰10Y+金融債",
-          "lots": 2490,
-          "close": 15.79,
-          "chg": "-0.04",
-          "rank": 6,
-          "etfs": []
-        },
-        {
-          "ticker": "00981B",
-          "name": "第一金優選非投債",
-          "lots": 2165,
-          "close": 8.94,
-          "chg": "0.02",
-          "rank": 7,
-          "etfs": []
-        },
-        {
-          "ticker": "6190",
-          "name": "萬泰科",
-          "lots": 2159,
-          "close": 68.0,
-          "chg": "6.1",
-          "rank": 8,
-          "etfs": []
-        },
-        {
-          "ticker": "00998A",
-          "name": "主動復華金融股息",
-          "lots": 2139,
-          "close": 15.85,
-          "chg": "0.11",
-          "rank": 9,
-          "etfs": []
-        },
-        {
-          "ticker": "00950B",
-          "name": "凱基A級公司債",
-          "lots": 2083,
-          "close": 13.92,
-          "chg": "-0.03",
-          "rank": 10,
-          "etfs": []
-        },
-        {
-          "ticker": "00970B",
-          "name": "台新BBB投等債20+",
-          "lots": 1990,
-          "close": 9.06,
-          "chg": "-0.02",
-          "rank": 11,
-          "etfs": []
-        },
-        {
-          "ticker": "00877",
-          "name": "復華中國5G",
-          "lots": 1965,
-          "close": 24.54,
-          "chg": "2.18",
-          "rank": 12,
-          "etfs": []
-        },
-        {
-          "ticker": "00740B",
-          "name": "富邦全球投等債",
-          "lots": 1879,
-          "close": 37.33,
-          "chg": "-0.08",
-          "rank": 13,
-          "etfs": []
-        },
-        {
-          "ticker": "00958B",
-          "name": "永豐ESG銀行債15+",
-          "lots": 1734,
-          "close": 9.11,
-          "chg": "0",
-          "rank": 14,
-          "etfs": []
-        },
-        {
-          "ticker": "6274",
-          "name": "台燿",
-          "lots": 1576,
-          "close": 759.0,
-          "chg": "-35",
-          "rank": 15,
-          "etfs": [
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": -30000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動兆豐台灣豐收",
-              "delta": 10000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "00722B",
-          "name": "群益投資級電信債",
-          "lots": 1353,
-          "close": 34.12,
-          "chg": "-0.08",
-          "rank": 16,
-          "etfs": []
-        },
-        {
-          "ticker": "00696B",
-          "name": "富邦美債20年",
-          "lots": 1254,
-          "close": 28.86,
-          "chg": "-0.16",
-          "rank": 17,
-          "etfs": []
-        },
-        {
-          "ticker": "00887",
-          "name": "永豐中國科技50大",
-          "lots": 1229,
-          "close": 13.07,
-          "chg": "0.85",
-          "rank": 18,
-          "etfs": []
-        },
-        {
-          "ticker": "00968B",
-          "name": "元大優息投等債",
-          "lots": 1146,
-          "close": 9.04,
-          "chg": "-0.02",
-          "rank": 19,
-          "etfs": []
-        },
-        {
-          "ticker": "00751B",
-          "name": "元大AAA至A公司債",
-          "lots": 885,
-          "close": 30.85,
-          "chg": "-0.08",
-          "rank": 20,
-          "etfs": []
-        },
-        {
-          "ticker": "00725B",
-          "name": "國泰投資級公司債",
-          "lots": 807,
-          "close": 34.05,
-          "chg": "-0.1",
-          "rank": 21,
-          "etfs": []
-        },
-        {
-          "ticker": "00772B",
-          "name": "中信高評級公司債",
-          "lots": 784,
-          "close": 33.03,
-          "chg": "-0.07",
-          "rank": 22,
-          "etfs": []
-        },
-        {
-          "ticker": "00942B",
-          "name": "台新美A公司債20+",
-          "lots": 781,
-          "close": 14.01,
-          "chg": "-0.02",
-          "rank": 23,
-          "etfs": []
-        },
-        {
-          "ticker": "6187",
-          "name": "萬潤",
-          "lots": 774,
-          "close": 693.0,
-          "chg": "-22",
-          "rank": 24,
-          "etfs": [
-            {
-              "fund_name": "主動群益科技創新",
-              "delta": -92000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
-        },
-        {
-          "ticker": "3264",
-          "name": "欣銓",
-          "lots": 751,
-          "close": 153.0,
-          "chg": "-3",
-          "rank": 25,
-          "etfs": []
-        },
-        {
-          "ticker": "00746B",
-          "name": "富邦A級公司債",
-          "lots": 720,
-          "close": 35.01,
-          "chg": "-0.09",
-          "rank": 26,
-          "etfs": []
-        },
-        {
-          "ticker": "3374",
-          "name": "精材",
-          "lots": 688,
-          "close": 330.5,
-          "chg": "-9.5",
-          "rank": 27,
-          "etfs": []
-        },
-        {
-          "ticker": "00720B",
-          "name": "元大投資級公司債",
-          "lots": 614,
-          "close": 32.2,
-          "chg": "-0.07",
-          "rank": 28,
-          "etfs": []
-        },
-        {
-          "ticker": "00984B",
-          "name": "大華優利美A債15",
-          "lots": 588,
-          "close": 16.04,
-          "chg": "-0.02",
-          "rank": 29,
-          "etfs": []
-        },
-        {
-          "ticker": "00862B",
-          "name": "中信投資級公司債",
-          "lots": 470,
-          "close": 30.83,
-          "chg": "-0.04",
-          "rank": 30,
-          "etfs": []
-        },
-        {
-          "ticker": "00966B",
-          "name": "統一ESG投等債15+",
-          "lots": 452,
-          "close": 13.6,
-          "chg": "-0.03",
-          "rank": 31,
-          "etfs": []
-        },
-        {
-          "ticker": "3105",
-          "name": "穩懋",
-          "lots": 450,
-          "close": 444.5,
-          "chg": "0",
-          "rank": 32,
-          "etfs": [
-            {
-              "fund_name": "主動永豐科技趨勢",
-              "delta": 80000,
-              "is_new": true,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": 8000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "00411A",
-          "name": "主動統一前沿科技",
-          "lots": 449,
-          "close": 8.31,
-          "chg": "0.11",
-          "rank": 33,
-          "etfs": []
-        },
-        {
-          "ticker": "6244",
-          "name": "茂迪",
-          "lots": 418,
-          "close": 17.55,
-          "chg": "0.75",
-          "rank": 34,
-          "etfs": []
-        },
-        {
-          "ticker": "00723B",
-          "name": "群益投資級科技債",
-          "lots": 409,
-          "close": 28.87,
-          "chg": "-0.06",
-          "rank": 35,
-          "etfs": []
-        },
-        {
-          "ticker": "009807",
-          "name": "台新標普科技精選",
-          "lots": 408,
-          "close": 14.52,
-          "chg": "0.28",
-          "rank": 36,
-          "etfs": []
-        },
-        {
-          "ticker": "6121",
-          "name": "新普",
-          "lots": 402,
-          "close": 283.5,
-          "chg": "-3",
-          "rank": 37,
-          "etfs": []
-        },
-        {
-          "ticker": "00773B",
-          "name": "中信優先金融債",
-          "lots": 385,
-          "close": 35.31,
-          "chg": "-0.07",
-          "rank": 38,
-          "etfs": []
-        },
-        {
-          "ticker": "00931B",
-          "name": "統一美債20年",
-          "lots": 376,
-          "close": 13.41,
-          "chg": "-0.07",
-          "rank": 39,
-          "etfs": []
-        },
-        {
-          "ticker": "00858",
-          "name": "永豐美國500大",
-          "lots": 337,
-          "close": 35.0,
-          "chg": "0.38",
-          "rank": 40,
-          "etfs": []
-        },
-        {
-          "ticker": "00724B",
-          "name": "群益投資級金融債",
-          "lots": 334,
-          "close": 33.08,
-          "chg": "-0.15",
-          "rank": 41,
           "etfs": []
         },
         {
           "ticker": "5314",
           "name": "世紀*",
-          "lots": 330,
-          "close": 19.8,
-          "chg": "-0.25",
-          "rank": 42,
+          "lots": 4874,
+          "close": 21.0,
+          "chg": "1.2",
+          "rank": 3,
           "etfs": []
         },
         {
-          "ticker": "00761B",
-          "name": "國泰A級公司債",
-          "lots": 313,
-          "close": 33.51,
-          "chg": "-0.11",
-          "rank": 43,
+          "ticker": "009823",
+          "name": "群益S＆P500",
+          "lots": 3926,
+          "close": 10.32,
+          "chg": "0.07",
+          "rank": 4,
           "etfs": []
         },
         {
-          "ticker": "3441",
-          "name": "聯一光",
-          "lots": 305,
-          "close": 151.0,
-          "chg": "13.5",
-          "rank": 44,
+          "ticker": "3374",
+          "name": "精材",
+          "lots": 3490,
+          "close": 362.5,
+          "chg": "32",
+          "rank": 5,
           "etfs": []
         },
         {
-          "ticker": "00981D",
-          "name": "主動中信非投等債",
-          "lots": 282,
-          "close": 10.07,
-          "chg": "0",
-          "rank": 45,
+          "ticker": "5347",
+          "name": "世界",
+          "lots": 2844,
+          "close": 128.5,
+          "chg": "7",
+          "rank": 6,
+          "etfs": []
+        },
+        {
+          "ticker": "1785",
+          "name": "光洋科",
+          "lots": 2696,
+          "close": 84.3,
+          "chg": "5.8",
+          "rank": 7,
+          "etfs": []
+        },
+        {
+          "ticker": "3105",
+          "name": "穩懋",
+          "lots": 1941,
+          "close": 488.5,
+          "chg": "44",
+          "rank": 8,
+          "etfs": []
+        },
+        {
+          "ticker": "8069",
+          "name": "元太",
+          "lots": 1727,
+          "close": 128.5,
+          "chg": "4",
+          "rank": 9,
+          "etfs": []
+        },
+        {
+          "ticker": "6182",
+          "name": "合晶",
+          "lots": 1468,
+          "close": 69.0,
+          "chg": "5.7",
+          "rank": 10,
+          "etfs": []
+        },
+        {
+          "ticker": "8358",
+          "name": "金居",
+          "lots": 1403,
+          "close": 287.0,
+          "chg": "26",
+          "rank": 11,
+          "etfs": []
+        },
+        {
+          "ticker": "6274",
+          "name": "台燿",
+          "lots": 1241,
+          "close": 800.0,
+          "chg": "41",
+          "rank": 12,
+          "etfs": []
+        },
+        {
+          "ticker": "5864",
+          "name": "致和證",
+          "lots": 1215,
+          "close": 24.35,
+          "chg": "1.1",
+          "rank": 13,
+          "etfs": []
+        },
+        {
+          "ticker": "6147",
+          "name": "頎邦",
+          "lots": 1175,
+          "close": 139.5,
+          "chg": "10",
+          "rank": 14,
+          "etfs": []
+        },
+        {
+          "ticker": "8932",
+          "name": "智通*",
+          "lots": 1134,
+          "close": 53.1,
+          "chg": "4.8",
+          "rank": 15,
+          "etfs": []
+        },
+        {
+          "ticker": "3264",
+          "name": "欣銓",
+          "lots": 1035,
+          "close": 164.0,
+          "chg": "11",
+          "rank": 16,
+          "etfs": []
+        },
+        {
+          "ticker": "3324",
+          "name": "雙鴻",
+          "lots": 945,
+          "close": 872.0,
+          "chg": "71",
+          "rank": 17,
+          "etfs": []
+        },
+        {
+          "ticker": "5340",
+          "name": "建榮",
+          "lots": 935,
+          "close": 73.0,
+          "chg": "6.6",
+          "rank": 18,
+          "etfs": []
+        },
+        {
+          "ticker": "5202",
+          "name": "力新",
+          "lots": 913,
+          "close": 17.1,
+          "chg": "1.55",
+          "rank": 19,
+          "etfs": []
+        },
+        {
+          "ticker": "6173",
+          "name": "信昌電",
+          "lots": 912,
+          "close": 157.5,
+          "chg": "14",
+          "rank": 20,
+          "etfs": []
+        },
+        {
+          "ticker": "6217",
+          "name": "中探針",
+          "lots": 862,
+          "close": 100.0,
+          "chg": "8.7",
+          "rank": 21,
+          "etfs": []
+        },
+        {
+          "ticker": "8111",
+          "name": "立碁",
+          "lots": 856,
+          "close": 61.3,
+          "chg": "5.5",
+          "rank": 22,
+          "etfs": []
+        },
+        {
+          "ticker": "6221",
+          "name": "晉泰",
+          "lots": 854,
+          "close": 33.3,
+          "chg": "3",
+          "rank": 23,
           "etfs": []
         },
         {
           "ticker": "3293",
           "name": "鈊象",
-          "lots": 278,
-          "close": 781.0,
-          "chg": "-3",
-          "rank": 46,
+          "lots": 845,
+          "close": 810.0,
+          "chg": "29",
+          "rank": 24,
           "etfs": []
         },
         {
-          "ticker": "00888",
-          "name": "永豐台灣ESG",
-          "lots": 249,
-          "close": 26.36,
-          "chg": "-0.18",
-          "rank": 47,
+          "ticker": "5425",
+          "name": "台半",
+          "lots": 803,
+          "close": 69.9,
+          "chg": "3.9",
+          "rank": 25,
+          "etfs": []
+        },
+        {
+          "ticker": "6140",
+          "name": "訊達",
+          "lots": 747,
+          "close": 31.65,
+          "chg": "1.5",
+          "rank": 26,
+          "etfs": []
+        },
+        {
+          "ticker": "6148",
+          "name": "驊宏資",
+          "lots": 731,
+          "close": 47.65,
+          "chg": "2.8",
+          "rank": 27,
+          "etfs": []
+        },
+        {
+          "ticker": "6188",
+          "name": "廣明",
+          "lots": 699,
+          "close": 46.05,
+          "chg": "3.6",
+          "rank": 28,
+          "etfs": []
+        },
+        {
+          "ticker": "00720B",
+          "name": "元大投資級公司債",
+          "lots": 669,
+          "close": 32.07,
+          "chg": "-0.13",
+          "rank": 29,
+          "etfs": []
+        },
+        {
+          "ticker": "5498",
+          "name": "凱崴",
+          "lots": 630,
+          "close": 40.45,
+          "chg": "3.65",
+          "rank": 30,
+          "etfs": []
+        },
+        {
+          "ticker": "00679B",
+          "name": "元大美債20年",
+          "lots": 619,
+          "close": 26.37,
+          "chg": "-0.16",
+          "rank": 31,
           "etfs": []
         },
         {
           "ticker": "8415",
           "name": "大國鋼",
-          "lots": 217,
-          "close": 42.5,
-          "chg": "-0.1",
+          "lots": 616,
+          "close": 43.05,
+          "chg": "0.55",
+          "rank": 32,
+          "etfs": []
+        },
+        {
+          "ticker": "00725B",
+          "name": "國泰投資級公司債",
+          "lots": 581,
+          "close": 33.99,
+          "chg": "-0.06",
+          "rank": 33,
+          "etfs": []
+        },
+        {
+          "ticker": "00989B",
+          "name": "台新美國非投等債",
+          "lots": 579,
+          "close": 9.76,
+          "chg": "0",
+          "rank": 34,
+          "etfs": []
+        },
+        {
+          "ticker": "5351",
+          "name": "鈺創",
+          "lots": 572,
+          "close": 94.1,
+          "chg": "2.8",
+          "rank": 35,
+          "etfs": []
+        },
+        {
+          "ticker": "4979",
+          "name": "華星光",
+          "lots": 557,
+          "close": 296.0,
+          "chg": "26.5",
+          "rank": 36,
+          "etfs": []
+        },
+        {
+          "ticker": "00722B",
+          "name": "群益投資級電信債",
+          "lots": 539,
+          "close": 34.04,
+          "chg": "-0.08",
+          "rank": 37,
+          "etfs": []
+        },
+        {
+          "ticker": "6207",
+          "name": "雷科",
+          "lots": 534,
+          "close": 84.2,
+          "chg": "5.2",
+          "rank": 38,
+          "etfs": []
+        },
+        {
+          "ticker": "00696B",
+          "name": "富邦美債20年",
+          "lots": 525,
+          "close": 28.69,
+          "chg": "-0.17",
+          "rank": 39,
+          "etfs": []
+        },
+        {
+          "ticker": "6548",
+          "name": "長科*",
+          "lots": 524,
+          "close": 62.5,
+          "chg": "3.8",
+          "rank": 40,
+          "etfs": []
+        },
+        {
+          "ticker": "5289",
+          "name": "宜鼎",
+          "lots": 523,
+          "close": 849.0,
+          "chg": "65",
+          "rank": 41,
+          "etfs": []
+        },
+        {
+          "ticker": "3707",
+          "name": "漢磊",
+          "lots": 520,
+          "close": 49.65,
+          "chg": "3.15",
+          "rank": 42,
+          "etfs": []
+        },
+        {
+          "ticker": "00740B",
+          "name": "富邦全球投等債",
+          "lots": 515,
+          "close": 37.27,
+          "chg": "-0.06",
+          "rank": 43,
+          "etfs": []
+        },
+        {
+          "ticker": "8089",
+          "name": "康全電訊",
+          "lots": 483,
+          "close": 29.1,
+          "chg": "1",
+          "rank": 44,
+          "etfs": []
+        },
+        {
+          "ticker": "00888",
+          "name": "永豐台灣ESG",
+          "lots": 482,
+          "close": 27.65,
+          "chg": "1.29",
+          "rank": 45,
+          "etfs": []
+        },
+        {
+          "ticker": "00958B",
+          "name": "永豐ESG銀行債15+",
+          "lots": 465,
+          "close": 9.09,
+          "chg": "-0.02",
+          "rank": 46,
+          "etfs": []
+        },
+        {
+          "ticker": "8086",
+          "name": "宏捷科",
+          "lots": 431,
+          "close": 91.2,
+          "chg": "5.3",
+          "rank": 47,
+          "etfs": []
+        },
+        {
+          "ticker": "00687B",
+          "name": "國泰20年美債",
+          "lots": 409,
+          "close": 27.68,
+          "chg": "-0.14",
           "rank": 48,
           "etfs": []
         },
         {
-          "ticker": "2221",
-          "name": "大甲",
-          "lots": 214,
-          "close": 113.0,
-          "chg": "-5",
+          "ticker": "00751B",
+          "name": "元大AAA至A公司債",
+          "lots": 408,
+          "close": 30.74,
+          "chg": "-0.11",
           "rank": 49,
           "etfs": []
         },
         {
-          "ticker": "8936",
-          "name": "國統",
-          "lots": 212,
-          "close": 33.3,
-          "chg": "0.1",
+          "ticker": "8054",
+          "name": "安國",
+          "lots": 402,
+          "close": 58.7,
+          "chg": "3.1",
           "rank": 50,
           "etfs": []
         }
       ],
       "sell": [
         {
-          "ticker": "1815",
-          "name": "富喬",
-          "lots": -2184,
-          "close": 103.5,
-          "chg": "-4",
+          "ticker": "00887",
+          "name": "永豐中國科技50大",
+          "lots": -1850,
+          "close": 13.75,
+          "chg": "0.68",
           "rank": 1,
           "etfs": []
         },
         {
-          "ticker": "8299",
-          "name": "群聯",
-          "lots": -1878,
-          "close": 1580.0,
-          "chg": "-50",
+          "ticker": "00877",
+          "name": "復華中國5G",
+          "lots": -1540,
+          "close": 26.28,
+          "chg": "1.74",
           "rank": 2,
           "etfs": []
         },
         {
           "ticker": "3260",
           "name": "威剛",
-          "lots": -1685,
-          "close": 275.5,
-          "chg": "12.5",
+          "lots": -1302,
+          "close": 282.0,
+          "chg": "6.5",
           "rank": 3,
           "etfs": []
         },
         {
-          "ticker": "5457",
-          "name": "宣德",
-          "lots": -1330,
-          "close": 30.1,
-          "chg": "1.7",
+          "ticker": "8299",
+          "name": "群聯",
+          "lots": -1180,
+          "close": 1735.0,
+          "chg": "155",
           "rank": 4,
           "etfs": []
         },
         {
-          "ticker": "00679B",
-          "name": "元大美債20年",
-          "lots": -1131,
-          "close": 26.53,
-          "chg": "-0.11",
+          "ticker": "00981B",
+          "name": "第一金優選非投債",
+          "lots": -1093,
+          "close": 8.93,
+          "chg": "-0.01",
           "rank": 5,
           "etfs": []
         },
         {
           "ticker": "00719B",
           "name": "元大美債1-3",
-          "lots": -1122,
-          "close": 32.11,
-          "chg": "0.01",
+          "lots": -1092,
+          "close": 32.08,
+          "chg": "-0.03",
           "rank": 6,
           "etfs": []
         },
         {
-          "ticker": "6140",
-          "name": "訊達",
-          "lots": -1023,
-          "close": 30.15,
-          "chg": "-3.35",
+          "ticker": "6488",
+          "name": "環球晶",
+          "lots": -905,
+          "close": 562.0,
+          "chg": "51",
           "rank": 7,
           "etfs": []
         },
         {
-          "ticker": "8358",
-          "name": "金居",
-          "lots": -915,
-          "close": 261.0,
-          "chg": "-7.5",
+          "ticker": "5009",
+          "name": "榮剛",
+          "lots": -780,
+          "close": 28.6,
+          "chg": "-0.05",
           "rank": 8,
           "etfs": []
         },
         {
-          "ticker": "5351",
-          "name": "鈺創",
-          "lots": -914,
-          "close": 91.3,
-          "chg": "0",
+          "ticker": "00411A",
+          "name": "主動統一前沿科技",
+          "lots": -555,
+          "close": 8.48,
+          "chg": "0.17",
           "rank": 9,
           "etfs": []
         },
         {
-          "ticker": "8089",
-          "name": "康全電訊",
-          "lots": -734,
-          "close": 28.1,
-          "chg": "-3.1",
+          "ticker": "6547",
+          "name": "高端疫苗",
+          "lots": -539,
+          "close": 41.5,
+          "chg": "-0.7",
           "rank": 10,
-          "etfs": []
-        },
-        {
-          "ticker": "8932",
-          "name": "智通*",
-          "lots": -728,
-          "close": 48.3,
-          "chg": "-3.7",
-          "rank": 11,
-          "etfs": []
-        },
-        {
-          "ticker": "00864B",
-          "name": "中信美國公債0-1",
-          "lots": -682,
-          "close": 47.72,
-          "chg": "0.22",
-          "rank": 12,
-          "etfs": []
-        },
-        {
-          "ticker": "00859B",
-          "name": "群益0-1年美債",
-          "lots": -516,
-          "close": 42.4,
-          "chg": "-0.03",
-          "rank": 13,
-          "etfs": []
-        },
-        {
-          "ticker": "5864",
-          "name": "致和證",
-          "lots": -429,
-          "close": 23.25,
-          "chg": "-1.25",
-          "rank": 14,
-          "etfs": []
-        },
-        {
-          "ticker": "5475",
-          "name": "德宏",
-          "lots": -421,
-          "close": 144.0,
-          "chg": "-8",
-          "rank": 15,
-          "etfs": []
-        },
-        {
-          "ticker": "8111",
-          "name": "立碁",
-          "lots": -406,
-          "close": 55.8,
-          "chg": "-3.1",
-          "rank": 16,
-          "etfs": []
-        },
-        {
-          "ticker": "6548",
-          "name": "長科*",
-          "lots": -386,
-          "close": 58.7,
-          "chg": "0",
-          "rank": 17,
-          "etfs": []
-        },
-        {
-          "ticker": "4167",
-          "name": "松瑞藥",
-          "lots": -385,
-          "close": 16.15,
-          "chg": "-0.25",
-          "rank": 18,
-          "etfs": []
-        },
-        {
-          "ticker": "6026",
-          "name": "福邦證",
-          "lots": -372,
-          "close": 14.2,
-          "chg": "-0.2",
-          "rank": 19,
-          "etfs": []
-        },
-        {
-          "ticker": "5904",
-          "name": "寶雅*",
-          "lots": -339,
-          "close": 68.7,
-          "chg": "-0.9",
-          "rank": 20,
-          "etfs": []
-        },
-        {
-          "ticker": "3324",
-          "name": "雙鴻",
-          "lots": -338,
-          "close": 801.0,
-          "chg": "-57",
-          "rank": 21,
-          "etfs": []
-        },
-        {
-          "ticker": "6290",
-          "name": "良維",
-          "lots": -317,
-          "close": 155.0,
-          "chg": "-1",
-          "rank": 22,
-          "etfs": []
-        },
-        {
-          "ticker": "1595",
-          "name": "川寶",
-          "lots": -305,
-          "close": 50.8,
-          "chg": "1.3",
-          "rank": 23,
-          "etfs": []
-        },
-        {
-          "ticker": "3211",
-          "name": "順達",
-          "lots": -302,
-          "close": 185.0,
-          "chg": "-2",
-          "rank": 24,
-          "etfs": []
-        },
-        {
-          "ticker": "3221",
-          "name": "台嘉碩",
-          "lots": -298,
-          "close": 36.0,
-          "chg": "3.25",
-          "rank": 25,
-          "etfs": []
-        },
-        {
-          "ticker": "5202",
-          "name": "力新",
-          "lots": -292,
-          "close": 15.55,
-          "chg": "-1.25",
-          "rank": 26,
-          "etfs": []
-        },
-        {
-          "ticker": "4931",
-          "name": "新盛力",
-          "lots": -289,
-          "close": 137.0,
-          "chg": "-4.5",
-          "rank": 27,
-          "etfs": []
-        },
-        {
-          "ticker": "8086",
-          "name": "宏捷科",
-          "lots": -288,
-          "close": 85.9,
-          "chg": "-1.6",
-          "rank": 28,
-          "etfs": []
-        },
-        {
-          "ticker": "6147",
-          "name": "頎邦",
-          "lots": -287,
-          "close": 129.5,
-          "chg": "-2.5",
-          "rank": 29,
-          "etfs": []
-        },
-        {
-          "ticker": "4105",
-          "name": "東洋",
-          "lots": -274,
-          "close": 79.9,
-          "chg": "-0.8",
-          "rank": 30,
-          "etfs": []
-        },
-        {
-          "ticker": "1336",
-          "name": "台翰",
-          "lots": -270,
-          "close": 14.3,
-          "chg": "0.15",
-          "rank": 31,
-          "etfs": []
-        },
-        {
-          "ticker": "7767",
-          "name": "仁大資訊",
-          "lots": -266,
-          "close": 58.0,
-          "chg": "1.3",
-          "rank": 32,
-          "etfs": []
-        },
-        {
-          "ticker": "6584",
-          "name": "南俊國際",
-          "lots": -266,
-          "close": 286.0,
-          "chg": "-8.5",
-          "rank": 33,
           "etfs": []
         },
         {
           "ticker": "5483",
           "name": "中美晶",
-          "lots": -265,
-          "close": 141.5,
-          "chg": "-2",
-          "rank": 34,
+          "lots": -491,
+          "close": 149.0,
+          "chg": "7.5",
+          "rank": 11,
+          "etfs": []
+        },
+        {
+          "ticker": "5512",
+          "name": "力麒",
+          "lots": -430,
+          "close": 6.07,
+          "chg": "-0.06",
+          "rank": 12,
+          "etfs": []
+        },
+        {
+          "ticker": "6290",
+          "name": "良維",
+          "lots": -400,
+          "close": 169.0,
+          "chg": "14",
+          "rank": 13,
+          "etfs": []
+        },
+        {
+          "ticker": "6538",
+          "name": "倉和",
+          "lots": -388,
+          "close": 207.5,
+          "chg": "9.5",
+          "rank": 14,
+          "etfs": []
+        },
+        {
+          "ticker": "3221",
+          "name": "台嘉碩",
+          "lots": -386,
+          "close": 39.6,
+          "chg": "3.6",
+          "rank": 15,
           "etfs": []
         },
         {
           "ticker": "4909",
           "name": "新復興",
-          "lots": -233,
-          "close": 30.1,
-          "chg": "2.7",
-          "rank": 35,
+          "lots": -367,
+          "close": 31.7,
+          "chg": "1.6",
+          "rank": 16,
           "etfs": []
         },
         {
-          "ticker": "6609",
-          "name": "瀧澤科",
-          "lots": -229,
-          "close": 36.95,
-          "chg": "-1.3",
-          "rank": 36,
+          "ticker": "5457",
+          "name": "宣德",
+          "lots": -366,
+          "close": 31.65,
+          "chg": "1.55",
+          "rank": 17,
           "etfs": []
         },
         {
-          "ticker": "3236",
-          "name": "千如",
-          "lots": -228,
-          "close": 32.0,
-          "chg": "0.75",
-          "rank": 37,
+          "ticker": "009815",
+          "name": "大華美國MAG7+",
+          "lots": -345,
+          "close": 10.85,
+          "chg": "0.07",
+          "rank": 18,
           "etfs": []
         },
         {
-          "ticker": "3498",
-          "name": "陽程",
+          "ticker": "6588",
+          "name": "東典光電",
+          "lots": -335,
+          "close": 74.0,
+          "chg": "6.7",
+          "rank": 19,
+          "etfs": []
+        },
+        {
+          "ticker": "3211",
+          "name": "順達",
+          "lots": -324,
+          "close": 197.5,
+          "chg": "12.5",
+          "rank": 20,
+          "etfs": []
+        },
+        {
+          "ticker": "6803",
+          "name": "崑鼎",
+          "lots": -297,
+          "close": 243.5,
+          "chg": "-9.5",
+          "rank": 21,
+          "etfs": []
+        },
+        {
+          "ticker": "3265",
+          "name": "台星科",
+          "lots": -291,
+          "close": 128.5,
+          "chg": "11",
+          "rank": 22,
+          "etfs": []
+        },
+        {
+          "ticker": "5309",
+          "name": "系統電",
+          "lots": -279,
+          "close": 42.95,
+          "chg": "3.9",
+          "rank": 23,
+          "etfs": []
+        },
+        {
+          "ticker": "4966",
+          "name": "譜瑞-KY",
+          "lots": -272,
+          "close": 384.5,
+          "chg": "-2",
+          "rank": 24,
+          "etfs": []
+        },
+        {
+          "ticker": "6121",
+          "name": "新普",
+          "lots": -254,
+          "close": 281.5,
+          "chg": "-2",
+          "rank": 25,
+          "etfs": []
+        },
+        {
+          "ticker": "3363",
+          "name": "上詮",
+          "lots": -231,
+          "close": 286.5,
+          "chg": "26",
+          "rank": 26,
+          "etfs": []
+        },
+        {
+          "ticker": "3691",
+          "name": "碩禾",
+          "lots": -226,
+          "close": 125.0,
+          "chg": "11",
+          "rank": 27,
+          "etfs": []
+        },
+        {
+          "ticker": "3163",
+          "name": "波若威",
+          "lots": -225,
+          "close": 391.0,
+          "chg": "35.5",
+          "rank": 28,
+          "etfs": []
+        },
+        {
+          "ticker": "6233",
+          "name": "旺玖",
+          "lots": -219,
+          "close": 25.6,
+          "chg": "-0.2",
+          "rank": 29,
+          "etfs": []
+        },
+        {
+          "ticker": "7767",
+          "name": "仁大資訊",
           "lots": -206,
-          "close": 141.0,
-          "chg": "-0.5",
-          "rank": 38,
+          "close": 59.0,
+          "chg": "1",
+          "rank": 30,
           "etfs": []
         },
         {
-          "ticker": "6173",
-          "name": "信昌電",
-          "lots": -205,
-          "close": 143.5,
-          "chg": "-4.5",
-          "rank": 39,
-          "etfs": []
-        },
-        {
-          "ticker": "8069",
-          "name": "元太",
-          "lots": -197,
-          "close": 124.5,
-          "chg": "-2.5",
-          "rank": 40,
-          "etfs": []
-        },
-        {
-          "ticker": "6016",
-          "name": "康和證",
-          "lots": -192,
-          "close": 16.75,
-          "chg": "-0.4",
-          "rank": 41,
-          "etfs": []
-        },
-        {
-          "ticker": "4114",
-          "name": "健喬",
-          "lots": -186,
-          "close": 24.7,
-          "chg": "-0.25",
-          "rank": 42,
-          "etfs": []
-        },
-        {
-          "ticker": "8099",
-          "name": "大世科",
+          "ticker": "3441",
+          "name": "聯一光",
           "lots": -174,
-          "close": 146.5,
-          "chg": "13",
-          "rank": 43,
+          "close": 166.0,
+          "chg": "15",
+          "rank": 31,
+          "etfs": []
+        },
+        {
+          "ticker": "5230",
+          "name": "雷笛克光學",
+          "lots": -166,
+          "close": 32.2,
+          "chg": "2.9",
+          "rank": 32,
+          "etfs": []
+        },
+        {
+          "ticker": "6517",
+          "name": "保勝光學",
+          "lots": -162,
+          "close": 50.8,
+          "chg": "-1",
+          "rank": 33,
           "etfs": []
         },
         {
           "ticker": "3624",
           "name": "光頡",
-          "lots": -169,
-          "close": 93.0,
-          "chg": "-1.1",
+          "lots": -150,
+          "close": 98.5,
+          "chg": "5.5",
+          "rank": 34,
+          "etfs": []
+        },
+        {
+          "ticker": "8071",
+          "name": "能率網通",
+          "lots": -148,
+          "close": 14.55,
+          "chg": "0.75",
+          "rank": 35,
+          "etfs": []
+        },
+        {
+          "ticker": "8289",
+          "name": "泰藝",
+          "lots": -128,
+          "close": 41.1,
+          "chg": "3.7",
+          "rank": 36,
+          "etfs": []
+        },
+        {
+          "ticker": "4991",
+          "name": "環宇-KY",
+          "lots": -117,
+          "close": 268.5,
+          "chg": "24",
+          "rank": 37,
+          "etfs": []
+        },
+        {
+          "ticker": "4128",
+          "name": "中天",
+          "lots": -110,
+          "close": 11.65,
+          "chg": "0.2",
+          "rank": 38,
+          "etfs": []
+        },
+        {
+          "ticker": "8050",
+          "name": "廣積",
+          "lots": -101,
+          "close": 49.8,
+          "chg": "0.9",
+          "rank": 39,
+          "etfs": []
+        },
+        {
+          "ticker": "3259",
+          "name": "鑫創",
+          "lots": -100,
+          "close": 5.39,
+          "chg": "0.49",
+          "rank": 40,
+          "etfs": []
+        },
+        {
+          "ticker": "4743",
+          "name": "合一",
+          "lots": -99,
+          "close": 38.5,
+          "chg": "0.55",
+          "rank": 41,
+          "etfs": []
+        },
+        {
+          "ticker": "00859B",
+          "name": "群益0-1年美債",
+          "lots": -95,
+          "close": 42.35,
+          "chg": "-0.05",
+          "rank": 42,
+          "etfs": []
+        },
+        {
+          "ticker": "6170",
+          "name": "統振",
+          "lots": -93,
+          "close": 48.3,
+          "chg": "-0.4",
+          "rank": 43,
+          "etfs": []
+        },
+        {
+          "ticker": "6167",
+          "name": "久正",
+          "lots": -89,
+          "close": 9.62,
+          "chg": "-0.01",
           "rank": 44,
           "etfs": []
         },
         {
-          "ticker": "3147",
-          "name": "大綜",
-          "lots": -169,
-          "close": 256.5,
-          "chg": "-13",
+          "ticker": "00697B",
+          "name": "元大美債7-10",
+          "lots": -88,
+          "close": 36.16,
+          "chg": "0",
           "rank": 45,
           "etfs": []
         },
         {
-          "ticker": "6245",
-          "name": "立端",
-          "lots": -168,
-          "close": 73.1,
-          "chg": "-2.6",
+          "ticker": "00988B",
+          "name": "玉山嚴選非投債",
+          "lots": -86,
+          "close": 18.69,
+          "chg": "0.05",
           "rank": 46,
           "etfs": []
         },
         {
-          "ticker": "6199",
-          "name": "天品",
-          "lots": -165,
-          "close": 173.0,
-          "chg": "0",
+          "ticker": "3693",
+          "name": "營邦",
+          "lots": -83,
+          "close": 500.0,
+          "chg": "36.5",
           "rank": 47,
           "etfs": []
         },
         {
-          "ticker": "5425",
-          "name": "台半",
-          "lots": -154,
-          "close": 66.0,
-          "chg": "-1.1",
+          "ticker": "5274",
+          "name": "信驊",
+          "lots": -83,
+          "close": 10560.0,
+          "chg": "960",
           "rank": 48,
           "etfs": []
         },
         {
-          "ticker": "6179",
-          "name": "亞通",
-          "lots": -154,
-          "close": 25.85,
-          "chg": "-0.75",
+          "ticker": "4506",
+          "name": "崇友",
+          "lots": -80,
+          "close": 108.0,
+          "chg": "-1.5",
           "rank": 49,
           "etfs": []
         },
         {
-          "ticker": "5498",
-          "name": "凱崴",
-          "lots": -153,
-          "close": 36.8,
+          "ticker": "5287",
+          "name": "數字",
+          "lots": -79,
+          "close": 119.0,
           "chg": "-1",
           "rank": 50,
           "etfs": []
@@ -218275,1001 +217411,232 @@
       ]
     },
     "cross": {
-      "buy": [
-        {
-          "ticker": "3105",
-          "name": "穩懋",
-          "lots": 450,
-          "close": 444.5,
-          "chg": "0",
-          "rank": 32,
-          "etfs": [
-            {
-              "fund_name": "主動永豐科技趨勢",
-              "delta": 80000,
-              "is_new": true,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動中信台灣卓越",
-              "delta": 8000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "2408",
-          "name": "南亞科",
-          "lots": 4582,
-          "close": 308.0,
-          "chg": "2",
-          "rank": 22,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 1090000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2344",
-          "name": "華邦電",
-          "lots": 3938,
-          "close": 104.0,
-          "chg": "0.5",
-          "rank": 26,
-          "etfs": [
-            {
-              "fund_name": "主動野村台灣50",
-              "delta": 2935000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "6274",
-          "name": "台燿",
-          "lots": 1576,
-          "close": 759.0,
-          "chg": "-35",
-          "rank": 15,
-          "etfs": [
-            {
-              "fund_name": "主動兆豐台灣豐收",
-              "delta": 10000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        }
-      ],
-      "sell": [
-        {
-          "ticker": "2327",
-          "name": "國巨*",
-          "lots": -3561,
-          "close": 344.0,
-          "chg": "4.5",
-          "rank": 22,
-          "etfs": [
-            {
-              "fund_name": "主動復華未來50",
-              "delta": -300000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3037",
-          "name": "欣興",
-          "lots": -2595,
-          "close": 646.0,
-          "chg": "3",
-          "rank": 31,
-          "etfs": [
-            {
-              "fund_name": "主動中信台灣收益",
-              "delta": -20000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "4958",
-          "name": "臻鼎-KY",
-          "lots": -2348,
-          "close": 346.5,
-          "chg": "-9",
-          "rank": 34,
-          "etfs": [
-            {
-              "fund_name": "主動群益科技創新",
-              "delta": -359000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        }
-      ]
+      "buy": [],
+      "sell": []
     },
-    "etf_same_day": [
-      "00401A",
-      "00403A",
-      "00406A",
-      "00407A",
-      "00408A",
-      "00410A",
-      "00418A",
-      "00981A",
-      "00982A",
-      "00985A",
-      "00991A",
-      "00992A",
-      "00993A",
-      "00994A",
-      "00995A",
-      "00996A"
-    ],
+    "etf_same_day": [],
     "etf_other_day": [
+      "00401A(2026-11-27)",
+      "00403A(2026-11-27)",
+      "00406A(2026-11-27)",
+      "00407A(2026-11-27)",
+      "00408A(2026-11-27)",
       "00409A(2026-11-26)",
+      "00410A(2026-11-27)",
       "00412A(2026-11-26)",
-      "00990A(2026-11-26)"
+      "00418A(2026-11-27)",
+      "00981A(2026-11-27)",
+      "00982A(2026-11-27)",
+      "00985A(2026-11-27)",
+      "00990A(2026-11-26)",
+      "00991A(2026-11-27)",
+      "00992A(2026-11-27)",
+      "00993A(2026-11-27)",
+      "00994A(2026-11-27)",
+      "00995A(2026-11-27)",
+      "00996A(2026-11-27)"
     ]
   },
   "co": {
-    "data_date": "2026-11-27",
-    "source": "full",
+    "data_date": "2026-11-30",
+    "source": "rank",
     "buy": [
       {
-        "ticker": "2317",
-        "name": "鴻海",
+        "ticker": "2303",
+        "name": "聯電",
         "market": "上市",
-        "close": 219.0,
-        "chg": "+2.50",
-        "f_lots": 8216,
-        "t_lots": 275,
-        "amount": 18.6,
-        "pct_vol": 24.8,
+        "close": 91.6,
+        "chg": "4.1",
+        "f_lots": 12242,
+        "f_rank": 21,
+        "t_lots": 19266,
+        "t_rank": 5,
+        "amount": 28.86,
+        "pct_vol": null,
         "etfs": []
       },
       {
-        "ticker": "2408",
-        "name": "南亞科",
+        "ticker": "2618",
+        "name": "長榮航",
         "market": "上市",
-        "close": 308.0,
-        "chg": "+2.00",
-        "f_lots": 4582,
-        "t_lots": 1254,
-        "amount": 17.98,
-        "pct_vol": 17.1,
-        "etfs": [
-          {
-            "fund_name": "主動野村台灣50",
-            "delta": 1090000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
-      },
-      {
-        "ticker": "2313",
-        "name": "華通",
-        "market": "上市",
-        "close": 184.5,
-        "chg": "+16.50",
-        "f_lots": 3505,
-        "t_lots": 2423,
-        "amount": 10.94,
-        "pct_vol": 12.3,
+        "close": 49.95,
+        "chg": "4.5",
+        "f_lots": 25604,
+        "f_rank": 5,
+        "t_lots": 11869,
+        "t_rank": 6,
+        "amount": 18.72,
+        "pct_vol": null,
         "etfs": []
-      },
-      {
-        "ticker": "2301",
-        "name": "光寶科",
-        "market": "上市",
-        "close": 195.5,
-        "chg": "-3.00",
-        "f_lots": 1243,
-        "t_lots": 3315,
-        "amount": 8.91,
-        "pct_vol": 26.6,
-        "etfs": []
-      },
-      {
-        "ticker": "2344",
-        "name": "華邦電",
-        "market": "上市",
-        "close": 104.0,
-        "chg": "+0.50",
-        "f_lots": 3938,
-        "t_lots": 3015,
-        "amount": 7.23,
-        "pct_vol": 12.0,
-        "etfs": [
-          {
-            "fund_name": "主動野村台灣50",
-            "delta": 2935000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
       },
       {
         "ticker": "3105",
         "name": "穩懋",
         "market": "上櫃",
-        "close": 444.5,
-        "chg": "0.00",
-        "f_lots": 450,
-        "t_lots": 1144,
-        "amount": 7.08,
-        "pct_vol": 3.0,
-        "etfs": [
-          {
-            "fund_name": "主動永豐科技趨勢",
-            "delta": 80000,
-            "is_new": true,
-            "is_removed": false
-          },
-          {
-            "fund_name": "主動中信台灣卓越",
-            "delta": 8000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
-      },
-      {
-        "ticker": "2404",
-        "name": "漢唐",
-        "market": "上市",
-        "close": 928.0,
-        "chg": "+18.00",
-        "f_lots": 183,
-        "t_lots": 161,
-        "amount": 3.19,
-        "pct_vol": 34.3,
-        "etfs": [
-          {
-            "fund_name": "主動復華未來50",
-            "delta": 150000,
-            "is_new": true,
-            "is_removed": false
-          }
-        ]
-      },
-      {
-        "ticker": "6505",
-        "name": "台塑化",
-        "market": "上市",
-        "close": 86.3,
-        "chg": "+0.40",
-        "f_lots": 2456,
-        "t_lots": 33,
-        "amount": 2.15,
-        "pct_vol": 17.1,
-        "etfs": []
-      },
-      {
-        "ticker": "2455",
-        "name": "全新",
-        "market": "上市",
-        "close": 287.0,
-        "chg": "-7.50",
-        "f_lots": 557,
-        "t_lots": 5,
-        "amount": 1.61,
-        "pct_vol": 10.9,
-        "etfs": []
-      },
-      {
-        "ticker": "2337",
-        "name": "旺宏",
-        "market": "上市",
-        "close": 65.4,
-        "chg": "+0.20",
-        "f_lots": 1910,
-        "t_lots": 9,
-        "amount": 1.25,
-        "pct_vol": 5.7,
-        "etfs": []
-      },
-      {
-        "ticker": "4904",
-        "name": "遠傳",
-        "market": "上市",
-        "close": 104.0,
-        "chg": "-0.50",
-        "f_lots": 1114,
-        "t_lots": 20,
-        "amount": 1.18,
-        "pct_vol": 23.5,
-        "etfs": []
-      },
-      {
-        "ticker": "1101",
-        "name": "台泥",
-        "market": "上市",
-        "close": 25.05,
-        "chg": "+0.10",
-        "f_lots": 4010,
-        "t_lots": 25,
-        "amount": 1.01,
-        "pct_vol": 28.3,
-        "etfs": []
-      },
-      {
-        "ticker": "6415",
-        "name": "矽力*-KY",
-        "market": "上市",
-        "close": 324.0,
-        "chg": "+7.50",
-        "f_lots": 255,
-        "t_lots": 1,
-        "amount": 0.83,
-        "pct_vol": 7.1,
-        "etfs": []
-      },
-      {
-        "ticker": "2002",
-        "name": "中鋼",
-        "market": "上市",
-        "close": 17.25,
-        "chg": "-0.10",
-        "f_lots": 4728,
-        "t_lots": 44,
-        "amount": 0.82,
-        "pct_vol": 24.0,
-        "etfs": []
-      },
-      {
-        "ticker": "2324",
-        "name": "仁寶",
-        "market": "上市",
-        "close": 26.85,
-        "chg": "+0.30",
-        "f_lots": 2982,
-        "t_lots": 20,
-        "amount": 0.81,
-        "pct_vol": 12.8,
+        "close": 488.5,
+        "chg": "44",
+        "f_lots": 1941,
+        "f_rank": 8,
+        "t_lots": 1884,
+        "t_rank": 2,
+        "amount": 18.69,
+        "pct_vol": null,
         "etfs": []
       },
       {
         "ticker": "3481",
         "name": "群創",
         "market": "上市",
-        "close": 32.55,
-        "chg": "-0.25",
-        "f_lots": 2290,
-        "t_lots": 17,
-        "amount": 0.75,
-        "pct_vol": 3.2,
+        "close": 35.45,
+        "chg": "2.9",
+        "f_lots": 22983,
+        "f_rank": 7,
+        "t_lots": 1226,
+        "t_rank": 22,
+        "amount": 8.58,
+        "pct_vol": null,
         "etfs": []
       },
       {
-        "ticker": "2027",
-        "name": "大成鋼",
-        "market": "上市",
-        "close": 43.95,
-        "chg": "-0.05",
-        "f_lots": 955,
-        "t_lots": 361,
-        "amount": 0.58,
-        "pct_vol": 27.5,
-        "etfs": []
-      },
-      {
-        "ticker": "3023",
-        "name": "信邦",
-        "market": "上市",
-        "close": 267.5,
-        "chg": "+5.00",
-        "f_lots": 124,
-        "t_lots": 52,
-        "amount": 0.47,
-        "pct_vol": 29.7,
-        "etfs": []
-      },
-      {
-        "ticker": "3533",
-        "name": "嘉澤",
-        "market": "上市",
-        "close": 1560.0,
-        "chg": "-15.00",
-        "f_lots": 18,
-        "t_lots": 10,
-        "amount": 0.43,
-        "pct_vol": 4.4,
-        "etfs": []
-      },
-      {
-        "ticker": "6446",
-        "name": "藥華藥",
-        "market": "上市",
-        "close": 1160.0,
-        "chg": "-15.00",
-        "f_lots": 34,
-        "t_lots": 1,
-        "amount": 0.4,
-        "pct_vol": 2.4,
-        "etfs": []
-      },
-      {
-        "ticker": "4961",
-        "name": "天鈺",
-        "market": "上市",
-        "close": 173.0,
-        "chg": "+1.00",
-        "f_lots": 81,
-        "t_lots": 113,
-        "amount": 0.33,
-        "pct_vol": 26.7,
-        "etfs": []
-      },
-      {
-        "ticker": "1513",
-        "name": "中興電",
-        "market": "上市",
-        "close": 137.0,
-        "chg": "-1.00",
-        "f_lots": 131,
-        "t_lots": 88,
-        "amount": 0.3,
-        "pct_vol": 22.9,
-        "etfs": []
-      },
-      {
-        "ticker": "5234",
-        "name": "達興材料",
-        "market": "上市",
-        "close": 219.0,
-        "chg": "-1.50",
-        "f_lots": 115,
-        "t_lots": 4,
-        "amount": 0.26,
-        "pct_vol": 42.8,
-        "etfs": []
-      },
-      {
-        "ticker": "2352",
-        "name": "佳世達",
-        "market": "上市",
-        "close": 24.6,
-        "chg": "0.00",
-        "f_lots": 1010,
-        "t_lots": 1,
-        "amount": 0.25,
-        "pct_vol": 31.8,
-        "etfs": []
-      },
-      {
-        "ticker": "5880",
-        "name": "合庫金",
-        "market": "上市",
-        "close": 26.3,
-        "chg": "-0.05",
-        "f_lots": 778,
-        "t_lots": 88,
-        "amount": 0.23,
-        "pct_vol": 7.4,
-        "etfs": []
-      },
-      {
-        "ticker": "2441",
-        "name": "超豐",
-        "market": "上市",
-        "close": 97.0,
-        "chg": "-1.90",
-        "f_lots": 101,
-        "t_lots": 111,
-        "amount": 0.21,
-        "pct_vol": 9.3,
-        "etfs": []
-      },
-      {
-        "ticker": "8454",
-        "name": "富邦媒",
-        "market": "上市",
-        "close": 205.0,
-        "chg": "+1.50",
-        "f_lots": 4,
-        "t_lots": 100,
-        "amount": 0.21,
-        "pct_vol": 28.2,
-        "etfs": []
-      },
-      {
-        "ticker": "8070",
-        "name": "長華*",
-        "market": "上市",
-        "close": 42.55,
-        "chg": "-0.05",
-        "f_lots": 412,
-        "t_lots": 1,
-        "amount": 0.18,
-        "pct_vol": 36.3,
-        "etfs": []
-      },
-      {
-        "ticker": "6239",
-        "name": "力成",
-        "market": "上市",
-        "close": 203.5,
-        "chg": "-3.00",
-        "f_lots": 81,
-        "t_lots": 3,
-        "amount": 0.17,
-        "pct_vol": 2.4,
-        "etfs": []
-      },
-      {
-        "ticker": "6789",
-        "name": "采鈺",
-        "market": "上市",
-        "close": 323.5,
-        "chg": "-7.50",
-        "f_lots": 38,
-        "t_lots": 2,
-        "amount": 0.13,
-        "pct_vol": 8.8,
-        "etfs": []
-      },
-      {
-        "ticker": "2801",
-        "name": "彰銀",
-        "market": "上市",
-        "close": 25.55,
-        "chg": "-0.15",
-        "f_lots": 456,
-        "t_lots": 24,
-        "amount": 0.12,
-        "pct_vol": 4.8,
-        "etfs": []
-      },
-      {
-        "ticker": "2439",
-        "name": "美律",
-        "market": "上市",
-        "close": 62.0,
-        "chg": "+0.10",
-        "f_lots": 181,
-        "t_lots": 1,
-        "amount": 0.11,
-        "pct_vol": 23.3,
-        "etfs": []
-      },
-      {
-        "ticker": "4174",
-        "name": "浩鼎",
+        "ticker": "3293",
+        "name": "鈊象",
         "market": "上櫃",
-        "close": 65.5,
-        "chg": "+5.90",
-        "f_lots": 6,
-        "t_lots": 157,
-        "amount": 0.11,
-        "pct_vol": 7.4,
+        "close": 810.0,
+        "chg": "29",
+        "f_lots": 845,
+        "f_rank": 24,
+        "t_lots": 55,
+        "t_rank": 10,
+        "amount": 7.29,
+        "pct_vol": null,
         "etfs": []
       },
       {
-        "ticker": "2548",
-        "name": "華固",
+        "ticker": "2610",
+        "name": "華航",
         "market": "上市",
-        "close": 93.7,
-        "chg": "+0.40",
-        "f_lots": 110,
-        "t_lots": 1,
-        "amount": 0.1,
-        "pct_vol": 14.8,
-        "etfs": []
-      },
-      {
-        "ticker": "4915",
-        "name": "致伸",
-        "market": "上市",
-        "close": 43.65,
-        "chg": "+0.15",
-        "f_lots": 121,
-        "t_lots": 2,
-        "amount": 0.05,
-        "pct_vol": 8.4,
-        "etfs": []
-      },
-      {
-        "ticker": "2015",
-        "name": "豐興",
-        "market": "上市",
-        "close": 63.3,
-        "chg": "+0.30",
-        "f_lots": 83,
-        "t_lots": 1,
-        "amount": 0.05,
-        "pct_vol": 45.6,
-        "etfs": []
-      },
-      {
-        "ticker": "3704",
-        "name": "合勤控",
-        "market": "上市",
-        "close": 33.0,
-        "chg": "-0.45",
-        "f_lots": 84,
-        "t_lots": 1,
-        "amount": 0.03,
-        "pct_vol": 7.4,
-        "etfs": []
-      },
-      {
-        "ticker": "2329",
-        "name": "華泰",
-        "market": "上市",
-        "close": 31.75,
-        "chg": "-0.55",
-        "f_lots": 31,
-        "t_lots": 2,
-        "amount": 0.01,
-        "pct_vol": 3.5,
-        "etfs": []
-      },
-      {
-        "ticker": "6177",
-        "name": "達麗",
-        "market": "上市",
-        "close": 42.55,
-        "chg": "+0.40",
-        "f_lots": 19,
-        "t_lots": 2,
-        "amount": 0.01,
-        "pct_vol": 6.5,
-        "etfs": []
-      },
-      {
-        "ticker": "3152",
-        "name": "璟德",
-        "market": "上櫃",
-        "close": 188.0,
-        "chg": "-2.00",
-        "f_lots": 2,
-        "t_lots": 5,
-        "amount": 0.01,
-        "pct_vol": 8.8,
-        "etfs": []
-      }
-    ],
-    "sell": [
-      {
-        "ticker": "2327",
-        "name": "國巨*",
-        "market": "上市",
-        "close": 344.0,
-        "chg": "+4.50",
-        "f_lots": -3561,
-        "t_lots": -750,
-        "amount": -14.83,
-        "pct_vol": -10.3,
-        "etfs": [
-          {
-            "fund_name": "主動復華未來50",
-            "delta": -300000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ]
-      },
-      {
-        "ticker": "3661",
-        "name": "世芯-KY",
-        "market": "上市",
-        "close": 3595.0,
-        "chg": "-140.00",
-        "f_lots": -208,
-        "t_lots": -6,
-        "amount": -7.69,
-        "pct_vol": -8.4,
-        "etfs": []
-      },
-      {
-        "ticker": "3324",
-        "name": "雙鴻",
-        "market": "上櫃",
-        "close": 801.0,
-        "chg": "-57.00",
-        "f_lots": -338,
-        "t_lots": -311,
-        "amount": -5.2,
-        "pct_vol": -16.5,
-        "etfs": []
-      },
-      {
-        "ticker": "3443",
-        "name": "創意",
-        "market": "上市",
-        "close": 5090.0,
-        "chg": "-300.00",
-        "f_lots": -31,
-        "t_lots": -45,
-        "amount": -3.84,
-        "pct_vol": -6.3,
-        "etfs": [
-          {
-            "fund_name": "主動復華未來50",
-            "delta": -30000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ]
-      },
-      {
-        "ticker": "2382",
-        "name": "廣達",
-        "market": "上市",
-        "close": 278.0,
-        "chg": "-3.00",
-        "f_lots": -455,
-        "t_lots": -878,
-        "amount": -3.71,
-        "pct_vol": -14.3,
-        "etfs": []
-      },
-      {
-        "ticker": "2492",
-        "name": "華新科",
-        "market": "上市",
-        "close": 208.5,
-        "chg": "-1.50",
-        "f_lots": -767,
-        "t_lots": -472,
-        "amount": -2.58,
-        "pct_vol": -6.0,
-        "etfs": []
-      },
-      {
-        "ticker": "8358",
-        "name": "金居",
-        "market": "上櫃",
-        "close": 261.0,
-        "chg": "-7.50",
-        "f_lots": -915,
-        "t_lots": -22,
-        "amount": -2.45,
-        "pct_vol": -6.9,
-        "etfs": []
-      },
-      {
-        "ticker": "2376",
-        "name": "技嘉",
-        "market": "上市",
-        "close": 273.5,
-        "chg": "0.00",
-        "f_lots": -317,
-        "t_lots": -233,
-        "amount": -1.5,
-        "pct_vol": -9.6,
-        "etfs": [
-          {
-            "fund_name": "主動群益科技創新",
-            "delta": -29000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
-      },
-      {
-        "ticker": "4979",
-        "name": "華星光",
-        "market": "上櫃",
-        "close": 269.5,
-        "chg": "-9.50",
-        "f_lots": -99,
-        "t_lots": -419,
-        "amount": -1.4,
-        "pct_vol": -11.2,
-        "etfs": []
-      },
-      {
-        "ticker": "5289",
-        "name": "宜鼎",
-        "market": "上櫃",
-        "close": 784.0,
-        "chg": "-11.00",
-        "f_lots": -57,
-        "t_lots": -51,
-        "amount": -0.85,
-        "pct_vol": -8.4,
-        "etfs": [
-          {
-            "fund_name": "主動群益科技創新",
-            "delta": -51000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
-      },
-      {
-        "ticker": "2481",
-        "name": "強茂",
-        "market": "上市",
-        "close": 91.8,
-        "chg": "-1.80",
-        "f_lots": -374,
-        "t_lots": -260,
-        "amount": -0.58,
-        "pct_vol": -15.3,
-        "etfs": []
-      },
-      {
-        "ticker": "2637",
-        "name": "慧洋-KY",
-        "market": "上市",
-        "close": 88.0,
-        "chg": "-1.50",
-        "f_lots": -372,
-        "t_lots": -2,
-        "amount": -0.33,
-        "pct_vol": -38.1,
-        "etfs": []
-      },
-      {
-        "ticker": "7751",
-        "name": "竑騰",
-        "market": "上櫃",
-        "close": 844.0,
-        "chg": "-50.00",
-        "f_lots": -6,
-        "t_lots": -25,
-        "amount": -0.26,
-        "pct_vol": -24.3,
-        "etfs": [
-          {
-            "fund_name": "主動兆豐台灣豐收",
-            "delta": -15000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
-      },
-      {
-        "ticker": "5904",
-        "name": "寶雅*",
-        "market": "上櫃",
-        "close": 68.7,
-        "chg": "-0.90",
-        "f_lots": -339,
-        "t_lots": -23,
-        "amount": -0.25,
-        "pct_vol": -20.4,
+        "close": 22.85,
+        "chg": "1.25",
+        "f_lots": 9536,
+        "f_rank": 26,
+        "t_lots": 6411,
+        "t_rank": 9,
+        "amount": 3.64,
+        "pct_vol": null,
         "etfs": []
       },
       {
         "ticker": "8069",
         "name": "元太",
         "market": "上櫃",
-        "close": 124.5,
-        "chg": "-2.50",
-        "f_lots": -197,
-        "t_lots": -2,
-        "amount": -0.25,
-        "pct_vol": -4.0,
+        "close": 128.5,
+        "chg": "4",
+        "f_lots": 1727,
+        "f_rank": 9,
+        "t_lots": 57,
+        "t_rank": 9,
+        "amount": 2.29,
+        "pct_vol": null,
         "etfs": []
       },
       {
-        "ticker": "6620",
-        "name": "漢達",
+        "ticker": "4979",
+        "name": "華星光",
         "market": "上櫃",
-        "close": 79.5,
-        "chg": "-3.80",
-        "f_lots": -124,
-        "t_lots": -150,
-        "amount": -0.22,
-        "pct_vol": -22.3,
+        "close": 296.0,
+        "chg": "26.5",
+        "f_lots": 557,
+        "f_rank": 36,
+        "t_lots": 21,
+        "t_rank": 16,
+        "amount": 1.71,
+        "pct_vol": null,
         "etfs": []
-      },
+      }
+    ],
+    "sell": [
       {
-        "ticker": "2436",
-        "name": "偉詮電",
-        "market": "上市",
-        "close": 46.25,
-        "chg": "-0.75",
-        "f_lots": -253,
-        "t_lots": -66,
-        "amount": -0.15,
-        "pct_vol": -29.9,
-        "etfs": []
-      },
-      {
-        "ticker": "6214",
-        "name": "精誠",
-        "market": "上市",
-        "close": 170.5,
-        "chg": "-2.00",
-        "f_lots": -35,
-        "t_lots": -1,
-        "amount": -0.06,
-        "pct_vol": -10.6,
-        "etfs": []
-      },
-      {
-        "ticker": "2072",
-        "name": "世紀能源",
-        "market": "上市",
-        "close": 72.6,
-        "chg": "-0.40",
-        "f_lots": -40,
-        "t_lots": -38,
-        "amount": -0.06,
-        "pct_vol": -13.1,
-        "etfs": []
-      },
-      {
-        "ticker": "9945",
-        "name": "潤泰新",
-        "market": "上市",
-        "close": 25.7,
-        "chg": "-0.35",
-        "f_lots": -174,
-        "t_lots": -11,
-        "amount": -0.05,
-        "pct_vol": -5.6,
-        "etfs": []
-      },
-      {
-        "ticker": "6414",
-        "name": "樺漢",
-        "market": "上市",
-        "close": 312.5,
-        "chg": "-3.00",
-        "f_lots": -14,
-        "t_lots": -1,
-        "amount": -0.05,
-        "pct_vol": -5.0,
-        "etfs": []
-      },
-      {
-        "ticker": "8112",
-        "name": "至上",
-        "market": "上市",
-        "close": 78.5,
-        "chg": "-0.50",
-        "f_lots": -46,
-        "t_lots": -6,
-        "amount": -0.04,
-        "pct_vol": -2.4,
-        "etfs": []
-      },
-      {
-        "ticker": "4933",
-        "name": "友輝",
+        "ticker": "6488",
+        "name": "環球晶",
         "market": "上櫃",
-        "close": 34.15,
-        "chg": "-1.35",
-        "f_lots": -31,
-        "t_lots": -25,
-        "amount": -0.02,
-        "pct_vol": -57.1,
+        "close": 562.0,
+        "chg": "51",
+        "f_lots": -905,
+        "f_rank": 7,
+        "t_lots": -1,
+        "t_rank": 34,
+        "amount": -5.09,
+        "pct_vol": null,
         "etfs": []
       },
       {
-        "ticker": "3703",
-        "name": "欣陸",
+        "ticker": "2884",
+        "name": "玉山金",
         "market": "上市",
-        "close": 21.2,
-        "chg": "+0.20",
-        "f_lots": -35,
+        "close": 39.55,
+        "chg": "-0.95",
+        "f_lots": -10079,
+        "f_rank": 7,
+        "t_lots": -554,
+        "t_rank": 35,
+        "amount": -4.21,
+        "pct_vol": null,
+        "etfs": []
+      },
+      {
+        "ticker": "5483",
+        "name": "中美晶",
+        "market": "上櫃",
+        "close": 149.0,
+        "chg": "7.5",
+        "f_lots": -491,
+        "f_rank": 11,
+        "t_lots": -556,
+        "t_rank": 5,
+        "amount": -1.56,
+        "pct_vol": null,
+        "etfs": []
+      },
+      {
+        "ticker": "2801",
+        "name": "彰銀",
+        "market": "上市",
+        "close": 25.8,
+        "chg": "0.25",
+        "f_lots": -4237,
+        "f_rank": 16,
+        "t_lots": -717,
+        "t_rank": 30,
+        "amount": -1.28,
+        "pct_vol": null,
+        "etfs": []
+      },
+      {
+        "ticker": "1402",
+        "name": "遠東新",
+        "market": "上市",
+        "close": 26.2,
+        "chg": "-0.15",
+        "f_lots": -2774,
+        "f_rank": 24,
+        "t_lots": -305,
+        "t_rank": 39,
+        "amount": -0.81,
+        "pct_vol": null,
+        "etfs": []
+      },
+      {
+        "ticker": "5287",
+        "name": "數字",
+        "market": "上櫃",
+        "close": 119.0,
+        "chg": "-1",
+        "f_lots": -79,
+        "f_rank": 50,
         "t_lots": -1,
-        "amount": -0.01,
-        "pct_vol": -8.6,
+        "t_rank": 35,
+        "amount": -0.1,
+        "pct_vol": null,
         "etfs": []
       }
     ],
