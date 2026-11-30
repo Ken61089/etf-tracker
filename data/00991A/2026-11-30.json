@@ -375,20 +375,20 @@
         "clear": false
       },
       {
-        "code": "2891",
-        "name": "中信金",
-        "lots": -4200,
-        "money": -2.88,
-        "chg": -0.15,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2881",
         "name": "富邦金",
         "lots": -2050,
         "money": -2.88,
         "chg": 0.71,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "lots": -4200,
+        "money": -2.88,
+        "chg": -0.15,
         "new": false,
         "clear": false
       },
@@ -456,11 +456,11 @@
         "clear": false
       },
       {
-        "code": "2884",
-        "name": "玉山金",
+        "code": "2892",
+        "name": "第一金",
         "lots": -1,
         "money": -0.0,
-        "chg": -2.35,
+        "chg": 0.14,
         "new": false,
         "clear": false
       },
@@ -470,24 +470,6 @@
         "lots": -1,
         "money": -0.0,
         "chg": 0.43,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "2883",
-        "name": "凱基金",
-        "lots": -1,
-        "money": -0.0,
-        "chg": 2.34,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "2892",
-        "name": "第一金",
-        "lots": -1,
-        "money": -0.0,
-        "chg": 0.14,
         "new": false,
         "clear": false
       },
@@ -510,11 +492,20 @@
         "clear": false
       },
       {
-        "code": "2880",
-        "name": "華南金",
+        "code": "2883",
+        "name": "凱基金",
         "lots": -1,
         "money": -0.0,
-        "chg": 7.47,
+        "chg": 2.34,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2886",
+        "name": "兆豐金",
+        "lots": -1,
+        "money": -0.0,
+        "chg": 1.81,
         "new": false,
         "clear": false
       },
@@ -528,20 +519,29 @@
         "clear": false
       },
       {
+        "code": "2880",
+        "name": "華南金",
+        "lots": -1,
+        "money": -0.0,
+        "chg": 7.47,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2884",
+        "name": "玉山金",
+        "lots": -1,
+        "money": -0.0,
+        "chg": -2.35,
+        "new": false,
+        "clear": false
+      },
+      {
         "code": "6505",
         "name": "台塑化",
         "lots": -1,
         "money": -0.0,
         "chg": 4.4,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "2886",
-        "name": "兆豐金",
-        "lots": -1,
-        "money": -0.0,
-        "chg": 1.81,
         "new": false,
         "clear": false
       }

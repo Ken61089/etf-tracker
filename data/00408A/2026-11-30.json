@@ -301,21 +301,21 @@
         "clear": false
       },
       {
-        "code": "6213",
-        "name": "聯茂",
-        "lots": 11,
-        "money": 0.05,
-        "chg": 7.45,
-        "new": true,
-        "clear": false
-      },
-      {
         "code": "6669",
         "name": "緯穎",
         "lots": 3,
         "money": 0.05,
         "chg": 3.89,
         "new": false,
+        "clear": false
+      },
+      {
+        "code": "6213",
+        "name": "聯茂",
+        "lots": 11,
+        "money": 0.05,
+        "chg": 7.45,
+        "new": true,
         "clear": false
       }
     ],
