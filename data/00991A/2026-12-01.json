@@ -333,15 +333,6 @@
     ],
     "sell": [
       {
-        "code": "2890",
-        "name": "永豐金",
-        "lots": -8,
-        "money": -0.0,
-        "chg": 5.11,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2892",
         "name": "第一金",
         "lots": -8,
@@ -349,6 +340,15 @@
         "chg": 5.87,
         "new": false,
         "clear": true
+      },
+      {
+        "code": "2890",
+        "name": "永豐金",
+        "lots": -8,
+        "money": -0.0,
+        "chg": 5.11,
+        "new": false,
+        "clear": false
       }
     ]
   }

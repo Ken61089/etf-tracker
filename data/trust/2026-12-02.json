@@ -1,0 +1,1439 @@
+{
+  "data_date": "2026-12-02",
+  "twse": {
+    "buy": [
+      {
+        "ticker": "2890",
+        "name": "永豐金",
+        "lots": 60755,
+        "close": 38.0,
+        "chg": "1",
+        "rank": 1
+      },
+      {
+        "ticker": "2892",
+        "name": "第一金",
+        "lots": 51697,
+        "close": 37.9,
+        "chg": "0.05",
+        "rank": 2
+      },
+      {
+        "ticker": "2886",
+        "name": "兆豐金",
+        "lots": 47501,
+        "close": 49.0,
+        "chg": "-0.85",
+        "rank": 3
+      },
+      {
+        "ticker": "2610",
+        "name": "華航",
+        "lots": 22733,
+        "close": 21.85,
+        "chg": "-0.25",
+        "rank": 4
+      },
+      {
+        "ticker": "2303",
+        "name": "聯電",
+        "lots": 15997,
+        "close": 92.9,
+        "chg": "-1.9",
+        "rank": 5
+      },
+      {
+        "ticker": "2883",
+        "name": "凱基金",
+        "lots": 13729,
+        "close": 30.75,
+        "chg": "0.05",
+        "rank": 6
+      },
+      {
+        "ticker": "2313",
+        "name": "華通",
+        "lots": 12101,
+        "close": 226.0,
+        "chg": "3.5",
+        "rank": 7
+      },
+      {
+        "ticker": "2609",
+        "name": "陽明",
+        "lots": 5964,
+        "close": 57.1,
+        "chg": "0.5",
+        "rank": 8
+      },
+      {
+        "ticker": "2027",
+        "name": "大成鋼",
+        "lots": 5809,
+        "close": 46.25,
+        "chg": "1.9",
+        "rank": 9
+      },
+      {
+        "ticker": "2618",
+        "name": "長榮航",
+        "lots": 5631,
+        "close": 46.85,
+        "chg": "-1.05",
+        "rank": 10
+      },
+      {
+        "ticker": "2301",
+        "name": "光寶科",
+        "lots": 5087,
+        "close": 209.5,
+        "chg": "-5.5",
+        "rank": 11
+      },
+      {
+        "ticker": "4958",
+        "name": "臻鼎-KY",
+        "lots": 5045,
+        "close": 408.0,
+        "chg": "0.5",
+        "rank": 12
+      },
+      {
+        "ticker": "0050",
+        "name": "元大台灣50",
+        "lots": 4310,
+        "close": 97.3,
+        "chg": "-0.6",
+        "rank": 13
+      },
+      {
+        "ticker": "1402",
+        "name": "遠東新",
+        "lots": 4123,
+        "close": 26.0,
+        "chg": "-0.15",
+        "rank": 14
+      },
+      {
+        "ticker": "2887",
+        "name": "台新新光金",
+        "lots": 2852,
+        "close": 33.9,
+        "chg": "-0.4",
+        "rank": 15
+      },
+      {
+        "ticker": "2455",
+        "name": "全新",
+        "lots": 2590,
+        "close": 337.0,
+        "chg": "-10",
+        "rank": 16
+      },
+      {
+        "ticker": "2347",
+        "name": "聯強",
+        "lots": 2402,
+        "close": 72.3,
+        "chg": "0.1",
+        "rank": 17
+      },
+      {
+        "ticker": "9910",
+        "name": "豐泰",
+        "lots": 2300,
+        "close": 56.0,
+        "chg": "0.9",
+        "rank": 18
+      },
+      {
+        "ticker": "2105",
+        "name": "正新",
+        "lots": 2261,
+        "close": 29.35,
+        "chg": "-0.2",
+        "rank": 19
+      },
+      {
+        "ticker": "1802",
+        "name": "台玻",
+        "lots": 2169,
+        "close": 66.1,
+        "chg": "-2.1",
+        "rank": 20
+      },
+      {
+        "ticker": "4938",
+        "name": "和碩",
+        "lots": 1972,
+        "close": 84.5,
+        "chg": "-1.4",
+        "rank": 21
+      },
+      {
+        "ticker": "1101",
+        "name": "台泥",
+        "lots": 1916,
+        "close": 25.05,
+        "chg": "-0.25",
+        "rank": 22
+      },
+      {
+        "ticker": "3045",
+        "name": "台灣大",
+        "lots": 1823,
+        "close": 122.5,
+        "chg": "-1",
+        "rank": 23
+      },
+      {
+        "ticker": "4904",
+        "name": "遠傳",
+        "lots": 1611,
+        "close": 103.0,
+        "chg": "0.5",
+        "rank": 24
+      },
+      {
+        "ticker": "8112",
+        "name": "至上",
+        "lots": 1502,
+        "close": 79.9,
+        "chg": "0.5",
+        "rank": 25
+      },
+      {
+        "ticker": "2801",
+        "name": "彰銀",
+        "lots": 1471,
+        "close": 25.75,
+        "chg": "-0.2",
+        "rank": 26
+      },
+      {
+        "ticker": "2382",
+        "name": "廣達",
+        "lots": 1295,
+        "close": 273.5,
+        "chg": "-3",
+        "rank": 27
+      },
+      {
+        "ticker": "2885",
+        "name": "元大金",
+        "lots": 1211,
+        "close": 65.8,
+        "chg": "0.7",
+        "rank": 28
+      },
+      {
+        "ticker": "3044",
+        "name": "健鼎",
+        "lots": 1210,
+        "close": 522.0,
+        "chg": "-6",
+        "rank": 29
+      },
+      {
+        "ticker": "2855",
+        "name": "統一證",
+        "lots": 1096,
+        "close": 48.1,
+        "chg": "0.65",
+        "rank": 30
+      },
+      {
+        "ticker": "2355",
+        "name": "敬鵬",
+        "lots": 1055,
+        "close": 69.8,
+        "chg": "-1.8",
+        "rank": 31
+      },
+      {
+        "ticker": "2412",
+        "name": "中華電",
+        "lots": 1014,
+        "close": 161.0,
+        "chg": "-1.5",
+        "rank": 32
+      },
+      {
+        "ticker": "2353",
+        "name": "宏碁",
+        "lots": 982,
+        "close": 27.75,
+        "chg": "-0.1",
+        "rank": 33
+      },
+      {
+        "ticker": "1303",
+        "name": "南亞",
+        "lots": 970,
+        "close": 254.0,
+        "chg": "-13",
+        "rank": 34
+      },
+      {
+        "ticker": "3711",
+        "name": "日月光投控",
+        "lots": 940,
+        "close": 564.0,
+        "chg": "-7",
+        "rank": 35
+      },
+      {
+        "ticker": "1319",
+        "name": "東陽",
+        "lots": 894,
+        "close": 67.3,
+        "chg": "-0.3",
+        "rank": 36
+      },
+      {
+        "ticker": "3149",
+        "name": "正達",
+        "lots": 857,
+        "close": 67.0,
+        "chg": "1.7",
+        "rank": 37
+      },
+      {
+        "ticker": "2383",
+        "name": "台光電",
+        "lots": 772,
+        "close": 4180.0,
+        "chg": "30",
+        "rank": 38
+      },
+      {
+        "ticker": "6271",
+        "name": "同欣電",
+        "lots": 754,
+        "close": 218.0,
+        "chg": "-6",
+        "rank": 39
+      },
+      {
+        "ticker": "2474",
+        "name": "可成",
+        "lots": 667,
+        "close": 199.0,
+        "chg": "3.5",
+        "rank": 40
+      },
+      {
+        "ticker": "2458",
+        "name": "義隆",
+        "lots": 554,
+        "close": 108.0,
+        "chg": "0",
+        "rank": 41
+      },
+      {
+        "ticker": "2889",
+        "name": "國票金",
+        "lots": 521,
+        "close": 14.35,
+        "chg": "-0.2",
+        "rank": 42
+      },
+      {
+        "ticker": "1476",
+        "name": "儒鴻",
+        "lots": 519,
+        "close": 385.0,
+        "chg": "-2",
+        "rank": 43
+      },
+      {
+        "ticker": "9945",
+        "name": "潤泰新",
+        "lots": 500,
+        "close": 25.55,
+        "chg": "-0.35",
+        "rank": 44
+      },
+      {
+        "ticker": "2542",
+        "name": "興富發",
+        "lots": 494,
+        "close": 38.2,
+        "chg": "-0.2",
+        "rank": 45
+      },
+      {
+        "ticker": "1519",
+        "name": "華城",
+        "lots": 469,
+        "close": 525.0,
+        "chg": "-32",
+        "rank": 46
+      },
+      {
+        "ticker": "0056",
+        "name": "元大高股息",
+        "lots": 450,
+        "close": 48.02,
+        "chg": "-0.94",
+        "rank": 47
+      },
+      {
+        "ticker": "2812",
+        "name": "台中銀",
+        "lots": 430,
+        "close": 15.85,
+        "chg": "-0.1",
+        "rank": 48
+      },
+      {
+        "ticker": "6213",
+        "name": "聯茂",
+        "lots": 430,
+        "close": 516.0,
+        "chg": "37",
+        "rank": 49
+      },
+      {
+        "ticker": "3665",
+        "name": "貿聯-KY",
+        "lots": 402,
+        "close": 1695.0,
+        "chg": "-130",
+        "rank": 50
+      }
+    ],
+    "sell": [
+      {
+        "ticker": "2882",
+        "name": "國泰金",
+        "lots": -28956,
+        "close": 102.0,
+        "chg": "-2",
+        "rank": 1
+      },
+      {
+        "ticker": "2891",
+        "name": "中信金",
+        "lots": -23168,
+        "close": 66.5,
+        "chg": "-1.2",
+        "rank": 2
+      },
+      {
+        "ticker": "5871",
+        "name": "中租-KY",
+        "lots": -15375,
+        "close": 95.9,
+        "chg": "-0.6",
+        "rank": 3
+      },
+      {
+        "ticker": "00991A",
+        "name": "主動復華未來50",
+        "lots": -15000,
+        "close": 13.16,
+        "chg": "-0.38",
+        "rank": 4
+      },
+      {
+        "ticker": "2603",
+        "name": "長榮",
+        "lots": -13782,
+        "close": 256.0,
+        "chg": "2",
+        "rank": 5
+      },
+      {
+        "ticker": "2880",
+        "name": "華南金",
+        "lots": -10875,
+        "close": 41.85,
+        "chg": "-0.2",
+        "rank": 6
+      },
+      {
+        "ticker": "00631L",
+        "name": "元大台灣50正2",
+        "lots": -9046,
+        "close": 27.94,
+        "chg": "-0.4",
+        "rank": 7
+      },
+      {
+        "ticker": "2356",
+        "name": "英業達",
+        "lots": -5186,
+        "close": 42.0,
+        "chg": "-0.15",
+        "rank": 8
+      },
+      {
+        "ticker": "8046",
+        "name": "南電",
+        "lots": -4304,
+        "close": 733.0,
+        "chg": "-59",
+        "rank": 9
+      },
+      {
+        "ticker": "00685L",
+        "name": "群益臺灣加權正2",
+        "lots": -2939,
+        "close": 8.98,
+        "chg": "-0.17",
+        "rank": 10
+      },
+      {
+        "ticker": "2368",
+        "name": "金像電",
+        "lots": -2735,
+        "close": 921.0,
+        "chg": "-68",
+        "rank": 11
+      },
+      {
+        "ticker": "2308",
+        "name": "台達電",
+        "lots": -2220,
+        "close": 1125.0,
+        "chg": "-40",
+        "rank": 12
+      },
+      {
+        "ticker": "2408",
+        "name": "南亞科",
+        "lots": -2106,
+        "close": 357.5,
+        "chg": "-11.5",
+        "rank": 13
+      },
+      {
+        "ticker": "2881",
+        "name": "富邦金",
+        "lots": -1681,
+        "close": 138.0,
+        "chg": "-2.5",
+        "rank": 14
+      },
+      {
+        "ticker": "2344",
+        "name": "華邦電",
+        "lots": -1437,
+        "close": 114.0,
+        "chg": "-8",
+        "rank": 15
+      },
+      {
+        "ticker": "6669",
+        "name": "緯穎",
+        "lots": -1299,
+        "close": 1555.0,
+        "chg": "-105",
+        "rank": 16
+      },
+      {
+        "ticker": "3189",
+        "name": "景碩",
+        "lots": -1098,
+        "close": 580.0,
+        "chg": "-27",
+        "rank": 17
+      },
+      {
+        "ticker": "5876",
+        "name": "上海商銀",
+        "lots": -1045,
+        "close": 51.4,
+        "chg": "1.45",
+        "rank": 18
+      },
+      {
+        "ticker": "6285",
+        "name": "啟碁",
+        "lots": -999,
+        "close": 208.5,
+        "chg": "-5",
+        "rank": 19
+      },
+      {
+        "ticker": "3231",
+        "name": "緯創",
+        "lots": -921,
+        "close": 165.0,
+        "chg": "-2",
+        "rank": 20
+      },
+      {
+        "ticker": "2633",
+        "name": "台灣高鐵",
+        "lots": -702,
+        "close": 25.1,
+        "chg": "-0.25",
+        "rank": 21
+      },
+      {
+        "ticker": "2317",
+        "name": "鴻海",
+        "lots": -690,
+        "close": 224.0,
+        "chg": "-2.5",
+        "rank": 22
+      },
+      {
+        "ticker": "3450",
+        "name": "聯鈞",
+        "lots": -670,
+        "close": 305.0,
+        "chg": "-16",
+        "rank": 23
+      },
+      {
+        "ticker": "2903",
+        "name": "遠百",
+        "lots": -665,
+        "close": 19.85,
+        "chg": "-0.4",
+        "rank": 24
+      },
+      {
+        "ticker": "2376",
+        "name": "技嘉",
+        "lots": -622,
+        "close": 265.5,
+        "chg": "-4.5",
+        "rank": 25
+      },
+      {
+        "ticker": "1301",
+        "name": "台塑",
+        "lots": -605,
+        "close": 61.4,
+        "chg": "-1.9",
+        "rank": 26
+      },
+      {
+        "ticker": "2357",
+        "name": "華碩",
+        "lots": -584,
+        "close": 806.0,
+        "chg": "-1",
+        "rank": 27
+      },
+      {
+        "ticker": "6505",
+        "name": "台塑化",
+        "lots": -583,
+        "close": 85.7,
+        "chg": "-4.3",
+        "rank": 28
+      },
+      {
+        "ticker": "3034",
+        "name": "聯詠",
+        "lots": -551,
+        "close": 454.5,
+        "chg": "4.5",
+        "rank": 29
+      },
+      {
+        "ticker": "2351",
+        "name": "順德",
+        "lots": -498,
+        "close": 127.0,
+        "chg": "-3.5",
+        "rank": 30
+      },
+      {
+        "ticker": "8039",
+        "name": "台虹",
+        "lots": -360,
+        "close": 164.0,
+        "chg": "-5",
+        "rank": 31
+      },
+      {
+        "ticker": "2330",
+        "name": "台積電",
+        "lots": -338,
+        "close": 2310.0,
+        "chg": "30",
+        "rank": 32
+      },
+      {
+        "ticker": "2845",
+        "name": "遠東銀",
+        "lots": -324,
+        "close": 12.0,
+        "chg": "-0.1",
+        "rank": 33
+      },
+      {
+        "ticker": "8996",
+        "name": "高力",
+        "lots": -294,
+        "close": 1220.0,
+        "chg": "110",
+        "rank": 34
+      },
+      {
+        "ticker": "2615",
+        "name": "萬海",
+        "lots": -237,
+        "close": 105.0,
+        "chg": "4",
+        "rank": 35
+      },
+      {
+        "ticker": "3036",
+        "name": "文曄",
+        "lots": -233,
+        "close": 170.0,
+        "chg": "-4.5",
+        "rank": 36
+      },
+      {
+        "ticker": "8926",
+        "name": "台汽電",
+        "lots": -227,
+        "close": 46.25,
+        "chg": "-0.75",
+        "rank": 37
+      },
+      {
+        "ticker": "2912",
+        "name": "統一超",
+        "lots": -204,
+        "close": 202.5,
+        "chg": "-1",
+        "rank": 38
+      },
+      {
+        "ticker": "00980A",
+        "name": "主動野村臺灣優選",
+        "lots": -180,
+        "close": 18.92,
+        "chg": "-0.42",
+        "rank": 39
+      },
+      {
+        "ticker": "6446",
+        "name": "藥華藥",
+        "lots": -138,
+        "close": 1235.0,
+        "chg": "-25",
+        "rank": 40
+      },
+      {
+        "ticker": "2059",
+        "name": "川湖",
+        "lots": -133,
+        "close": 7165.0,
+        "chg": "-680",
+        "rank": 41
+      },
+      {
+        "ticker": "3406",
+        "name": "玉晶光",
+        "lots": -117,
+        "close": 796.0,
+        "chg": "-59",
+        "rank": 42
+      },
+      {
+        "ticker": "3008",
+        "name": "大立光",
+        "lots": -103,
+        "close": 4405.0,
+        "chg": "-350",
+        "rank": 43
+      },
+      {
+        "ticker": "6757",
+        "name": "台灣虎航",
+        "lots": -100,
+        "close": 52.2,
+        "chg": "-1.5",
+        "rank": 44
+      },
+      {
+        "ticker": "009828",
+        "name": "中信台日韓PCB",
+        "lots": -90,
+        "close": 7.41,
+        "chg": "-0.15",
+        "rank": 45
+      },
+      {
+        "ticker": "2002",
+        "name": "中鋼",
+        "lots": -78,
+        "close": 17.45,
+        "chg": "-0.3",
+        "rank": 46
+      },
+      {
+        "ticker": "2015",
+        "name": "豐興",
+        "lots": -74,
+        "close": 63.0,
+        "chg": "0.1",
+        "rank": 47
+      },
+      {
+        "ticker": "2466",
+        "name": "冠西電",
+        "lots": -68,
+        "close": 411.0,
+        "chg": "-26",
+        "rank": 48
+      },
+      {
+        "ticker": "2436",
+        "name": "偉詮電",
+        "lots": -66,
+        "close": 47.35,
+        "chg": "-2",
+        "rank": 49
+      },
+      {
+        "ticker": "2360",
+        "name": "致茂",
+        "lots": -52,
+        "close": 1250.0,
+        "chg": "-40",
+        "rank": 50
+      }
+    ]
+  },
+  "tpex": {
+    "buy": [
+      {
+        "ticker": "3105",
+        "name": "穩懋",
+        "lots": 4695,
+        "close": 564.0,
+        "chg": "27",
+        "rank": 1
+      },
+      {
+        "ticker": "3264",
+        "name": "欣銓",
+        "lots": 2913,
+        "close": 175.0,
+        "chg": "0",
+        "rank": 2
+      },
+      {
+        "ticker": "8358",
+        "name": "金居",
+        "lots": 1169,
+        "close": 313.0,
+        "chg": "-2.5",
+        "rank": 3
+      },
+      {
+        "ticker": "8415",
+        "name": "大國鋼",
+        "lots": 898,
+        "close": 49.7,
+        "chg": "4.5",
+        "rank": 4
+      },
+      {
+        "ticker": "4174",
+        "name": "浩鼎",
+        "lots": 500,
+        "close": 64.8,
+        "chg": "-7.2",
+        "rank": 5
+      },
+      {
+        "ticker": "3293",
+        "name": "鈊象",
+        "lots": 440,
+        "close": 817.0,
+        "chg": "-1",
+        "rank": 6
+      },
+      {
+        "ticker": "6121",
+        "name": "新普",
+        "lots": 366,
+        "close": 283.0,
+        "chg": "-5",
+        "rank": 7
+      },
+      {
+        "ticker": "6187",
+        "name": "萬潤",
+        "lots": 342,
+        "close": 814.0,
+        "chg": "-24",
+        "rank": 8
+      },
+      {
+        "ticker": "6223",
+        "name": "旺矽",
+        "lots": 273,
+        "close": 4600.0,
+        "chg": "-150",
+        "rank": 9
+      },
+      {
+        "ticker": "4147",
+        "name": "中裕",
+        "lots": 265,
+        "close": 55.9,
+        "chg": "2.4",
+        "rank": 10
+      },
+      {
+        "ticker": "3081",
+        "name": "聯亞",
+        "lots": 196,
+        "close": 1665.0,
+        "chg": "-15",
+        "rank": 11
+      },
+      {
+        "ticker": "3693",
+        "name": "營邦",
+        "lots": 136,
+        "close": 501.0,
+        "chg": "-39",
+        "rank": 12
+      },
+      {
+        "ticker": "6279",
+        "name": "胡連",
+        "lots": 100,
+        "close": 96.0,
+        "chg": "-1",
+        "rank": 13
+      },
+      {
+        "ticker": "5289",
+        "name": "宜鼎",
+        "lots": 93,
+        "close": 874.0,
+        "chg": "-14",
+        "rank": 14
+      },
+      {
+        "ticker": "5536",
+        "name": "聖暉*",
+        "lots": 66,
+        "close": 674.0,
+        "chg": "-18",
+        "rank": 15
+      },
+      {
+        "ticker": "5274",
+        "name": "信驊",
+        "lots": 58,
+        "close": 11165.0,
+        "chg": "-25",
+        "rank": 16
+      },
+      {
+        "ticker": "1815",
+        "name": "富喬",
+        "lots": 55,
+        "close": 120.5,
+        "chg": "-4",
+        "rank": 17
+      },
+      {
+        "ticker": "5904",
+        "name": "寶雅*",
+        "lots": 48,
+        "close": 70.7,
+        "chg": "0",
+        "rank": 18
+      },
+      {
+        "ticker": "8299",
+        "name": "群聯",
+        "lots": 36,
+        "close": 1770.0,
+        "chg": "-60",
+        "rank": 19
+      },
+      {
+        "ticker": "3529",
+        "name": "力旺",
+        "lots": 36,
+        "close": 2170.0,
+        "chg": "-85",
+        "rank": 20
+      },
+      {
+        "ticker": "4979",
+        "name": "華星光",
+        "lots": 35,
+        "close": 304.0,
+        "chg": "-21.5",
+        "rank": 21
+      },
+      {
+        "ticker": "3491",
+        "name": "昇達科",
+        "lots": 27,
+        "close": 1635.0,
+        "chg": "-85",
+        "rank": 22
+      },
+      {
+        "ticker": "5903",
+        "name": "全家",
+        "lots": 20,
+        "close": 191.5,
+        "chg": "1.5",
+        "rank": 23
+      },
+      {
+        "ticker": "3227",
+        "name": "原相",
+        "lots": 17,
+        "close": 188.0,
+        "chg": "-1.5",
+        "rank": 24
+      },
+      {
+        "ticker": "5483",
+        "name": "中美晶",
+        "lots": 14,
+        "close": 148.5,
+        "chg": "-5.5",
+        "rank": 25
+      },
+      {
+        "ticker": "4966",
+        "name": "譜瑞-KY",
+        "lots": 9,
+        "close": 387.0,
+        "chg": "-1.5",
+        "rank": 26
+      },
+      {
+        "ticker": "6488",
+        "name": "環球晶",
+        "lots": 7,
+        "close": 565.0,
+        "chg": "-53",
+        "rank": 27
+      },
+      {
+        "ticker": "6182",
+        "name": "合晶",
+        "lots": 6,
+        "close": 70.7,
+        "chg": "-1.6",
+        "rank": 28
+      },
+      {
+        "ticker": "1785",
+        "name": "光洋科",
+        "lots": 6,
+        "close": 83.7,
+        "chg": "-3.2",
+        "rank": 29
+      },
+      {
+        "ticker": "8069",
+        "name": "元太",
+        "lots": 5,
+        "close": 123.0,
+        "chg": "0",
+        "rank": 30
+      },
+      {
+        "ticker": "3718",
+        "name": "中光電投控",
+        "lots": 4,
+        "close": 41.95,
+        "chg": "-1.3",
+        "rank": 31
+      },
+      {
+        "ticker": "7751",
+        "name": "竑騰",
+        "lots": 4,
+        "close": 978.0,
+        "chg": "-8",
+        "rank": 32
+      },
+      {
+        "ticker": "8932",
+        "name": "智通*",
+        "lots": 3,
+        "close": 53.5,
+        "chg": "0.6",
+        "rank": 33
+      },
+      {
+        "ticker": "5351",
+        "name": "鈺創",
+        "lots": 3,
+        "close": 94.1,
+        "chg": "-1.2",
+        "rank": 34
+      },
+      {
+        "ticker": "3680",
+        "name": "家登",
+        "lots": 2,
+        "close": 384.0,
+        "chg": "-12.5",
+        "rank": 35
+      },
+      {
+        "ticker": "4772",
+        "name": "台特化",
+        "lots": 2,
+        "close": 193.5,
+        "chg": "-5.5",
+        "rank": 36
+      },
+      {
+        "ticker": "3324",
+        "name": "雙鴻",
+        "lots": 2,
+        "close": 894.0,
+        "chg": "-24",
+        "rank": 37
+      },
+      {
+        "ticker": "6173",
+        "name": "信昌電",
+        "lots": 1,
+        "close": 176.0,
+        "chg": "3",
+        "rank": 38
+      },
+      {
+        "ticker": "3211",
+        "name": "順達",
+        "lots": 1,
+        "close": 198.0,
+        "chg": "-8.5",
+        "rank": 39
+      },
+      {
+        "ticker": "3131",
+        "name": "弘塑",
+        "lots": 1,
+        "close": 1635.0,
+        "chg": "-85",
+        "rank": 40
+      },
+      {
+        "ticker": "3163",
+        "name": "波若威",
+        "lots": 1,
+        "close": 401.0,
+        "chg": "-9.5",
+        "rank": 41
+      },
+      {
+        "ticker": "6548",
+        "name": "長科*",
+        "lots": 1,
+        "close": 63.7,
+        "chg": "-1.4",
+        "rank": 42
+      },
+      {
+        "ticker": "6290",
+        "name": "良維",
+        "lots": 1,
+        "close": 179.5,
+        "chg": "-1.5",
+        "rank": 43
+      }
+    ],
+    "sell": [
+      {
+        "ticker": "5347",
+        "name": "世界",
+        "lots": -1663,
+        "close": 124.0,
+        "chg": "-2.5",
+        "rank": 1
+      },
+      {
+        "ticker": "6274",
+        "name": "台燿",
+        "lots": -759,
+        "close": 784.0,
+        "chg": "-38",
+        "rank": 2
+      },
+      {
+        "ticker": "6147",
+        "name": "頎邦",
+        "lots": -253,
+        "close": 145.0,
+        "chg": "-8",
+        "rank": 3
+      },
+      {
+        "ticker": "006201",
+        "name": "元大富櫃50",
+        "lots": -60,
+        "close": 32.03,
+        "chg": "-0.97",
+        "rank": 4
+      },
+      {
+        "ticker": "3577",
+        "name": "泓格",
+        "lots": -49,
+        "close": 75.2,
+        "chg": "-0.3",
+        "rank": 5
+      },
+      {
+        "ticker": "4549",
+        "name": "桓達",
+        "lots": -37,
+        "close": 79.2,
+        "chg": "-1.3",
+        "rank": 6
+      },
+      {
+        "ticker": "4933",
+        "name": "友輝",
+        "lots": -33,
+        "close": 33.75,
+        "chg": "-0.35",
+        "rank": 7
+      },
+      {
+        "ticker": "6203",
+        "name": "海韻電",
+        "lots": -33,
+        "close": 43.45,
+        "chg": "-1.8",
+        "rank": 8
+      },
+      {
+        "ticker": "6510",
+        "name": "精測",
+        "lots": -31,
+        "close": 2700.0,
+        "chg": "-165",
+        "rank": 9
+      },
+      {
+        "ticker": "6138",
+        "name": "茂達",
+        "lots": -19,
+        "close": 197.0,
+        "chg": "-7",
+        "rank": 10
+      },
+      {
+        "ticker": "3374",
+        "name": "精材",
+        "lots": -16,
+        "close": 362.0,
+        "chg": "-21",
+        "rank": 11
+      },
+      {
+        "ticker": "6026",
+        "name": "福邦證",
+        "lots": -13,
+        "close": 14.25,
+        "chg": "-0.25",
+        "rank": 12
+      },
+      {
+        "ticker": "6509",
+        "name": "聚和",
+        "lots": -9,
+        "close": 42.15,
+        "chg": "0.8",
+        "rank": 13
+      },
+      {
+        "ticker": "3078",
+        "name": "僑威",
+        "lots": -7,
+        "close": 32.9,
+        "chg": "-0.75",
+        "rank": 14
+      },
+      {
+        "ticker": "3260",
+        "name": "威剛",
+        "lots": -7,
+        "close": 273.5,
+        "chg": "-12.5",
+        "rank": 15
+      },
+      {
+        "ticker": "4105",
+        "name": "東洋",
+        "lots": -7,
+        "close": 80.9,
+        "chg": "0.2",
+        "rank": 16
+      },
+      {
+        "ticker": "4991",
+        "name": "環宇-KY",
+        "lots": -4,
+        "close": 283.5,
+        "chg": "-11.5",
+        "rank": 17
+      },
+      {
+        "ticker": "3455",
+        "name": "由田",
+        "lots": -3,
+        "close": 146.0,
+        "chg": "-6.5",
+        "rank": 18
+      },
+      {
+        "ticker": "8938",
+        "name": "明安",
+        "lots": -2,
+        "close": 40.95,
+        "chg": "0.15",
+        "rank": 19
+      },
+      {
+        "ticker": "8109",
+        "name": "博大",
+        "lots": -2,
+        "close": 117.0,
+        "chg": "-1.5",
+        "rank": 20
+      },
+      {
+        "ticker": "6122",
+        "name": "擎邦",
+        "lots": -1,
+        "close": 52.4,
+        "chg": "-0.5",
+        "rank": 21
+      },
+      {
+        "ticker": "6640",
+        "name": "均華",
+        "lots": -1,
+        "close": 740.0,
+        "chg": "-18",
+        "rank": 22
+      },
+      {
+        "ticker": "6188",
+        "name": "廣明",
+        "lots": -1,
+        "close": 49.4,
+        "chg": "-0.4",
+        "rank": 23
+      },
+      {
+        "ticker": "6291",
+        "name": "沛亨",
+        "lots": -1,
+        "close": 244.5,
+        "chg": "-14.5",
+        "rank": 24
+      },
+      {
+        "ticker": "6683",
+        "name": "雍智科技",
+        "lots": -1,
+        "close": 790.0,
+        "chg": "-52",
+        "rank": 25
+      },
+      {
+        "ticker": "3526",
+        "name": "凡甲",
+        "lots": -1,
+        "close": 204.5,
+        "chg": "-3",
+        "rank": 26
+      },
+      {
+        "ticker": "5309",
+        "name": "系統電",
+        "lots": -1,
+        "close": 46.0,
+        "chg": "-0.1",
+        "rank": 27
+      },
+      {
+        "ticker": "6146",
+        "name": "耕興",
+        "lots": -1,
+        "close": 207.0,
+        "chg": "-4",
+        "rank": 28
+      },
+      {
+        "ticker": "8924",
+        "name": "大田",
+        "lots": -1,
+        "close": 35.4,
+        "chg": "0.05",
+        "rank": 29
+      },
+      {
+        "ticker": "5287",
+        "name": "數字",
+        "lots": -1,
+        "close": 119.0,
+        "chg": "-0.5",
+        "rank": 30
+      },
+      {
+        "ticker": "6703",
+        "name": "軒郁",
+        "lots": 0,
+        "close": 95.1,
+        "chg": "0.6",
+        "rank": 31
+      },
+      {
+        "ticker": "2718",
+        "name": "全心投控",
+        "lots": 0,
+        "close": 31.25,
+        "chg": "-0.8",
+        "rank": 32
+      },
+      {
+        "ticker": "4420",
+        "name": "光明",
+        "lots": 0,
+        "close": 34.0,
+        "chg": "0",
+        "rank": 33
+      },
+      {
+        "ticker": "6577",
+        "name": "勁豐",
+        "lots": 0,
+        "close": 75.8,
+        "chg": "-0.1",
+        "rank": 34
+      },
+      {
+        "ticker": "5209",
+        "name": "新鼎",
+        "lots": 0,
+        "close": 206.0,
+        "chg": "-6",
+        "rank": 35
+      }
+    ]
+  }
+}

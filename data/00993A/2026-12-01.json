@@ -517,20 +517,20 @@
         "clear": false
       },
       {
-        "code": "6285",
-        "name": "啟碁",
-        "lots": 29,
-        "money": 0.06,
-        "chg": -1.16,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2049",
         "name": "上銀",
         "lots": 19,
         "money": 0.06,
         "chg": 1.83,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "lots": 29,
+        "money": 0.06,
+        "chg": -1.16,
         "new": false,
         "clear": false
       },
@@ -591,20 +591,20 @@
         "clear": false
       },
       {
-        "code": "6223",
-        "name": "旺矽",
-        "lots": -11,
-        "money": -0.52,
-        "chg": 9.95,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2455",
         "name": "全新",
         "lots": -153,
         "money": -0.52,
         "chg": 9.98,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6223",
+        "name": "旺矽",
+        "lots": -11,
+        "money": -0.52,
+        "chg": 9.95,
         "new": false,
         "clear": false
       },
@@ -645,20 +645,20 @@
         "clear": true
       },
       {
-        "code": "6274",
-        "name": "台燿",
-        "lots": -40,
-        "money": -0.34,
-        "chg": 2.75,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "6510",
         "name": "精測",
         "lots": -12,
         "money": -0.34,
         "chg": 9.98,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6274",
+        "name": "台燿",
+        "lots": -40,
+        "money": -0.34,
+        "chg": 2.75,
         "new": false,
         "clear": false
       },
@@ -690,15 +690,6 @@
         "clear": false
       },
       {
-        "code": "1560",
-        "name": "中砂",
-        "lots": -32,
-        "money": -0.24,
-        "chg": 5.56,
-        "new": false,
-        "clear": true
-      },
-      {
         "code": "3406",
         "name": "玉晶光",
         "lots": -28,
@@ -706,6 +697,15 @@
         "chg": 9.9,
         "new": false,
         "clear": false
+      },
+      {
+        "code": "1560",
+        "name": "中砂",
+        "lots": -32,
+        "money": -0.24,
+        "chg": 5.56,
+        "new": false,
+        "clear": true
       },
       {
         "code": "6415",
@@ -744,20 +744,20 @@
         "clear": false
       },
       {
-        "code": "2885",
-        "name": "元大金",
-        "lots": -199,
-        "money": -0.13,
-        "chg": 1.4,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2883",
         "name": "凱基金",
         "lots": -413,
         "money": -0.13,
         "chg": 0.16,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2885",
+        "name": "元大金",
+        "lots": -199,
+        "money": -0.13,
+        "chg": 1.4,
         "new": false,
         "clear": false
       },
