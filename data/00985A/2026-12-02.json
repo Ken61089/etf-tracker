@@ -310,20 +310,20 @@
     "base": "2026-12-01",
     "buy": [
       {
-        "code": "2610",
-        "name": "華航",
-        "lots": 15152,
-        "money": 3.32,
-        "chg": -1.13,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2609",
         "name": "陽明",
         "lots": 5810,
         "money": 3.32,
         "chg": 0.88,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2610",
+        "name": "華航",
+        "lots": 15152,
+        "money": 3.32,
+        "chg": -1.13,
         "new": false,
         "clear": false
       },
