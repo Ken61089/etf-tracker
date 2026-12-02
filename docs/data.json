@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 19:30",
+  "generated_at": "2026-12-02 19:35",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -650,44 +650,6 @@
         "sell_count": 1
       },
       {
-        "ticker": "2308",
-        "name": "台達電",
-        "buyers": [
-          {
-            "etfid": "00418A",
-            "fund_name": "主動復華台灣新星",
-            "delta": 14000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00403A",
-            "fund_name": "主動統一升級50",
-            "delta": -420000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": -348000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -1000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 3
-      },
-      {
         "ticker": "8046",
         "name": "南電",
         "buyers": [
@@ -718,6 +680,44 @@
             "etfid": "00985A",
             "fund_name": "主動野村台灣50",
             "delta": -348000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 3
+      },
+      {
+        "ticker": "2308",
+        "name": "台達電",
+        "buyers": [
+          {
+            "etfid": "00418A",
+            "fund_name": "主動復華台灣新星",
+            "delta": 14000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00403A",
+            "fund_name": "主動統一升級50",
+            "delta": -420000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": -348000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": -1000,
             "is_new": false,
             "is_removed": false
           }
@@ -795,37 +795,6 @@
         "sell_count": 1
       },
       {
-        "ticker": "2408",
-        "name": "南亞科",
-        "buyers": [
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": 39000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": -1227000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00991A",
-            "fund_name": "主動復華未來50",
-            "delta": -570000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 2
-      },
-      {
         "ticker": "3491",
         "name": "昇達科",
         "buyers": [
@@ -857,13 +826,13 @@
         "sell_count": 1
       },
       {
-        "ticker": "6442",
-        "name": "光聖",
+        "ticker": "2408",
+        "name": "南亞科",
         "buyers": [
           {
-            "etfid": "00995A",
-            "fund_name": "主動中信台灣卓越",
-            "delta": 12000,
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": 39000,
             "is_new": false,
             "is_removed": false
           }
@@ -872,13 +841,20 @@
           {
             "etfid": "00985A",
             "fund_name": "主動野村台灣50",
-            "delta": -175000,
+            "delta": -1227000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00991A",
+            "fund_name": "主動復華未來50",
+            "delta": -570000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "buy_count": 1,
-        "sell_count": 1
+        "sell_count": 2
       },
       {
         "ticker": "3105",
@@ -921,6 +897,78 @@
             "etfid": "00985A",
             "fund_name": "主動野村台灣50",
             "delta": -129000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "6442",
+        "name": "光聖",
+        "buyers": [
+          {
+            "etfid": "00995A",
+            "fund_name": "主動中信台灣卓越",
+            "delta": 12000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": -175000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "2610",
+        "name": "華航",
+        "buyers": [
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": 15152000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00995A",
+            "fund_name": "主動中信台灣卓越",
+            "delta": -1200000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "2603",
+        "name": "長榮",
+        "buyers": [
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": 1303000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": -2000,
             "is_new": false,
             "is_removed": false
           }
@@ -977,22 +1025,22 @@
         "sell_count": 1
       },
       {
-        "ticker": "2603",
-        "name": "長榮",
+        "ticker": "2344",
+        "name": "華邦電",
         "buyers": [
           {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": 1303000,
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": 133000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "sellers": [
           {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -2000,
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": -1561000,
             "is_new": false,
             "is_removed": false
           }
@@ -1019,54 +1067,6 @@
             "delta": -1000,
             "is_new": false,
             "is_removed": true
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 1
-      },
-      {
-        "ticker": "2344",
-        "name": "華邦電",
-        "buyers": [
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": 133000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": -1561000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 1
-      },
-      {
-        "ticker": "2610",
-        "name": "華航",
-        "buyers": [
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": 15152000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00995A",
-            "fund_name": "主動中信台灣卓越",
-            "delta": -1200000,
-            "is_new": false,
-            "is_removed": false
           }
         ],
         "buy_count": 1,
@@ -124660,7 +124660,7 @@
               "act": "hold",
               "shares": 799000,
               "pct": 5.75,
-              "mv": null,
+              "mv": 4.51,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.4,
@@ -124686,9 +124686,9 @@
               "act": "add",
               "shares": 584000,
               "pct": 4.32,
-              "mv": null,
+              "mv": 3.39,
               "delta": 30000,
-              "dmoney": null,
+              "dmoney": 0.18,
               "dpct": 0.13,
               "nbuy": 1,
               "nsell": 1
@@ -124738,7 +124738,7 @@
               "act": "hold",
               "shares": 138000,
               "pct": 2.98,
-              "mv": null,
+              "mv": 2.34,
               "delta": 0,
               "dmoney": null,
               "dpct": -0.16,
@@ -124751,9 +124751,9 @@
               "act": "reduce",
               "shares": 78000,
               "pct": 2.82,
-              "mv": null,
+              "mv": 2.21,
               "delta": -6000,
-              "dmoney": null,
+              "dmoney": -0.17,
               "dpct": -0.22,
               "nbuy": 1,
               "nsell": 1
@@ -124764,9 +124764,9 @@
               "act": "add",
               "shares": 614000,
               "pct": 2.8,
-              "mv": null,
+              "mv": 2.2,
               "delta": 39000,
-              "dmoney": null,
+              "dmoney": 0.15,
               "dpct": 0.15,
               "nbuy": 1,
               "nsell": 2
@@ -124790,9 +124790,9 @@
               "act": "add",
               "shares": 271000,
               "pct": 2.53,
-              "mv": null,
+              "mv": 1.99,
               "delta": 22000,
-              "dmoney": null,
+              "dmoney": 0.17,
               "dpct": 0.07,
               "nbuy": 1,
               "nsell": 3
@@ -124829,9 +124829,9 @@
               "act": "add",
               "shares": 1472000,
               "pct": 2.14,
-              "mv": null,
+              "mv": 1.68,
               "delta": 133000,
-              "dmoney": null,
+              "dmoney": 0.16,
               "dpct": 0.1,
               "nbuy": 1,
               "nsell": 1
@@ -124868,9 +124868,9 @@
               "act": "add",
               "shares": 64000,
               "pct": 1.45,
-              "mv": null,
+              "mv": 1.13,
               "delta": 3000,
-              "dmoney": null,
+              "dmoney": 0.05,
               "dpct": 0.06,
               "nbuy": 1,
               "nsell": 1
@@ -124894,9 +124894,9 @@
               "act": "add",
               "shares": 1080000,
               "pct": 1.18,
-              "mv": null,
+              "mv": 0.93,
               "delta": 17000,
-              "dmoney": null,
+              "dmoney": 0.01,
               "dpct": -0.01,
               "nbuy": 1,
               "nsell": 0
@@ -124907,7 +124907,7 @@
               "act": "hold",
               "shares": 53000,
               "pct": 1.13,
-              "mv": null,
+              "mv": 0.88,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.02,
@@ -124920,7 +124920,7 @@
               "act": "hold",
               "shares": 90000,
               "pct": 0.91,
-              "mv": null,
+              "mv": 0.72,
               "delta": 0,
               "dmoney": null,
               "dpct": -0.05,
@@ -124933,7 +124933,7 @@
               "act": "hold",
               "shares": 80000,
               "pct": 0.8,
-              "mv": null,
+              "mv": 0.63,
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
@@ -124959,9 +124959,9 @@
               "act": "reduce",
               "shares": 91000,
               "pct": 0.71,
-              "mv": null,
+              "mv": 0.56,
               "delta": -3000,
-              "dmoney": null,
+              "dmoney": -0.02,
               "dpct": -0.01,
               "nbuy": 0,
               "nsell": 1
@@ -124972,7 +124972,7 @@
               "act": "hold",
               "shares": 30000,
               "pct": 0.7,
-              "mv": null,
+              "mv": 0.55,
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
@@ -125024,9 +125024,9 @@
               "act": "reduce",
               "shares": 33000,
               "pct": 0.51,
-              "mv": null,
+              "mv": 0.4,
               "delta": -1000,
-              "dmoney": null,
+              "dmoney": -0.01,
               "dpct": 0.04,
               "nbuy": 0,
               "nsell": 3
@@ -125063,7 +125063,7 @@
               "act": "hold",
               "shares": 25000,
               "pct": 0.39,
-              "mv": null,
+              "mv": 0.31,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
@@ -125089,7 +125089,7 @@
               "act": "hold",
               "shares": 337000,
               "pct": 0.35,
-              "mv": null,
+              "mv": 0.27,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
@@ -125154,7 +125154,7 @@
               "act": "hold",
               "shares": 48000,
               "pct": 0.32,
-              "mv": null,
+              "mv": 0.25,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
@@ -125167,7 +125167,7 @@
               "act": "hold",
               "shares": 78000,
               "pct": 0.3,
-              "mv": null,
+              "mv": 0.23,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
@@ -125193,7 +125193,7 @@
               "act": "hold",
               "shares": 65000,
               "pct": 0.24,
-              "mv": null,
+              "mv": 0.19,
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
@@ -125206,7 +125206,7 @@
               "act": "hold",
               "shares": 343000,
               "pct": 0.2,
-              "mv": null,
+              "mv": 0.16,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
@@ -125219,7 +125219,7 @@
               "act": "hold",
               "shares": 94000,
               "pct": 0.2,
-              "mv": null,
+              "mv": 0.16,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
@@ -125258,7 +125258,7 @@
               "act": "hold",
               "shares": 8000,
               "pct": 0.14,
-              "mv": null,
+              "mv": 0.11,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
@@ -215077,20 +215077,20 @@
           "etfs": []
         },
         {
-          "ticker": "2812",
-          "name": "台中銀",
-          "lots": 430,
-          "close": 15.85,
-          "chg": "-0.1",
-          "rank": 48,
-          "etfs": []
-        },
-        {
           "ticker": "6213",
           "name": "聯茂",
           "lots": 430,
           "close": 516.0,
           "chg": "37",
+          "rank": 48,
+          "etfs": []
+        },
+        {
+          "ticker": "2812",
+          "name": "台中銀",
+          "lots": 430,
+          "close": 15.85,
+          "chg": "-0.1",
           "rank": 49,
           "etfs": []
         },
