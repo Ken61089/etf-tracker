@@ -2,37 +2,68 @@
   "etfid": "00990A",
   "fund_name": "主動元大AI新經濟",
   "data_date": "2026-12-01",
+  "source": "xiaoyu",
+  "lot_precision": true,
   "holdings": {
     "2330": {
       "name": "台積電",
       "pct": 4.18,
-      "shares": 518000
-    },
-    "2454": {
-      "name": "聯發科",
-      "pct": 2.84,
-      "shares": 193000
-    },
-    "3017": {
-      "name": "奇鋐",
-      "pct": 1.95,
-      "shares": 190000
-    },
-    "3443": {
-      "name": "創意",
-      "pct": 1.24,
-      "shares": 57000
+      "shares": 518000,
+      "price": 2280.0
     },
     "3711": {
       "name": "日月光投控",
       "pct": 0.77,
-      "shares": 380000
+      "shares": 380000,
+      "price": 571.0
+    },
+    "2454": {
+      "name": "聯發科",
+      "pct": 2.84,
+      "shares": 193000,
+      "price": 4160.0
+    },
+    "3017": {
+      "name": "奇鋐",
+      "pct": 1.95,
+      "shares": 190000,
+      "price": 2900.0
     },
     "2345": {
       "name": "智邦",
       "pct": 0.75,
-      "shares": 128000
+      "shares": 128000,
+      "price": 1650.0
+    },
+    "3443": {
+      "name": "創意",
+      "pct": 1.24,
+      "shares": 57000,
+      "price": 6150.0
     }
   },
-  "source": "moneydj"
+  "xy_d1": {
+    "base": "2026-11-30",
+    "buy": [
+      {
+        "code": "3711",
+        "name": "日月光投控",
+        "lots": 380,
+        "money": 2.18,
+        "chg": -1.23,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "2345",
+        "name": "智邦",
+        "lots": 128,
+        "money": 2.13,
+        "chg": -3.33,
+        "new": true,
+        "clear": false
+      }
+    ],
+    "sell": []
+  }
 }
