@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 21:37",
+  "generated_at": "2026-12-02 22:20",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -672,42 +672,42 @@
         "sell_count": 1
       },
       {
-        "ticker": "3443",
-        "name": "創意",
+        "ticker": "2308",
+        "name": "台達電",
         "buyers": [
-          {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": 100000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00981A",
-            "fund_name": "主動統一台股增長",
-            "delta": 43000,
-            "is_new": false,
-            "is_removed": false
-          },
           {
             "etfid": "00418A",
             "fund_name": "主動復華台灣新星",
-            "delta": 6000,
+            "delta": 14000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "sellers": [
           {
+            "etfid": "00403A",
+            "fund_name": "主動統一升級50",
+            "delta": -420000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": -348000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
-            "delta": -10000,
+            "delta": -1000,
             "is_new": false,
             "is_removed": false
           }
         ],
-        "buy_count": 3,
-        "sell_count": 1
+        "buy_count": 1,
+        "sell_count": 3
       },
       {
         "ticker": "8046",
@@ -748,12 +748,57 @@
         "sell_count": 3
       },
       {
-        "ticker": "2308",
-        "name": "台達電",
+        "ticker": "3443",
+        "name": "創意",
         "buyers": [
+          {
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": 100000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00981A",
+            "fund_name": "主動統一台股增長",
+            "delta": 43000,
+            "is_new": false,
+            "is_removed": false
+          },
           {
             "etfid": "00418A",
             "fund_name": "主動復華台灣新星",
+            "delta": 6000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": -10000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 3,
+        "sell_count": 1
+      },
+      {
+        "ticker": "3017",
+        "name": "奇鋐",
+        "buyers": [
+          {
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": 180000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00409A",
+            "fund_name": "主動復華全球50",
             "delta": 14000,
             "is_new": false,
             "is_removed": false
@@ -761,29 +806,15 @@
         ],
         "sellers": [
           {
-            "etfid": "00403A",
-            "fund_name": "主動統一升級50",
-            "delta": -420000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": -348000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
-            "delta": -1000,
+            "delta": -6000,
             "is_new": false,
             "is_removed": false
           }
         ],
-        "buy_count": 1,
-        "sell_count": 3
+        "buy_count": 2,
+        "sell_count": 1
       },
       {
         "ticker": "3081",
@@ -809,37 +840,6 @@
             "etfid": "00985A",
             "fund_name": "主動野村台灣50",
             "delta": -129000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 2,
-        "sell_count": 1
-      },
-      {
-        "ticker": "3491",
-        "name": "昇達科",
-        "buyers": [
-          {
-            "etfid": "00996A",
-            "fund_name": "主動兆豐台灣豐收",
-            "delta": 19000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": 14000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": -37000,
             "is_new": false,
             "is_removed": false
           }
@@ -879,19 +879,19 @@
         "sell_count": 2
       },
       {
-        "ticker": "3017",
-        "name": "奇鋐",
+        "ticker": "3491",
+        "name": "昇達科",
         "buyers": [
           {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": 180000,
+            "etfid": "00996A",
+            "fund_name": "主動兆豐台灣豐收",
+            "delta": 19000,
             "is_new": false,
             "is_removed": false
           },
           {
-            "etfid": "00409A",
-            "fund_name": "主動復華全球50",
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
             "delta": 14000,
             "is_new": false,
             "is_removed": false
@@ -899,14 +899,38 @@
         ],
         "sellers": [
           {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -6000,
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": -37000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "buy_count": 2,
+        "sell_count": 1
+      },
+      {
+        "ticker": "6442",
+        "name": "光聖",
+        "buyers": [
+          {
+            "etfid": "00995A",
+            "fund_name": "主動中信台灣卓越",
+            "delta": 12000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": -175000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
         "sell_count": 1
       },
       {
@@ -926,54 +950,6 @@
             "etfid": "00991A",
             "fund_name": "主動復華未來50",
             "delta": -85000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 1
-      },
-      {
-        "ticker": "2610",
-        "name": "華航",
-        "buyers": [
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": 15152000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00995A",
-            "fund_name": "主動中信台灣卓越",
-            "delta": -1200000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 1
-      },
-      {
-        "ticker": "3189",
-        "name": "景碩",
-        "buyers": [
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": 30000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": -1000000,
             "is_new": false,
             "is_removed": false
           }
@@ -1006,6 +982,30 @@
         "sell_count": 1
       },
       {
+        "ticker": "2610",
+        "name": "華航",
+        "buyers": [
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": 15152000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00995A",
+            "fund_name": "主動中信台灣卓越",
+            "delta": -1200000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
         "ticker": "3105",
         "name": "穩懋",
         "buyers": [
@@ -1030,22 +1030,46 @@
         "sell_count": 1
       },
       {
-        "ticker": "6442",
-        "name": "光聖",
+        "ticker": "2603",
+        "name": "長榮",
         "buyers": [
           {
-            "etfid": "00995A",
-            "fund_name": "主動中信台灣卓越",
-            "delta": 12000,
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": 1303000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "sellers": [
           {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": -175000,
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": -2000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "3189",
+        "name": "景碩",
+        "buyers": [
+          {
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": 30000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": -1000000,
             "is_new": false,
             "is_removed": false
           }
@@ -1070,30 +1094,6 @@
             "etfid": "00985A",
             "fund_name": "主動野村台灣50",
             "delta": -1561000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 1
-      },
-      {
-        "ticker": "2603",
-        "name": "長榮",
-        "buyers": [
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": 1303000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -2000,
             "is_new": false,
             "is_removed": false
           }
@@ -215132,20 +215132,20 @@
           "etfs": []
         },
         {
-          "ticker": "6213",
-          "name": "聯茂",
-          "lots": 430,
-          "close": 516.0,
-          "chg": "37",
-          "rank": 48,
-          "etfs": []
-        },
-        {
           "ticker": "2812",
           "name": "台中銀",
           "lots": 430,
           "close": 15.85,
           "chg": "-0.1",
+          "rank": 48,
+          "etfs": []
+        },
+        {
+          "ticker": "6213",
+          "name": "聯茂",
+          "lots": 430,
+          "close": 516.0,
+          "chg": "37",
           "rank": 49,
           "etfs": []
         },
