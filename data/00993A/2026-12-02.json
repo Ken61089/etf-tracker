@@ -310,20 +310,20 @@
     "base": "2026-12-01",
     "buy": [
       {
-        "code": "3491",
-        "name": "昇達科",
-        "lots": 14,
-        "money": 0.24,
-        "chg": -4.94,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "3037",
         "name": "欣興",
         "lots": 30,
         "money": 0.24,
         "chg": -2.82,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3491",
+        "name": "昇達科",
+        "lots": 14,
+        "money": 0.24,
+        "chg": -4.94,
         "new": false,
         "clear": false
       },
@@ -355,20 +355,20 @@
         "clear": false
       },
       {
-        "code": "2408",
-        "name": "南亞科",
-        "lots": 39,
-        "money": 0.15,
-        "chg": -3.12,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2059",
         "name": "川湖",
         "lots": 2,
         "money": 0.15,
         "chg": -8.67,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2408",
+        "name": "南亞科",
+        "lots": 39,
+        "money": 0.15,
+        "chg": -3.12,
         "new": false,
         "clear": false
       },
@@ -420,15 +420,6 @@
         "clear": false
       },
       {
-        "code": "2395",
-        "name": "研華",
-        "lots": -3,
-        "money": -0.02,
-        "chg": -0.97,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2885",
         "name": "元大金",
         "lots": -30,
@@ -438,20 +429,11 @@
         "clear": false
       },
       {
-        "code": "8996",
-        "name": "高力",
-        "lots": -1,
-        "money": -0.01,
-        "chg": 9.91,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "2881",
-        "name": "富邦金",
-        "lots": -5,
-        "money": -0.01,
-        "chg": -1.78,
+        "code": "2395",
+        "name": "研華",
+        "lots": -3,
+        "money": -0.02,
+        "chg": -0.97,
         "new": false,
         "clear": false
       },
@@ -474,11 +456,29 @@
         "clear": false
       },
       {
+        "code": "2881",
+        "name": "富邦金",
+        "lots": -5,
+        "money": -0.01,
+        "chg": -1.78,
+        "new": false,
+        "clear": false
+      },
+      {
         "code": "2603",
         "name": "長榮",
         "lots": -2,
         "money": -0.01,
         "chg": 0.79,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "8996",
+        "name": "高力",
+        "lots": -1,
+        "money": -0.01,
+        "chg": 9.91,
         "new": false,
         "clear": false
       }

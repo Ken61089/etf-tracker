@@ -346,20 +346,20 @@
     "base": "2026-12-01",
     "buy": [
       {
-        "code": "3105",
-        "name": "穩懋",
-        "lots": 29,
-        "money": 0.17,
-        "chg": 5.03,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "6271",
         "name": "同欣電",
         "lots": 75,
         "money": 0.17,
         "chg": -2.68,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "lots": 29,
+        "money": 0.17,
+        "chg": 5.03,
         "new": false,
         "clear": false
       },
