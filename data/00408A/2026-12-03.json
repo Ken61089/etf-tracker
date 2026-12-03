@@ -280,15 +280,6 @@
         "clear": false
       },
       {
-        "code": "1815",
-        "name": "富喬",
-        "lots": 36,
-        "money": 0.05,
-        "chg": 9.96,
-        "new": true,
-        "clear": false
-      },
-      {
         "code": "3167",
         "name": "大量",
         "lots": 7,
@@ -304,6 +295,15 @@
         "money": 0.05,
         "chg": 7.84,
         "new": false,
+        "clear": false
+      },
+      {
+        "code": "1815",
+        "name": "富喬",
+        "lots": 36,
+        "money": 0.05,
+        "chg": 9.96,
+        "new": true,
         "clear": false
       }
     ],
