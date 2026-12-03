@@ -310,20 +310,20 @@
     "base": "2026-12-01",
     "buy": [
       {
-        "code": "3037",
-        "name": "欣興",
-        "lots": 30,
-        "money": 0.24,
-        "chg": -2.82,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "3491",
         "name": "昇達科",
         "lots": 14,
         "money": 0.24,
-        "chg": -4.94,
+        "chg": 9.79,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3037",
+        "name": "欣興",
+        "lots": 30,
+        "money": 0.24,
+        "chg": 8.83,
         "new": false,
         "clear": false
       },
@@ -332,7 +332,7 @@
         "name": "景碩",
         "lots": 30,
         "money": 0.18,
-        "chg": -4.45,
+        "chg": 6.9,
         "new": false,
         "clear": false
       },
@@ -341,7 +341,7 @@
         "name": "南電",
         "lots": 22,
         "money": 0.17,
-        "chg": -7.45,
+        "chg": 7.37,
         "new": false,
         "clear": false
       },
@@ -350,7 +350,7 @@
         "name": "華邦電",
         "lots": 133,
         "money": 0.16,
-        "chg": -6.56,
+        "chg": 5.26,
         "new": false,
         "clear": false
       },
@@ -359,7 +359,7 @@
         "name": "川湖",
         "lots": 2,
         "money": 0.15,
-        "chg": -8.67,
+        "chg": 7.33,
         "new": false,
         "clear": false
       },
@@ -368,7 +368,7 @@
         "name": "南亞科",
         "lots": 39,
         "money": 0.15,
-        "chg": -3.12,
+        "chg": 3.22,
         "new": false,
         "clear": false
       },
@@ -377,7 +377,7 @@
         "name": "南亞",
         "lots": 32,
         "money": 0.08,
-        "chg": -4.87,
+        "chg": 8.07,
         "new": false,
         "clear": false
       },
@@ -386,7 +386,7 @@
         "name": "群聯",
         "lots": 3,
         "money": 0.05,
-        "chg": -3.28,
+        "chg": 3.67,
         "new": false,
         "clear": false
       },
@@ -395,7 +395,7 @@
         "name": "台塑化",
         "lots": 17,
         "money": 0.01,
-        "chg": -4.78,
+        "chg": 5.13,
         "new": false,
         "clear": false
       }
@@ -406,7 +406,7 @@
         "name": "創意",
         "lots": -10,
         "money": -0.65,
-        "chg": 3.74,
+        "chg": 3.76,
         "new": false,
         "clear": false
       },
@@ -415,7 +415,7 @@
         "name": "奇鋐",
         "lots": -6,
         "money": -0.17,
-        "chg": -2.41,
+        "chg": 7.6,
         "new": false,
         "clear": false
       },
@@ -424,7 +424,7 @@
         "name": "元大金",
         "lots": -30,
         "money": -0.02,
-        "chg": 1.08,
+        "chg": 0.3,
         "new": false,
         "clear": false
       },
@@ -433,25 +433,7 @@
         "name": "研華",
         "lots": -3,
         "money": -0.02,
-        "chg": -0.97,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "2308",
-        "name": "台達電",
-        "lots": -1,
-        "money": -0.01,
-        "chg": -3.43,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "2883",
-        "name": "凱基金",
-        "lots": -31,
-        "money": -0.01,
-        "chg": 0.16,
+        "chg": 4.25,
         "new": false,
         "clear": false
       },
@@ -460,7 +442,16 @@
         "name": "富邦金",
         "lots": -5,
         "money": -0.01,
-        "chg": -1.78,
+        "chg": -1.45,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "lots": -1,
+        "money": -0.01,
+        "chg": 9.78,
         "new": false,
         "clear": false
       },
@@ -469,7 +460,7 @@
         "name": "長榮",
         "lots": -2,
         "money": -0.01,
-        "chg": 0.79,
+        "chg": 5.27,
         "new": false,
         "clear": false
       },
@@ -478,7 +469,16 @@
         "name": "高力",
         "lots": -1,
         "money": -0.01,
-        "chg": 9.91,
+        "chg": 9.84,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2883",
+        "name": "凱基金",
+        "lots": -31,
+        "money": -0.01,
+        "chg": -1.46,
         "new": false,
         "clear": false
       }
