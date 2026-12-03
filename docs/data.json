@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 21:30",
+  "generated_at": "2026-12-03 23:37",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -666,6 +666,51 @@
         "sell_count": 3
       },
       {
+        "ticker": "2330",
+        "name": "台積電",
+        "buyers": [
+          {
+            "etfid": "00403A",
+            "fund_name": "主動統一升級50",
+            "delta": 100000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00991A",
+            "fund_name": "主動復華未來50",
+            "delta": -300000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00994A",
+            "fund_name": "主動第一金台股優",
+            "delta": -13000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": -3000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00408A",
+            "fund_name": "主動第一金優股息",
+            "delta": -1000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 4
+      },
+      {
         "ticker": "2308",
         "name": "台達電",
         "buyers": [
@@ -711,9 +756,16 @@
         "sell_count": 1
       },
       {
-        "ticker": "2330",
-        "name": "台積電",
+        "ticker": "3037",
+        "name": "欣興",
         "buyers": [
+          {
+            "etfid": "00981A",
+            "fund_name": "主動統一台股增長",
+            "delta": 411000,
+            "is_new": false,
+            "is_removed": false
+          },
           {
             "etfid": "00403A",
             "fund_name": "主動統一升級50",
@@ -724,16 +776,9 @@
         ],
         "sellers": [
           {
-            "etfid": "00991A",
-            "fund_name": "主動復華未來50",
-            "delta": -300000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00994A",
-            "fund_name": "主動第一金台股優",
-            "delta": -13000,
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": -2200000,
             "is_new": false,
             "is_removed": false
           },
@@ -743,17 +788,10 @@
             "delta": -3000,
             "is_new": false,
             "is_removed": false
-          },
-          {
-            "etfid": "00408A",
-            "fund_name": "主動第一金優股息",
-            "delta": -1000,
-            "is_new": false,
-            "is_removed": false
           }
         ],
-        "buy_count": 1,
-        "sell_count": 4
+        "buy_count": 2,
+        "sell_count": 2
       },
       {
         "ticker": "3711",
@@ -832,73 +870,35 @@
         "sell_count": 2
       },
       {
-        "ticker": "3037",
-        "name": "欣興",
+        "ticker": "3105",
+        "name": "穩懋",
         "buyers": [
-          {
-            "etfid": "00981A",
-            "fund_name": "主動統一台股增長",
-            "delta": 411000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00403A",
-            "fund_name": "主動統一升級50",
-            "delta": 100000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
           {
             "etfid": "00406A",
             "fund_name": "主動中信台灣收益",
-            "delta": -2200000,
+            "delta": 1150000,
             "is_new": false,
             "is_removed": false
           },
           {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -3000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 2,
-        "sell_count": 2
-      },
-      {
-        "ticker": "4958",
-        "name": "臻鼎-KY",
-        "buyers": [
-          {
-            "etfid": "00991A",
-            "fund_name": "主動復華未來50",
-            "delta": 300000,
+            "etfid": "00410A",
+            "fund_name": "主動永豐科技趨勢",
+            "delta": 20000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "sellers": [
           {
-            "etfid": "00982A",
-            "fund_name": "主動群益台灣強棒",
-            "delta": -792000,
+            "etfid": "00981A",
+            "fund_name": "主動統一台股增長",
+            "delta": -853000,
             "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -1000,
-            "is_new": false,
-            "is_removed": false
+            "is_removed": true
           }
         ],
-        "buy_count": 1,
-        "sell_count": 2
+        "buy_count": 2,
+        "sell_count": 1
       },
       {
         "ticker": "8996",
@@ -932,49 +932,25 @@
         "sell_count": 1
       },
       {
-        "ticker": "3105",
-        "name": "穩懋",
+        "ticker": "4958",
+        "name": "臻鼎-KY",
         "buyers": [
           {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": 1150000,
+            "etfid": "00991A",
+            "fund_name": "主動復華未來50",
+            "delta": 300000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00982A",
+            "fund_name": "主動群益台灣強棒",
+            "delta": -792000,
             "is_new": false,
             "is_removed": false
           },
-          {
-            "etfid": "00410A",
-            "fund_name": "主動永豐科技趨勢",
-            "delta": 20000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00981A",
-            "fund_name": "主動統一台股增長",
-            "delta": -853000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ],
-        "buy_count": 2,
-        "sell_count": 1
-      },
-      {
-        "ticker": "3443",
-        "name": "創意",
-        "buyers": [
-          {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": 80000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
           {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
@@ -984,7 +960,7 @@
           }
         ],
         "buy_count": 1,
-        "sell_count": 1
+        "sell_count": 2
       },
       {
         "ticker": "2368",
@@ -1011,14 +987,14 @@
         "sell_count": 1
       },
       {
-        "ticker": "5274",
-        "name": "信驊",
+        "ticker": "3443",
+        "name": "創意",
         "buyers": [
           {
             "etfid": "00406A",
             "fund_name": "主動中信台灣收益",
-            "delta": 60000,
-            "is_new": true,
+            "delta": 80000,
+            "is_new": false,
             "is_removed": false
           }
         ],
@@ -1067,6 +1043,30 @@
             "fund_name": "主動復華台灣新星",
             "delta": 3000,
             "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": -1000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "5274",
+        "name": "信驊",
+        "buyers": [
+          {
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": 60000,
+            "is_new": true,
             "is_removed": false
           }
         ],
@@ -44078,14 +44078,14 @@
         ],
         "removed": [
           {
-            "ticker": "2886",
-            "name": "兆豐金",
+            "ticker": "2884",
+            "name": "玉山金",
             "old_shares": 8000,
             "pct": 0.0
           },
           {
-            "ticker": "2884",
-            "name": "玉山金",
+            "ticker": "2886",
+            "name": "兆豐金",
             "old_shares": 8000,
             "pct": 0.0
           }
@@ -44159,8 +44159,8 @@
             "money": -6.93
           },
           {
-            "ticker": "2886",
-            "name": "兆豐金",
+            "ticker": "2884",
+            "name": "玉山金",
             "delta": -8000,
             "old_shares": 8000,
             "new_shares": 0,
@@ -44169,8 +44169,8 @@
             "is_removed": true
           },
           {
-            "ticker": "2884",
-            "name": "玉山金",
+            "ticker": "2886",
+            "name": "兆豐金",
             "delta": -8000,
             "old_shares": 8000,
             "new_shares": 0,
@@ -44824,8 +44824,8 @@
               "nsell": 2
             },
             {
-              "ticker": "2886",
-              "name": "兆豐金",
+              "ticker": "2884",
+              "name": "玉山金",
               "act": "clear",
               "shares": 0,
               "pct": 0.0,
@@ -44837,8 +44837,8 @@
               "nsell": 1
             },
             {
-              "ticker": "2884",
-              "name": "玉山金",
+              "ticker": "2886",
+              "name": "兆豐金",
               "act": "clear",
               "shares": 0,
               "pct": 0.0,
@@ -214763,21 +214763,12 @@
           "etfs": []
         },
         {
-          "ticker": "6805",
-          "name": "富世達",
-          "lots": 247,
-          "close": 1950.0,
-          "chg": "120",
-          "rank": 49,
-          "etfs": []
-        },
-        {
           "ticker": "3026",
           "name": "禾伸堂",
           "lots": 247,
           "close": 459.5,
           "chg": "41.5",
-          "rank": 50,
+          "rank": 49,
           "etfs": [
             {
               "fund_name": "主動群益科技創新",
@@ -214792,6 +214783,15 @@
               "is_removed": false
             }
           ]
+        },
+        {
+          "ticker": "6805",
+          "name": "富世達",
+          "lots": 247,
+          "close": 1950.0,
+          "chg": "120",
+          "rank": 50,
+          "etfs": []
         }
       ],
       "sell": [
@@ -215368,21 +215368,12 @@
           ]
         },
         {
-          "ticker": "4938",
-          "name": "和碩",
-          "lots": -62,
-          "close": 86.6,
-          "chg": "2.1",
-          "rank": 48,
-          "etfs": []
-        },
-        {
           "ticker": "4551",
           "name": "智伸科",
           "lots": -62,
           "close": 137.0,
           "chg": "7",
-          "rank": 49,
+          "rank": 48,
           "etfs": [
             {
               "fund_name": "主動統一台股增長",
@@ -215391,6 +215382,15 @@
               "is_removed": false
             }
           ]
+        },
+        {
+          "ticker": "4938",
+          "name": "和碩",
+          "lots": -62,
+          "close": 86.6,
+          "chg": "2.1",
+          "rank": 49,
+          "etfs": []
         },
         {
           "ticker": "2379",
@@ -216461,7 +216461,7 @@
           "lots": 247,
           "close": 459.5,
           "chg": "41.5",
-          "rank": 50,
+          "rank": 49,
           "etfs": [
             {
               "fund_name": "主動群益科技創新",

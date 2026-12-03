@@ -369,20 +369,20 @@
         "clear": false
       },
       {
-        "code": "2886",
-        "name": "兆豐金",
-        "lots": -8,
-        "money": -0.0,
-        "chg": -2.04,
-        "new": false,
-        "clear": true
-      },
-      {
         "code": "2884",
         "name": "玉山金",
         "lots": -8,
         "money": -0.0,
         "chg": 0.0,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "2886",
+        "name": "兆豐金",
+        "lots": -8,
+        "money": -0.0,
+        "chg": -2.04,
         "new": false,
         "clear": true
       }
