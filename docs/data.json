@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 02:30",
+  "generated_at": "2026-12-06 03:07",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -212879,20 +212879,20 @@
           "etfs": []
         },
         {
-          "ticker": "9910",
-          "name": "豐泰",
-          "lots": 700,
-          "close": 55.4,
-          "chg": "-2.9",
-          "rank": 17,
-          "etfs": []
-        },
-        {
           "ticker": "2855",
           "name": "統一證",
           "lots": 700,
           "close": 49.8,
           "chg": "-0.9",
+          "rank": 17,
+          "etfs": []
+        },
+        {
+          "ticker": "9910",
+          "name": "豐泰",
+          "lots": 700,
+          "close": 55.4,
+          "chg": "-2.9",
           "rank": 18,
           "etfs": []
         },
@@ -213041,21 +213041,12 @@
           ]
         },
         {
-          "ticker": "6005",
-          "name": "群益證",
-          "lots": 352,
-          "close": 24.6,
-          "chg": "-0.8",
-          "rank": 32,
-          "etfs": []
-        },
-        {
           "ticker": "3661",
           "name": "世芯-KY",
           "lots": 352,
           "close": 4220.0,
           "chg": "20",
-          "rank": 33,
+          "rank": 32,
           "etfs": [
             {
               "fund_name": "主動群益科技創新",
@@ -213076,6 +213067,15 @@
               "is_removed": false
             }
           ]
+        },
+        {
+          "ticker": "6005",
+          "name": "群益證",
+          "lots": 352,
+          "close": 24.6,
+          "chg": "-0.8",
+          "rank": 33,
+          "etfs": []
         },
         {
           "ticker": "3443",
@@ -213192,20 +213192,20 @@
           "etfs": []
         },
         {
-          "ticker": "9945",
-          "name": "潤泰新",
-          "lots": 204,
-          "close": 25.4,
-          "chg": "-0.4",
-          "rank": 43,
-          "etfs": []
-        },
-        {
           "ticker": "1319",
           "name": "東陽",
           "lots": 204,
           "close": 68.0,
           "chg": "-0.5",
+          "rank": 43,
+          "etfs": []
+        },
+        {
+          "ticker": "9945",
+          "name": "潤泰新",
+          "lots": 204,
+          "close": 25.4,
+          "chg": "-0.4",
           "rank": 44,
           "etfs": []
         },
@@ -214506,7 +214506,7 @@
           "lots": 352,
           "close": 4220.0,
           "chg": "20",
-          "rank": 33,
+          "rank": 32,
           "etfs": [
             {
               "fund_name": "主動群益科技創新",
