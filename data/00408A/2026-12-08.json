@@ -330,20 +330,20 @@
         "clear": false
       },
       {
-        "code": "2330",
-        "name": "台積電",
-        "lots": -2,
-        "money": -0.04,
-        "chg": -0.47,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "6274",
         "name": "台燿",
         "lots": -5,
         "money": -0.04,
         "chg": -7.1,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2330",
+        "name": "台積電",
+        "lots": -2,
+        "money": -0.04,
+        "chg": -0.47,
         "new": false,
         "clear": false
       }
