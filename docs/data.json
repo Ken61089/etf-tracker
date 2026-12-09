@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 19:31",
+  "generated_at": "2026-12-09 20:30",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -122971,7 +122971,7 @@
       "holdings_count": 50,
       "is_baseline": false,
       "is_current": true,
-      "source": "moneydj",
+      "source": "xiaoyu",
       "diff": {
         "added": [],
         "removed": [],
@@ -122985,30 +122985,43 @@
           "holdings_count": 50,
           "rows": [
             {
-              "ticker": "2330",
-              "name": "台積電",
+              "ticker": "2344",
+              "name": "華邦電",
               "act": "hold",
-              "shares": 405000,
-              "pct": 11.94,
-              "mv": 8.59,
+              "shares": 1462000,
+              "pct": 2.22,
+              "mv": 1.59,
               "delta": 0,
               "dmoney": null,
-              "dpct": 0.09,
-              "nbuy": 1,
+              "dpct": -0.01,
+              "nbuy": 0,
               "nsell": 0
             },
             {
-              "ticker": "2383",
-              "name": "台光電",
+              "ticker": "1303",
+              "name": "南亞",
               "act": "hold",
-              "shares": 175000,
-              "pct": 9.53,
-              "mv": 6.85,
+              "shares": 1126000,
+              "pct": 3.74,
+              "mv": 2.69,
               "delta": 0,
               "dmoney": null,
-              "dpct": -0.04,
-              "nbuy": 1,
-              "nsell": 1
+              "dpct": 0.13,
+              "nbuy": 2,
+              "nsell": 0
+            },
+            {
+              "ticker": "6505",
+              "name": "台塑化",
+              "act": "hold",
+              "shares": 1073000,
+              "pct": 1.21,
+              "mv": 0.87,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.05,
+              "nbuy": 0,
+              "nsell": 0
             },
             {
               "ticker": "3105",
@@ -123024,41 +123037,28 @@
               "nsell": 0
             },
             {
-              "ticker": "3491",
-              "name": "昇達科",
+              "ticker": "2883",
+              "name": "凱基金",
               "act": "hold",
-              "shares": 285000,
-              "pct": 6.14,
-              "mv": 4.42,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.18,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "3443",
-              "name": "創意",
-              "act": "hold",
-              "shares": 48000,
-              "pct": 4.47,
-              "mv": 3.21,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.26,
-              "nbuy": 3,
-              "nsell": 0
-            },
-            {
-              "ticker": "3037",
-              "name": "欣興",
-              "act": "hold",
-              "shares": 463000,
-              "pct": 4.31,
-              "mv": 3.1,
+              "shares": 644000,
+              "pct": 0.26,
+              "mv": 0.19,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2408",
+              "name": "南亞科",
+              "act": "hold",
+              "shares": 609000,
+              "pct": 2.66,
+              "mv": 1.92,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.09,
               "nbuy": 0,
               "nsell": 1
             },
@@ -123089,303 +123089,17 @@
               "nsell": 0
             },
             {
-              "ticker": "1303",
-              "name": "南亞",
+              "ticker": "3037",
+              "name": "欣興",
               "act": "hold",
-              "shares": 1126000,
-              "pct": 3.74,
-              "mv": 2.69,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.13,
-              "nbuy": 2,
-              "nsell": 0
-            },
-            {
-              "ticker": "3017",
-              "name": "奇鋐",
-              "act": "hold",
-              "shares": 78000,
-              "pct": 2.76,
-              "mv": 1.99,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.04,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "3665",
-              "name": "貿聯-KY",
-              "act": "hold",
-              "shares": 137000,
-              "pct": 2.75,
-              "mv": 1.98,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.04,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "2408",
-              "name": "南亞科",
-              "act": "hold",
-              "shares": 609000,
-              "pct": 2.66,
-              "mv": 1.92,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.09,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "6223",
-              "name": "旺矽",
-              "act": "hold",
-              "shares": 47000,
-              "pct": 2.63,
-              "mv": 1.89,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.1,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "3653",
-              "name": "健策",
-              "act": "hold",
-              "shares": 38000,
-              "pct": 2.45,
-              "mv": 1.76,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.1,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "8046",
-              "name": "南電",
-              "act": "hold",
-              "shares": 269000,
-              "pct": 2.43,
-              "mv": 1.75,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.02,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2059",
-              "name": "川湖",
-              "act": "hold",
-              "shares": 25000,
-              "pct": 2.22,
-              "mv": 1.6,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.03,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2344",
-              "name": "華邦電",
-              "act": "hold",
-              "shares": 1462000,
-              "pct": 2.22,
-              "mv": 1.59,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.01,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2454",
-              "name": "聯發科",
-              "act": "hold",
-              "shares": 39000,
-              "pct": 1.95,
-              "mv": 1.41,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.07,
-              "nbuy": 1,
-              "nsell": 1
-            },
-            {
-              "ticker": "5274",
-              "name": "信驊",
-              "act": "hold",
-              "shares": 11600,
-              "pct": 1.84,
-              "mv": 1.33,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.05,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "8299",
-              "name": "群聯",
-              "act": "hold",
-              "shares": 63000,
-              "pct": 1.44,
-              "mv": null,
+              "shares": 463000,
+              "pct": 4.31,
+              "mv": 3.1,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
               "nsell": 1
-            },
-            {
-              "ticker": "3081",
-              "name": "聯亞",
-              "act": "hold",
-              "shares": 53000,
-              "pct": 1.25,
-              "mv": 0.9,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.05,
-              "nbuy": 2,
-              "nsell": 0
-            },
-            {
-              "ticker": "6505",
-              "name": "台塑化",
-              "act": "hold",
-              "shares": 1073000,
-              "pct": 1.21,
-              "mv": null,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.05,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2368",
-              "name": "金像電",
-              "act": "hold",
-              "shares": 111000,
-              "pct": 1.15,
-              "mv": 0.83,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.05,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "3406",
-              "name": "玉晶光",
-              "act": "hold",
-              "shares": 89000,
-              "pct": 0.85,
-              "mv": null,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.0,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2395",
-              "name": "研華",
-              "act": "hold",
-              "shares": 90000,
-              "pct": 0.84,
-              "mv": 0.61,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.03,
-              "nbuy": 2,
-              "nsell": 0
-            },
-            {
-              "ticker": "2345",
-              "name": "智邦",
-              "act": "hold",
-              "shares": 31000,
-              "pct": 0.72,
-              "mv": 0.51,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.08,
-              "nbuy": 3,
-              "nsell": 0
-            },
-            {
-              "ticker": "6274",
-              "name": "台燿",
-              "act": "hold",
-              "shares": 80000,
-              "pct": 0.72,
-              "mv": 0.52,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.04,
-              "nbuy": 0,
-              "nsell": 2
-            },
-            {
-              "ticker": "4958",
-              "name": "臻鼎-KY",
-              "act": "hold",
-              "shares": 141000,
-              "pct": 0.7,
-              "mv": 0.5,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.01,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "3008",
-              "name": "大立光",
-              "act": "hold",
-              "shares": 11000,
-              "pct": 0.66,
-              "mv": 0.47,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.02,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "6805",
-              "name": "富世達",
-              "act": "hold",
-              "shares": 30000,
-              "pct": 0.65,
-              "mv": 0.47,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.02,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "8996",
-              "name": "高力",
-              "act": "hold",
-              "shares": 33000,
-              "pct": 0.56,
-              "mv": 0.4,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.01,
-              "nbuy": 0,
-              "nsell": 0
             },
             {
               "ticker": "2303",
@@ -123401,51 +123115,38 @@
               "nsell": 0
             },
             {
-              "ticker": "3231",
-              "name": "緯創",
-              "act": "hold",
-              "shares": 236000,
-              "pct": 0.51,
-              "mv": 0.37,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.01,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "6285",
-              "name": "啟碁",
-              "act": "hold",
-              "shares": 168000,
-              "pct": 0.46,
-              "mv": 0.33,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.01,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "6446",
-              "name": "藥華藥",
-              "act": "hold",
-              "shares": 25000,
-              "pct": 0.44,
-              "mv": 0.32,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.01,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
               "ticker": "2885",
               "name": "元大金",
               "act": "hold",
               "shares": 439000,
               "pct": 0.37,
               "mv": 0.27,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2330",
+              "name": "台積電",
+              "act": "hold",
+              "shares": 405000,
+              "pct": 11.94,
+              "mv": 8.59,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.09,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "2027",
+              "name": "大成鋼",
+              "act": "hold",
+              "shares": 343000,
+              "pct": 0.22,
+              "mv": 0.16,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
@@ -123466,15 +123167,197 @@
               "nsell": 0
             },
             {
-              "ticker": "3044",
-              "name": "健鼎",
+              "ticker": "3491",
+              "name": "昇達科",
               "act": "hold",
-              "shares": 47000,
-              "pct": 0.35,
-              "mv": 0.25,
+              "shares": 285000,
+              "pct": 6.14,
+              "mv": 4.42,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.18,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "8046",
+              "name": "南電",
+              "act": "hold",
+              "shares": 269000,
+              "pct": 2.43,
+              "mv": 1.75,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.02,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "3231",
+              "name": "緯創",
+              "act": "hold",
+              "shares": 236000,
+              "pct": 0.51,
+              "mv": 0.37,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.01,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2383",
+              "name": "台光電",
+              "act": "hold",
+              "shares": 175000,
+              "pct": 9.53,
+              "mv": 6.85,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.04,
+              "nbuy": 1,
+              "nsell": 1
+            },
+            {
+              "ticker": "6285",
+              "name": "啟碁",
+              "act": "hold",
+              "shares": 168000,
+              "pct": 0.46,
+              "mv": 0.33,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.01,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "4958",
+              "name": "臻鼎-KY",
+              "act": "hold",
+              "shares": 141000,
+              "pct": 0.7,
+              "mv": 0.5,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.01,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "3665",
+              "name": "貿聯-KY",
+              "act": "hold",
+              "shares": 137000,
+              "pct": 2.75,
+              "mv": 1.98,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.04,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "2368",
+              "name": "金像電",
+              "act": "hold",
+              "shares": 111000,
+              "pct": 1.15,
+              "mv": 0.83,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.05,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "3036",
+              "name": "文曄",
+              "act": "hold",
+              "shares": 94000,
+              "pct": 0.21,
+              "mv": 0.15,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "2395",
+              "name": "研華",
+              "act": "hold",
+              "shares": 90000,
+              "pct": 0.84,
+              "mv": 0.61,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.03,
+              "nbuy": 2,
+              "nsell": 0
+            },
+            {
+              "ticker": "2881",
+              "name": "富邦金",
+              "act": "hold",
+              "shares": 89000,
+              "pct": 0.15,
+              "mv": 0.11,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "3406",
+              "name": "玉晶光",
+              "act": "hold",
+              "shares": 89000,
+              "pct": 0.85,
+              "mv": 0.61,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "6274",
+              "name": "台燿",
+              "act": "hold",
+              "shares": 80000,
+              "pct": 0.72,
+              "mv": 0.52,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.04,
+              "nbuy": 0,
+              "nsell": 2
+            },
+            {
+              "ticker": "3017",
+              "name": "奇鋐",
+              "act": "hold",
+              "shares": 78000,
+              "pct": 2.76,
+              "mv": 1.99,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.04,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "2049",
+              "name": "上銀",
+              "act": "hold",
+              "shares": 77000,
+              "pct": 0.33,
+              "mv": 0.24,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
               "nbuy": 0,
               "nsell": 0
             },
@@ -123492,71 +123375,6 @@
               "nsell": 0
             },
             {
-              "ticker": "2308",
-              "name": "台達電",
-              "act": "hold",
-              "shares": 23000,
-              "pct": 0.33,
-              "mv": 0.24,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.01,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "2049",
-              "name": "上銀",
-              "act": "hold",
-              "shares": 77000,
-              "pct": 0.33,
-              "mv": null,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.0,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "6669",
-              "name": "緯穎",
-              "act": "hold",
-              "shares": 16000,
-              "pct": 0.33,
-              "mv": 0.24,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.0,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "6510",
-              "name": "精測",
-              "act": "hold",
-              "shares": 10000,
-              "pct": 0.32,
-              "mv": 0.23,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.0,
-              "nbuy": 0,
-              "nsell": 2
-            },
-            {
-              "ticker": "2883",
-              "name": "凱基金",
-              "act": "hold",
-              "shares": 644000,
-              "pct": 0.26,
-              "mv": null,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.0,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
               "ticker": "8021",
               "name": "尖點",
               "act": "hold",
@@ -123570,30 +123388,69 @@
               "nsell": 0
             },
             {
-              "ticker": "2027",
-              "name": "大成鋼",
+              "ticker": "8299",
+              "name": "群聯",
               "act": "hold",
-              "shares": 343000,
-              "pct": 0.22,
-              "mv": null,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.0,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "3036",
-              "name": "文曄",
-              "act": "hold",
-              "shares": 94000,
-              "pct": 0.21,
-              "mv": 0.15,
+              "shares": 63000,
+              "pct": 1.44,
+              "mv": 1.04,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
               "nsell": 1
+            },
+            {
+              "ticker": "3081",
+              "name": "聯亞",
+              "act": "hold",
+              "shares": 53000,
+              "pct": 1.25,
+              "mv": 0.9,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.05,
+              "nbuy": 2,
+              "nsell": 0
+            },
+            {
+              "ticker": "3443",
+              "name": "創意",
+              "act": "hold",
+              "shares": 48000,
+              "pct": 4.47,
+              "mv": 3.21,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.26,
+              "nbuy": 3,
+              "nsell": 0
+            },
+            {
+              "ticker": "3044",
+              "name": "健鼎",
+              "act": "hold",
+              "shares": 47000,
+              "pct": 0.35,
+              "mv": 0.25,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.04,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "6223",
+              "name": "旺矽",
+              "act": "hold",
+              "shares": 47000,
+              "pct": 2.63,
+              "mv": 1.89,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.1,
+              "nbuy": 0,
+              "nsell": 0
             },
             {
               "ticker": "2603",
@@ -123609,17 +123466,160 @@
               "nsell": 0
             },
             {
-              "ticker": "2881",
-              "name": "富邦金",
+              "ticker": "2454",
+              "name": "聯發科",
               "act": "hold",
-              "shares": 89000,
-              "pct": 0.15,
-              "mv": 0.11,
+              "shares": 39000,
+              "pct": 1.95,
+              "mv": 1.41,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.07,
+              "nbuy": 1,
+              "nsell": 1
+            },
+            {
+              "ticker": "3653",
+              "name": "健策",
+              "act": "hold",
+              "shares": 38000,
+              "pct": 2.45,
+              "mv": 1.76,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.1,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "8996",
+              "name": "高力",
+              "act": "hold",
+              "shares": 33000,
+              "pct": 0.56,
+              "mv": 0.4,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.01,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2345",
+              "name": "智邦",
+              "act": "hold",
+              "shares": 31000,
+              "pct": 0.72,
+              "mv": 0.51,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.08,
+              "nbuy": 3,
+              "nsell": 0
+            },
+            {
+              "ticker": "6805",
+              "name": "富世達",
+              "act": "hold",
+              "shares": 30000,
+              "pct": 0.65,
+              "mv": 0.47,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.02,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2059",
+              "name": "川湖",
+              "act": "hold",
+              "shares": 25000,
+              "pct": 2.22,
+              "mv": 1.6,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.03,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "6446",
+              "name": "藥華藥",
+              "act": "hold",
+              "shares": 25000,
+              "pct": 0.44,
+              "mv": 0.32,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.01,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "2308",
+              "name": "台達電",
+              "act": "hold",
+              "shares": 23000,
+              "pct": 0.33,
+              "mv": 0.24,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.01,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "6669",
+              "name": "緯穎",
+              "act": "hold",
+              "shares": 16000,
+              "pct": 0.33,
+              "mv": 0.24,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
               "nsell": 0
+            },
+            {
+              "ticker": "5274",
+              "name": "信驊",
+              "act": "hold",
+              "shares": 12000,
+              "pct": 1.84,
+              "mv": 1.37,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.05,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "3008",
+              "name": "大立光",
+              "act": "hold",
+              "shares": 11000,
+              "pct": 0.66,
+              "mv": 0.47,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.02,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "6510",
+              "name": "精測",
+              "act": "hold",
+              "shares": 10000,
+              "pct": 0.32,
+              "mv": 0.23,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
+              "nbuy": 0,
+              "nsell": 2
             },
             {
               "ticker": "7750",
@@ -157515,7 +157515,7 @@
       "holdings_count": 54,
       "is_baseline": false,
       "is_current": true,
-      "source": "moneydj",
+      "source": "xiaoyu",
       "diff": {
         "added": [],
         "removed": [],
@@ -157527,7 +157527,7 @@
             "old_shares": 2057000,
             "new_shares": 2361000,
             "pct": 2.18,
-            "is_new": false
+            "money": 0.12
           },
           {
             "ticker": "2891",
@@ -157536,7 +157536,7 @@
             "old_shares": 1597000,
             "new_shares": 1787000,
             "pct": 2.55,
-            "is_new": false
+            "money": 0.12
           },
           {
             "ticker": "5904",
@@ -157545,7 +157545,7 @@
             "old_shares": 1096000,
             "new_shares": 1208000,
             "pct": 1.96,
-            "is_new": false
+            "money": 0.08
           },
           {
             "ticker": "6285",
@@ -157554,7 +157554,7 @@
             "old_shares": 234000,
             "new_shares": 331000,
             "pct": 1.55,
-            "is_new": false
+            "money": 0.19
           },
           {
             "ticker": "2603",
@@ -157563,7 +157563,7 @@
             "old_shares": 348000,
             "new_shares": 378000,
             "pct": 2.35,
-            "is_new": false
+            "money": 0.08
           }
         ],
         "sells": []
@@ -157575,68 +157575,29 @@
           "holdings_count": 54,
           "rows": [
             {
-              "ticker": "2330",
-              "name": "台積電",
-              "act": "hold",
-              "shares": 388000,
-              "pct": 19.46,
-              "mv": 8.23,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.23,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "2454",
-              "name": "聯發科",
-              "act": "hold",
-              "shares": 61700,
-              "pct": 5.26,
-              "mv": 2.22,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.29,
-              "nbuy": 1,
-              "nsell": 1
-            },
-            {
-              "ticker": "3711",
-              "name": "日月光投控",
-              "act": "hold",
-              "shares": 286000,
-              "pct": 3.57,
-              "mv": 1.51,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.1,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "1477",
-              "name": "聚陽",
-              "act": "hold",
-              "shares": 450600,
-              "pct": 2.88,
-              "mv": null,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.06,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2379",
-              "name": "瑞昱",
+              "ticker": "2884",
+              "name": "玉山金",
               "act": "add",
-              "shares": 153000,
-              "pct": 2.57,
-              "mv": null,
-              "delta": 16000,
-              "dmoney": null,
-              "dpct": 0.21,
+              "shares": 2361000,
+              "pct": 2.18,
+              "mv": 0.92,
+              "delta": 304000,
+              "dmoney": 0.12,
+              "dpct": 0.29,
               "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "2886",
+              "name": "兆豐金",
+              "act": "hold",
+              "shares": 1906000,
+              "pct": 2.05,
+              "mv": 0.87,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.02,
+              "nbuy": 0,
               "nsell": 0
             },
             {
@@ -157653,51 +157614,25 @@
               "nsell": 0
             },
             {
-              "ticker": "1476",
-              "name": "儒鴻",
+              "ticker": "2883",
+              "name": "凱基金",
               "act": "hold",
-              "shares": 264000,
-              "pct": 2.43,
-              "mv": 1.03,
+              "shares": 1786000,
+              "pct": 1.22,
+              "mv": 0.51,
               "delta": 0,
               "dmoney": null,
-              "dpct": -0.1,
+              "dpct": -0.02,
               "nbuy": 0,
               "nsell": 0
             },
             {
-              "ticker": "2603",
-              "name": "長榮",
-              "act": "add",
-              "shares": 378000,
-              "pct": 2.35,
-              "mv": 0.99,
-              "delta": 30000,
-              "dmoney": 0.08,
-              "dpct": 0.2,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "2884",
-              "name": "玉山金",
-              "act": "add",
-              "shares": 2361000,
-              "pct": 2.18,
-              "mv": null,
-              "delta": 304000,
-              "dmoney": null,
-              "dpct": 0.29,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "6669",
-              "name": "緯穎",
+              "ticker": "2890",
+              "name": "永豐金",
               "act": "hold",
-              "shares": 59600,
-              "pct": 2.09,
-              "mv": 0.89,
+              "shares": 1443000,
+              "pct": 1.23,
+              "mv": 0.52,
               "delta": 0,
               "dmoney": null,
               "dpct": -0.05,
@@ -157705,15 +157640,28 @@
               "nsell": 0
             },
             {
-              "ticker": "2886",
-              "name": "兆豐金",
+              "ticker": "5904",
+              "name": "寶雅*",
+              "act": "add",
+              "shares": 1208000,
+              "pct": 1.96,
+              "mv": 0.83,
+              "delta": 112000,
+              "dmoney": 0.08,
+              "dpct": 0.15,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "2887",
+              "name": "台新新光金",
               "act": "hold",
-              "shares": 1906000,
-              "pct": 2.05,
-              "mv": 0.87,
+              "shares": 1059000,
+              "pct": 0.8,
+              "mv": 0.34,
               "delta": 0,
               "dmoney": null,
-              "dpct": -0.02,
+              "dpct": -0.01,
               "nbuy": 0,
               "nsell": 0
             },
@@ -157731,29 +157679,29 @@
               "nsell": 0
             },
             {
-              "ticker": "5904",
-              "name": "寶雅*",
-              "act": "add",
-              "shares": 1208000,
-              "pct": 1.96,
-              "mv": null,
-              "delta": 112000,
+              "ticker": "5347",
+              "name": "世界",
+              "act": "hold",
+              "shares": 637000,
+              "pct": 1.74,
+              "mv": 0.74,
+              "delta": 0,
               "dmoney": null,
-              "dpct": 0.15,
-              "nbuy": 1,
+              "dpct": -0.04,
+              "nbuy": 0,
               "nsell": 0
             },
             {
-              "ticker": "3443",
-              "name": "創意",
+              "ticker": "2881",
+              "name": "富邦金",
               "act": "hold",
-              "shares": 12000,
-              "pct": 1.9,
-              "mv": 0.8,
+              "shares": 519000,
+              "pct": 1.51,
+              "mv": 0.64,
               "delta": 0,
               "dmoney": null,
-              "dpct": 0.07,
-              "nbuy": 3,
+              "dpct": -0.04,
+              "nbuy": 0,
               "nsell": 0
             },
             {
@@ -157770,54 +157718,54 @@
               "nsell": 0
             },
             {
-              "ticker": "5347",
-              "name": "世界",
+              "ticker": "1477",
+              "name": "聚陽",
               "act": "hold",
-              "shares": 637000,
-              "pct": 1.74,
-              "mv": null,
+              "shares": 451000,
+              "pct": 2.88,
+              "mv": 1.22,
               "delta": 0,
               "dmoney": null,
-              "dpct": -0.04,
+              "dpct": -0.06,
               "nbuy": 0,
               "nsell": 0
             },
             {
-              "ticker": "2382",
-              "name": "廣達",
+              "ticker": "2330",
+              "name": "台積電",
               "act": "hold",
-              "shares": 266000,
-              "pct": 1.69,
-              "mv": 0.71,
+              "shares": 388000,
+              "pct": 19.46,
+              "mv": 8.23,
               "delta": 0,
               "dmoney": null,
-              "dpct": 0.0,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "3491",
-              "name": "昇達科",
-              "act": "hold",
-              "shares": 44960,
-              "pct": 1.65,
-              "mv": 0.7,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.08,
+              "dpct": -0.23,
               "nbuy": 1,
               "nsell": 0
             },
             {
-              "ticker": "6223",
-              "name": "旺矽",
+              "ticker": "2603",
+              "name": "長榮",
+              "act": "add",
+              "shares": 378000,
+              "pct": 2.35,
+              "mv": 0.99,
+              "delta": 30000,
+              "dmoney": 0.08,
+              "dpct": 0.2,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "2882",
+              "name": "國泰金",
               "act": "hold",
-              "shares": 16800,
-              "pct": 1.6,
-              "mv": 0.68,
+              "shares": 366000,
+              "pct": 0.81,
+              "mv": 0.34,
               "delta": 0,
               "dmoney": null,
-              "dpct": -0.09,
+              "dpct": -0.02,
               "nbuy": 0,
               "nsell": 0
             },
@@ -157835,249 +157783,41 @@
               "nsell": 0
             },
             {
-              "ticker": "3008",
-              "name": "大立光",
+              "ticker": "4904",
+              "name": "遠傳",
               "act": "hold",
-              "shares": 15200,
-              "pct": 1.54,
-              "mv": 0.65,
+              "shares": 292000,
+              "pct": 0.73,
+              "mv": 0.31,
               "delta": 0,
               "dmoney": null,
-              "dpct": 0.01,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "2881",
-              "name": "富邦金",
-              "act": "hold",
-              "shares": 519000,
-              "pct": 1.51,
-              "mv": 0.64,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.04,
+              "dpct": 0.0,
               "nbuy": 0,
               "nsell": 0
             },
             {
-              "ticker": "2360",
-              "name": "致茂",
-              "act": "add",
-              "shares": 54800,
-              "pct": 1.46,
-              "mv": 0.62,
-              "delta": 7000,
-              "dmoney": 0.08,
-              "dpct": 0.16,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "2059",
-              "name": "川湖",
+              "ticker": "3711",
+              "name": "日月光投控",
               "act": "hold",
-              "shares": 9600,
-              "pct": 1.45,
-              "mv": 0.61,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.05,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2308",
-              "name": "台達電",
-              "act": "hold",
-              "shares": 56190,
-              "pct": 1.38,
-              "mv": 0.58,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.06,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "8464",
-              "name": "億豐",
-              "act": "hold",
-              "shares": 163000,
-              "pct": 1.38,
-              "mv": null,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.04,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2313",
-              "name": "華通",
-              "act": "hold",
-              "shares": 253000,
-              "pct": 1.28,
-              "mv": 0.54,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.07,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2890",
-              "name": "永豐金",
-              "act": "hold",
-              "shares": 1443000,
-              "pct": 1.23,
-              "mv": null,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.05,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2883",
-              "name": "凱基金",
-              "act": "hold",
-              "shares": 1786000,
-              "pct": 1.22,
-              "mv": null,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.02,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "7828",
-              "name": "創新服務",
-              "act": "hold",
-              "shares": 39070,
-              "pct": 1.18,
-              "mv": null,
+              "shares": 286000,
+              "pct": 3.57,
+              "mv": 1.51,
               "delta": 0,
               "dmoney": null,
               "dpct": -0.1,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "5274",
-              "name": "信驊",
-              "act": "hold",
-              "shares": 4300,
-              "pct": 1.16,
-              "mv": 0.49,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.01,
               "nbuy": 1,
               "nsell": 0
             },
             {
-              "ticker": "6187",
-              "name": "萬潤",
+              "ticker": "2382",
+              "name": "廣達",
               "act": "hold",
-              "shares": 61000,
-              "pct": 1.07,
-              "mv": 0.45,
+              "shares": 266000,
+              "pct": 1.69,
+              "mv": 0.71,
               "delta": 0,
               "dmoney": null,
-              "dpct": -0.02,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "3653",
-              "name": "健策",
-              "act": "hold",
-              "shares": 9300,
-              "pct": 1.02,
-              "mv": 0.43,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.06,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2357",
-              "name": "華碩",
-              "act": "hold",
-              "shares": 54000,
-              "pct": 0.98,
-              "mv": 0.41,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.01,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2412",
-              "name": "中華電",
-              "act": "hold",
-              "shares": 232000,
-              "pct": 0.92,
-              "mv": 0.39,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.01,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "4958",
-              "name": "臻鼎-KY",
-              "act": "hold",
-              "shares": 105000,
-              "pct": 0.88,
-              "mv": 0.37,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.04,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2455",
-              "name": "全新",
-              "act": "hold",
-              "shares": 108000,
-              "pct": 0.83,
-              "mv": 0.35,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.03,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2882",
-              "name": "國泰金",
-              "act": "hold",
-              "shares": 366000,
-              "pct": 0.81,
-              "mv": 0.34,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.02,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2887",
-              "name": "台新新光金",
-              "act": "hold",
-              "shares": 1059000,
-              "pct": 0.8,
-              "mv": null,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": -0.01,
+              "dpct": 0.0,
               "nbuy": 0,
               "nsell": 0
             },
@@ -158095,25 +157835,77 @@
               "nsell": 0
             },
             {
-              "ticker": "2383",
-              "name": "台光電",
+              "ticker": "1476",
+              "name": "儒鴻",
               "act": "hold",
-              "shares": 8300,
-              "pct": 0.77,
-              "mv": 0.32,
+              "shares": 264000,
+              "pct": 2.43,
+              "mv": 1.03,
               "delta": 0,
               "dmoney": null,
-              "dpct": -0.02,
-              "nbuy": 1,
-              "nsell": 1
+              "dpct": -0.1,
+              "nbuy": 0,
+              "nsell": 0
             },
             {
-              "ticker": "4904",
-              "name": "遠傳",
+              "ticker": "2313",
+              "name": "華通",
               "act": "hold",
-              "shares": 292000,
-              "pct": 0.73,
-              "mv": 0.31,
+              "shares": 253000,
+              "pct": 1.28,
+              "mv": 0.54,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.07,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2412",
+              "name": "中華電",
+              "act": "hold",
+              "shares": 232000,
+              "pct": 0.92,
+              "mv": 0.39,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.01,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "8464",
+              "name": "億豐",
+              "act": "hold",
+              "shares": 163000,
+              "pct": 1.38,
+              "mv": 0.58,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.04,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2379",
+              "name": "瑞昱",
+              "act": "add",
+              "shares": 153000,
+              "pct": 2.57,
+              "mv": 1.09,
+              "delta": 16000,
+              "dmoney": 0.12,
+              "dpct": 0.21,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "1216",
+              "name": "統一",
+              "act": "hold",
+              "shares": 148000,
+              "pct": 0.27,
+              "mv": 0.12,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
@@ -158121,15 +157913,28 @@
               "nsell": 0
             },
             {
-              "ticker": "6515",
-              "name": "穎崴",
+              "ticker": "2455",
+              "name": "全新",
               "act": "hold",
-              "shares": 7600,
-              "pct": 0.61,
-              "mv": 0.26,
+              "shares": 108000,
+              "pct": 0.83,
+              "mv": 0.35,
               "delta": 0,
               "dmoney": null,
-              "dpct": -0.02,
+              "dpct": -0.03,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "4958",
+              "name": "臻鼎-KY",
+              "act": "hold",
+              "shares": 105000,
+              "pct": 0.88,
+              "mv": 0.37,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.04,
               "nbuy": 0,
               "nsell": 0
             },
@@ -158160,30 +157965,108 @@
               "nsell": 0
             },
             {
-              "ticker": "7769",
-              "name": "鴻勁",
+              "ticker": "2454",
+              "name": "聯發科",
               "act": "hold",
-              "shares": 6300,
-              "pct": 0.45,
-              "mv": 0.19,
+              "shares": 62000,
+              "pct": 5.26,
+              "mv": 2.24,
               "delta": 0,
               "dmoney": null,
-              "dpct": 0.0,
+              "dpct": -0.29,
+              "nbuy": 1,
+              "nsell": 1
+            },
+            {
+              "ticker": "6187",
+              "name": "萬潤",
+              "act": "hold",
+              "shares": 61000,
+              "pct": 1.07,
+              "mv": 0.45,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.02,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "6669",
+              "name": "緯穎",
+              "act": "hold",
+              "shares": 60000,
+              "pct": 2.09,
+              "mv": 0.89,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.05,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2308",
+              "name": "台達電",
+              "act": "hold",
+              "shares": 56000,
+              "pct": 1.38,
+              "mv": 0.58,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.06,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "2360",
+              "name": "致茂",
+              "act": "add",
+              "shares": 55000,
+              "pct": 1.46,
+              "mv": 0.62,
+              "delta": 7000,
+              "dmoney": 0.08,
+              "dpct": 0.16,
               "nbuy": 1,
               "nsell": 0
             },
             {
-              "ticker": "3037",
-              "name": "欣興",
+              "ticker": "2357",
+              "name": "華碩",
               "act": "hold",
-              "shares": 27600,
-              "pct": 0.44,
-              "mv": 0.18,
+              "shares": 54000,
+              "pct": 0.98,
+              "mv": 0.41,
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
+            },
+            {
+              "ticker": "5871",
+              "name": "中租-KY",
+              "act": "hold",
+              "shares": 50000,
+              "pct": 0.11,
+              "mv": 0.05,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2912",
+              "name": "統一超",
+              "act": "hold",
+              "shares": 48000,
+              "pct": 0.23,
+              "mv": 0.1,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
+              "nbuy": 0,
+              "nsell": 0
             },
             {
               "ticker": "2327",
@@ -158199,28 +158082,54 @@
               "nsell": 0
             },
             {
-              "ticker": "1216",
-              "name": "統一",
+              "ticker": "3491",
+              "name": "昇達科",
               "act": "hold",
-              "shares": 148000,
-              "pct": 0.27,
-              "mv": null,
+              "shares": 45000,
+              "pct": 1.65,
+              "mv": 0.7,
               "delta": 0,
               "dmoney": null,
-              "dpct": 0.0,
+              "dpct": -0.08,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "7828",
+              "name": "創新服務",
+              "act": "hold",
+              "shares": 39000,
+              "pct": 1.18,
+              "mv": 0.5,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.1,
               "nbuy": 0,
               "nsell": 0
             },
             {
-              "ticker": "2912",
-              "name": "統一超",
+              "ticker": "3037",
+              "name": "欣興",
               "act": "hold",
-              "shares": 48000,
-              "pct": 0.23,
-              "mv": null,
+              "shares": 28000,
+              "pct": 0.44,
+              "mv": 0.19,
               "delta": 0,
               "dmoney": null,
-              "dpct": 0.0,
+              "dpct": -0.01,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "6223",
+              "name": "旺矽",
+              "act": "hold",
+              "shares": 17000,
+              "pct": 1.6,
+              "mv": 0.68,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.09,
               "nbuy": 0,
               "nsell": 0
             },
@@ -158230,7 +158139,7 @@
               "act": "hold",
               "shares": 16000,
               "pct": 0.17,
-              "mv": null,
+              "mv": 0.07,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
@@ -158238,42 +158147,133 @@
               "nsell": 0
             },
             {
-              "ticker": "5871",
-              "name": "中租-KY",
+              "ticker": "3008",
+              "name": "大立光",
               "act": "hold",
-              "shares": 49920,
-              "pct": 0.11,
-              "mv": null,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.0,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2345",
-              "name": "智邦",
-              "act": "hold",
-              "shares": 2523,
-              "pct": 0.1,
-              "mv": 0.04,
+              "shares": 15000,
+              "pct": 1.54,
+              "mv": 0.64,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "3443",
+              "name": "創意",
+              "act": "hold",
+              "shares": 12000,
+              "pct": 1.9,
+              "mv": 0.8,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.07,
               "nbuy": 3,
+              "nsell": 0
+            },
+            {
+              "ticker": "2059",
+              "name": "川湖",
+              "act": "hold",
+              "shares": 10000,
+              "pct": 1.45,
+              "mv": 0.64,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.05,
+              "nbuy": 0,
               "nsell": 0
             },
             {
               "ticker": "2885",
               "name": "元大金",
               "act": "hold",
-              "shares": 10040,
+              "shares": 10000,
               "pct": 0.01,
               "mv": 0.01,
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "3653",
+              "name": "健策",
+              "act": "hold",
+              "shares": 9000,
+              "pct": 1.02,
+              "mv": 0.42,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.06,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2383",
+              "name": "台光電",
+              "act": "hold",
+              "shares": 8000,
+              "pct": 0.77,
+              "mv": 0.31,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.02,
+              "nbuy": 1,
+              "nsell": 1
+            },
+            {
+              "ticker": "6515",
+              "name": "穎崴",
+              "act": "hold",
+              "shares": 8000,
+              "pct": 0.61,
+              "mv": 0.27,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.02,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "7769",
+              "name": "鴻勁",
+              "act": "hold",
+              "shares": 6000,
+              "pct": 0.45,
+              "mv": 0.18,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "5274",
+              "name": "信驊",
+              "act": "hold",
+              "shares": 4000,
+              "pct": 1.16,
+              "mv": 0.46,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.01,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "2345",
+              "name": "智邦",
+              "act": "hold",
+              "shares": 3000,
+              "pct": 0.1,
+              "mv": 0.05,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.01,
+              "nbuy": 3,
               "nsell": 0
             }
           ]
@@ -212234,12 +212234,44 @@
           "etfs": []
         },
         {
+          "ticker": "2891",
+          "name": "中信金",
+          "lots": 658,
+          "close": 60.4,
+          "chg": "-1.3",
+          "rank": 17,
+          "etfs": [
+            {
+              "fund_name": "主動摩根台灣鑫收",
+              "delta": 190000,
+              "is_new": false,
+              "is_removed": false
+            }
+          ]
+        },
+        {
+          "ticker": "2884",
+          "name": "玉山金",
+          "lots": 615,
+          "close": 39.0,
+          "chg": "0.5",
+          "rank": 18,
+          "etfs": [
+            {
+              "fund_name": "主動摩根台灣鑫收",
+              "delta": 304000,
+              "is_new": false,
+              "is_removed": false
+            }
+          ]
+        },
+        {
           "ticker": "8112",
           "name": "至上",
           "lots": 601,
           "close": 76.3,
           "chg": "-0.3",
-          "rank": 17,
+          "rank": 19,
           "etfs": []
         },
         {
@@ -212248,7 +212280,7 @@
           "lots": 600,
           "close": 54.8,
           "chg": "-0.3",
-          "rank": 18,
+          "rank": 20,
           "etfs": []
         },
         {
@@ -212257,7 +212289,7 @@
           "lots": 593,
           "close": 203.5,
           "chg": "0.5",
-          "rank": 19,
+          "rank": 21,
           "etfs": [
             {
               "fund_name": "主動統一升級50",
@@ -212276,10 +212308,10 @@
         {
           "ticker": "2603",
           "name": "長榮",
-          "lots": 509,
+          "lots": 539,
           "close": 263.0,
           "chg": "3.5",
-          "rank": 20,
+          "rank": 22,
           "etfs": [
             {
               "fund_name": "主動摩根台灣鑫收",
@@ -212295,24 +212327,8 @@
           "lots": 506,
           "close": 59.2,
           "chg": "-0.2",
-          "rank": 21,
+          "rank": 23,
           "etfs": []
-        },
-        {
-          "ticker": "2891",
-          "name": "中信金",
-          "lots": 468,
-          "close": 60.4,
-          "chg": "-1.3",
-          "rank": 22,
-          "etfs": [
-            {
-              "fund_name": "主動摩根台灣鑫收",
-              "delta": 190000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
         },
         {
           "ticker": "6691",
@@ -212320,7 +212336,7 @@
           "lots": 400,
           "close": 571.0,
           "chg": "-17",
-          "rank": 23,
+          "rank": 24,
           "etfs": [
             {
               "fund_name": "主動群益台灣強棒",
@@ -212342,7 +212358,7 @@
           "lots": 372,
           "close": 59.3,
           "chg": "4.2",
-          "rank": 24,
+          "rank": 25,
           "etfs": []
         },
         {
@@ -212351,7 +212367,7 @@
           "lots": 340,
           "close": 90.45,
           "chg": "-0.85",
-          "rank": 25,
+          "rank": 26,
           "etfs": []
         },
         {
@@ -212360,7 +212376,7 @@
           "lots": 320,
           "close": 75.0,
           "chg": "-0.4",
-          "rank": 26,
+          "rank": 27,
           "etfs": []
         },
         {
@@ -212369,24 +212385,8 @@
           "lots": 318,
           "close": 181.0,
           "chg": "2",
-          "rank": 27,
-          "etfs": []
-        },
-        {
-          "ticker": "2884",
-          "name": "玉山金",
-          "lots": 311,
-          "close": 39.0,
-          "chg": "0.5",
           "rank": 28,
-          "etfs": [
-            {
-              "fund_name": "主動摩根台灣鑫收",
-              "delta": 304000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "3702",
@@ -212453,12 +212453,28 @@
           "etfs": []
         },
         {
+          "ticker": "1560",
+          "name": "中砂",
+          "lots": 250,
+          "close": 700.0,
+          "chg": "0",
+          "rank": 34,
+          "etfs": [
+            {
+              "fund_name": "主動中信台灣卓越",
+              "delta": 4000,
+              "is_new": false,
+              "is_removed": false
+            }
+          ]
+        },
+        {
           "ticker": "00980A",
           "name": "主動野村臺灣優選",
           "lots": 242,
           "close": 17.7,
           "chg": "-0.1",
-          "rank": 34,
+          "rank": 35,
           "etfs": []
         },
         {
@@ -212467,7 +212483,7 @@
           "lots": 220,
           "close": 171.5,
           "chg": "3",
-          "rank": 35,
+          "rank": 36,
           "etfs": []
         },
         {
@@ -212476,8 +212492,24 @@
           "lots": 218,
           "close": 198.5,
           "chg": "0",
-          "rank": 36,
+          "rank": 37,
           "etfs": []
+        },
+        {
+          "ticker": "6446",
+          "name": "藥華藥",
+          "lots": 195,
+          "close": 1280.0,
+          "chg": "-35",
+          "rank": 38,
+          "etfs": [
+            {
+              "fund_name": "主動復華未來50",
+              "delta": 1000,
+              "is_new": true,
+              "is_removed": false
+            }
+          ]
         },
         {
           "ticker": "2455",
@@ -212485,8 +212517,24 @@
           "lots": 190,
           "close": 324.0,
           "chg": "-8.5",
-          "rank": 37,
+          "rank": 39,
           "etfs": []
+        },
+        {
+          "ticker": "2379",
+          "name": "瑞昱",
+          "lots": 188,
+          "close": 711.0,
+          "chg": "-13",
+          "rank": 40,
+          "etfs": [
+            {
+              "fund_name": "主動摩根台灣鑫收",
+              "delta": 16000,
+              "is_new": false,
+              "is_removed": false
+            }
+          ]
         },
         {
           "ticker": "2890",
@@ -212494,7 +212542,7 @@
           "lots": 185,
           "close": 36.0,
           "chg": "-1.35",
-          "rank": 38,
+          "rank": 41,
           "etfs": []
         },
         {
@@ -212503,7 +212551,7 @@
           "lots": 182,
           "close": 44.4,
           "chg": "-0.98",
-          "rank": 39,
+          "rank": 42,
           "etfs": []
         },
         {
@@ -212512,7 +212560,7 @@
           "lots": 175,
           "close": 2990.0,
           "chg": "-30",
-          "rank": 40,
+          "rank": 43,
           "etfs": [
             {
               "fund_name": "主動中信台灣收益",
@@ -212528,7 +212576,7 @@
           "lots": 151,
           "close": 2120.0,
           "chg": "-10",
-          "rank": 41,
+          "rank": 44,
           "etfs": [
             {
               "fund_name": "主動中信台灣收益",
@@ -212544,7 +212592,7 @@
           "lots": 138,
           "close": 1560.0,
           "chg": "-60",
-          "rank": 42,
+          "rank": 45,
           "etfs": []
         },
         {
@@ -212553,7 +212601,7 @@
           "lots": 135,
           "close": 63.0,
           "chg": "1.8",
-          "rank": 43,
+          "rank": 46,
           "etfs": []
         },
         {
@@ -212562,7 +212610,7 @@
           "lots": 116,
           "close": 4290.0,
           "chg": "60",
-          "rank": 44,
+          "rank": 47,
           "etfs": [
             {
               "fund_name": "主動統一升級50",
@@ -212573,16 +212621,16 @@
           ]
         },
         {
-          "ticker": "1560",
-          "name": "中砂",
-          "lots": 96,
-          "close": 700.0,
-          "chg": "0",
-          "rank": 45,
+          "ticker": "6526",
+          "name": "達發",
+          "lots": 114,
+          "close": 727.0,
+          "chg": "-3",
+          "rank": 48,
           "etfs": [
             {
               "fund_name": "主動中信台灣卓越",
-              "delta": 4000,
+              "delta": 9000,
               "is_new": false,
               "is_removed": false
             }
@@ -212594,7 +212642,7 @@
           "lots": 89,
           "close": 167.0,
           "chg": "2.5",
-          "rank": 46,
+          "rank": 49,
           "etfs": []
         },
         {
@@ -212603,33 +212651,6 @@
           "lots": 85,
           "close": 389.5,
           "chg": "-12",
-          "rank": 47,
-          "etfs": []
-        },
-        {
-          "ticker": "4916",
-          "name": "事欣科",
-          "lots": 77,
-          "close": 105.5,
-          "chg": "-2",
-          "rank": 48,
-          "etfs": []
-        },
-        {
-          "ticker": "5880",
-          "name": "合庫金",
-          "lots": 74,
-          "close": 26.05,
-          "chg": "0.05",
-          "rank": 49,
-          "etfs": []
-        },
-        {
-          "ticker": "2495",
-          "name": "普安",
-          "lots": 74,
-          "close": 28.15,
-          "chg": "-0.4",
           "rank": 50,
           "etfs": []
         }
@@ -212738,7 +212759,7 @@
         {
           "ticker": "2454",
           "name": "聯發科",
-          "lots": -703,
+          "lots": -819,
           "close": 3605.0,
           "chg": "-170",
           "rank": 9,
@@ -212842,12 +212863,28 @@
           "etfs": []
         },
         {
+          "ticker": "2308",
+          "name": "台達電",
+          "lots": -283,
+          "close": 1040.0,
+          "chg": "-35",
+          "rank": 17,
+          "etfs": [
+            {
+              "fund_name": "主動統一升級50",
+              "delta": -200000,
+              "is_new": false,
+              "is_removed": true
+            }
+          ]
+        },
+        {
           "ticker": "00881",
           "name": "國泰台灣科技龍頭",
           "lots": -280,
           "close": 39.79,
           "chg": "-0.5",
-          "rank": 17,
+          "rank": 18,
           "etfs": []
         },
         {
@@ -212856,7 +212893,7 @@
           "lots": -280,
           "close": 384.0,
           "chg": "-10",
-          "rank": 18,
+          "rank": 19,
           "etfs": [
             {
               "fund_name": "主動復華未來50",
@@ -212872,29 +212909,13 @@
           "lots": -277,
           "close": 1445.0,
           "chg": "5",
-          "rank": 19,
+          "rank": 20,
           "etfs": [
             {
               "fund_name": "主動復華未來50",
               "delta": -200000,
               "is_new": false,
               "is_removed": false
-            }
-          ]
-        },
-        {
-          "ticker": "2308",
-          "name": "台達電",
-          "lots": -266,
-          "close": 1040.0,
-          "chg": "-35",
-          "rank": 20,
-          "etfs": [
-            {
-              "fund_name": "主動統一升級50",
-              "delta": -200000,
-              "is_new": false,
-              "is_removed": true
             }
           ]
         },
@@ -213050,28 +213071,12 @@
           "etfs": []
         },
         {
-          "ticker": "6285",
-          "name": "啟碁",
-          "lots": -65,
-          "close": 197.5,
-          "chg": "-4.5",
-          "rank": 37,
-          "etfs": [
-            {
-              "fund_name": "主動摩根台灣鑫收",
-              "delta": 97000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
-        },
-        {
           "ticker": "4958",
           "name": "臻鼎-KY",
           "lots": -55,
           "close": 354.5,
           "chg": "-11.5",
-          "rank": 38,
+          "rank": 37,
           "etfs": []
         },
         {
@@ -213080,7 +213085,7 @@
           "lots": -48,
           "close": 6390.0,
           "chg": "-155",
-          "rank": 39,
+          "rank": 38,
           "etfs": []
         },
         {
@@ -213089,7 +213094,7 @@
           "lots": -47,
           "close": 82.9,
           "chg": "-1.4",
-          "rank": 40,
+          "rank": 39,
           "etfs": []
         },
         {
@@ -213098,7 +213103,7 @@
           "lots": -45,
           "close": 259.5,
           "chg": "-16.5",
-          "rank": 41,
+          "rank": 40,
           "etfs": [
             {
               "fund_name": "主動中信台灣卓越",
@@ -213114,7 +213119,7 @@
           "lots": -41,
           "close": 618.0,
           "chg": "-14",
-          "rank": 42,
+          "rank": 41,
           "etfs": []
         },
         {
@@ -213123,7 +213128,7 @@
           "lots": -38,
           "close": 344.5,
           "chg": "-2.5",
-          "rank": 43,
+          "rank": 42,
           "etfs": []
         },
         {
@@ -213132,7 +213137,7 @@
           "lots": -35,
           "close": 38.9,
           "chg": "0.2",
-          "rank": 44,
+          "rank": 43,
           "etfs": []
         },
         {
@@ -213141,7 +213146,7 @@
           "lots": -29,
           "close": 208.0,
           "chg": "-2",
-          "rank": 45,
+          "rank": 44,
           "etfs": []
         },
         {
@@ -213150,7 +213155,7 @@
           "lots": -29,
           "close": 48.0,
           "chg": "-0.55",
-          "rank": 46,
+          "rank": 45,
           "etfs": []
         },
         {
@@ -213159,7 +213164,7 @@
           "lots": -28,
           "close": 43.9,
           "chg": "-0.6",
-          "rank": 47,
+          "rank": 46,
           "etfs": []
         },
         {
@@ -213168,7 +213173,7 @@
           "lots": -27,
           "close": 122.0,
           "chg": "0.5",
-          "rank": 48,
+          "rank": 47,
           "etfs": []
         },
         {
@@ -213177,7 +213182,7 @@
           "lots": -21,
           "close": 151.0,
           "chg": "3",
-          "rank": 49,
+          "rank": 48,
           "etfs": []
         },
         {
@@ -213186,6 +213191,15 @@
           "lots": -19,
           "close": 247.5,
           "chg": "-0.5",
+          "rank": 49,
+          "etfs": []
+        },
+        {
+          "ticker": "3231",
+          "name": "緯創",
+          "lots": -19,
+          "close": 155.5,
+          "chg": "-3.5",
           "rank": 50,
           "etfs": []
         }
@@ -213323,12 +213337,28 @@
           "etfs": []
         },
         {
+          "ticker": "5904",
+          "name": "寶雅*",
+          "lots": 112,
+          "close": 68.7,
+          "chg": "-0.7",
+          "rank": 11,
+          "etfs": [
+            {
+              "fund_name": "主動摩根台灣鑫收",
+              "delta": 112000,
+              "is_new": false,
+              "is_removed": false
+            }
+          ]
+        },
+        {
           "ticker": "4162",
           "name": "智擎",
           "lots": 100,
           "close": 50.1,
           "chg": "-0.4",
-          "rank": 11,
+          "rank": 12,
           "etfs": []
         },
         {
@@ -213337,7 +213367,7 @@
           "lots": 93,
           "close": 115.0,
           "chg": "2",
-          "rank": 12,
+          "rank": 13,
           "etfs": []
         },
         {
@@ -213346,24 +213376,8 @@
           "lots": 85,
           "close": 85.5,
           "chg": "-0.7",
-          "rank": 13,
-          "etfs": []
-        },
-        {
-          "ticker": "3491",
-          "name": "昇達科",
-          "lots": 79,
-          "close": 1550.0,
-          "chg": "-65",
           "rank": 14,
-          "etfs": [
-            {
-              "fund_name": "主動兆豐台灣豐收",
-              "delta": 26000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "3260",
@@ -213375,12 +213389,28 @@
           "etfs": []
         },
         {
+          "ticker": "3491",
+          "name": "昇達科",
+          "lots": 70,
+          "close": 1550.0,
+          "chg": "-65",
+          "rank": 16,
+          "etfs": [
+            {
+              "fund_name": "主動兆豐台灣豐收",
+              "delta": 26000,
+              "is_new": false,
+              "is_removed": false
+            }
+          ]
+        },
+        {
           "ticker": "3293",
           "name": "鈊象",
           "lots": 69,
           "close": 818.0,
           "chg": "1",
-          "rank": 16,
+          "rank": 17,
           "etfs": []
         },
         {
@@ -213389,7 +213419,7 @@
           "lots": 69,
           "close": 99.0,
           "chg": "-2.5",
-          "rank": 17,
+          "rank": 18,
           "etfs": []
         },
         {
@@ -213398,7 +213428,7 @@
           "lots": 64,
           "close": 126.5,
           "chg": "-0.5",
-          "rank": 18,
+          "rank": 19,
           "etfs": []
         },
         {
@@ -213407,7 +213437,7 @@
           "lots": 55,
           "close": 150.0,
           "chg": "-2.5",
-          "rank": 19,
+          "rank": 20,
           "etfs": []
         },
         {
@@ -213416,7 +213446,7 @@
           "lots": 53,
           "close": 127.5,
           "chg": "-1",
-          "rank": 20,
+          "rank": 21,
           "etfs": []
         },
         {
@@ -213425,16 +213455,16 @@
           "lots": 41,
           "close": 178.0,
           "chg": "-5",
-          "rank": 21,
+          "rank": 22,
           "etfs": []
         },
         {
           "ticker": "5274",
           "name": "信驊",
-          "lots": 38,
+          "lots": 36,
           "close": 11435.0,
           "chg": "220",
-          "rank": 22,
+          "rank": 23,
           "etfs": [
             {
               "fund_name": "主動中信台灣收益",
@@ -213450,7 +213480,7 @@
           "lots": 30,
           "close": 178.5,
           "chg": "-7",
-          "rank": 23,
+          "rank": 24,
           "etfs": []
         },
         {
@@ -213459,7 +213489,7 @@
           "lots": 19,
           "close": 635.0,
           "chg": "-4",
-          "rank": 24,
+          "rank": 25,
           "etfs": []
         },
         {
@@ -213468,15 +213498,6 @@
           "lots": 6,
           "close": 373.5,
           "chg": "-5.5",
-          "rank": 25,
-          "etfs": []
-        },
-        {
-          "ticker": "6223",
-          "name": "旺矽",
-          "lots": 1,
-          "close": 4020.0,
-          "chg": "-205",
           "rank": 26,
           "etfs": []
         }
@@ -213629,12 +213650,34 @@
           "etfs": []
         },
         {
+          "ticker": "6510",
+          "name": "精測",
+          "lots": -72,
+          "close": 2280.0,
+          "chg": "-65",
+          "rank": 15,
+          "etfs": [
+            {
+              "fund_name": "主動第一金台股優",
+              "delta": -6000,
+              "is_new": false,
+              "is_removed": false
+            },
+            {
+              "fund_name": "主動第一金優股息",
+              "delta": -2000,
+              "is_new": false,
+              "is_removed": false
+            }
+          ]
+        },
+        {
           "ticker": "8299",
           "name": "群聯",
           "lots": -69,
           "close": 1645.0,
           "chg": "-15",
-          "rank": 15,
+          "rank": 16,
           "etfs": [
             {
               "fund_name": "主動復華未來50",
@@ -213650,7 +213693,7 @@
           "lots": -66,
           "close": 74.2,
           "chg": "-1.4",
-          "rank": 16,
+          "rank": 17,
           "etfs": []
         },
         {
@@ -213659,7 +213702,7 @@
           "lots": -65,
           "close": 72.4,
           "chg": "-0.1",
-          "rank": 17,
+          "rank": 18,
           "etfs": []
         },
         {
@@ -213668,7 +213711,7 @@
           "lots": -64,
           "close": 153.0,
           "chg": "-5",
-          "rank": 18,
+          "rank": 19,
           "etfs": []
         },
         {
@@ -213677,30 +213720,8 @@
           "lots": -51,
           "close": 119.5,
           "chg": "-3",
-          "rank": 19,
-          "etfs": []
-        },
-        {
-          "ticker": "6510",
-          "name": "精測",
-          "lots": -42,
-          "close": 2280.0,
-          "chg": "-65",
           "rank": 20,
-          "etfs": [
-            {
-              "fund_name": "主動第一金台股優",
-              "delta": -6000,
-              "is_new": false,
-              "is_removed": false
-            },
-            {
-              "fund_name": "主動第一金優股息",
-              "delta": -2000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "3529",
@@ -213719,12 +213740,21 @@
           ]
         },
         {
+          "ticker": "7856",
+          "name": "漢測",
+          "lots": -25,
+          "close": 1590.0,
+          "chg": "-80",
+          "rank": 22,
+          "etfs": []
+        },
+        {
           "ticker": "5457",
           "name": "宣德",
           "lots": -8,
           "close": 28.4,
           "chg": "-2.4",
-          "rank": 22,
+          "rank": 23,
           "etfs": []
         },
         {
@@ -213733,7 +213763,7 @@
           "lots": -7,
           "close": 119.5,
           "chg": "-4.5",
-          "rank": 23,
+          "rank": 24,
           "etfs": []
         },
         {
@@ -213742,7 +213772,7 @@
           "lots": -6,
           "close": 332.5,
           "chg": "-6.5",
-          "rank": 24,
+          "rank": 25,
           "etfs": []
         },
         {
@@ -213751,7 +213781,7 @@
           "lots": -5,
           "close": 101.5,
           "chg": "-9",
-          "rank": 25,
+          "rank": 26,
           "etfs": []
         },
         {
@@ -213760,7 +213790,7 @@
           "lots": -4,
           "close": 40.75,
           "chg": "0.4",
-          "rank": 26,
+          "rank": 27,
           "etfs": []
         },
         {
@@ -213769,7 +213799,16 @@
           "lots": -4,
           "close": 113.5,
           "chg": "2.5",
-          "rank": 27,
+          "rank": 28,
+          "etfs": []
+        },
+        {
+          "ticker": "6223",
+          "name": "旺矽",
+          "lots": -4,
+          "close": 4020.0,
+          "chg": "-205",
+          "rank": 29,
           "etfs": []
         },
         {
@@ -213778,7 +213817,7 @@
           "lots": -3,
           "close": 280.0,
           "chg": "-10.5",
-          "rank": 28,
+          "rank": 30,
           "etfs": []
         },
         {
@@ -213787,7 +213826,7 @@
           "lots": -3,
           "close": 46.2,
           "chg": "-1.4",
-          "rank": 29,
+          "rank": 31,
           "etfs": []
         },
         {
@@ -213796,7 +213835,7 @@
           "lots": -2,
           "close": 135.0,
           "chg": "8",
-          "rank": 30,
+          "rank": 32,
           "etfs": []
         },
         {
@@ -213805,7 +213844,7 @@
           "lots": -2,
           "close": 280.0,
           "chg": "-2.5",
-          "rank": 31,
+          "rank": 33,
           "etfs": []
         },
         {
@@ -213814,7 +213853,7 @@
           "lots": -1,
           "close": 180.0,
           "chg": "-7",
-          "rank": 32,
+          "rank": 34,
           "etfs": []
         },
         {
@@ -213823,7 +213862,7 @@
           "lots": -1,
           "close": 145.5,
           "chg": "-2.5",
-          "rank": 33,
+          "rank": 35,
           "etfs": []
         },
         {
@@ -213832,7 +213871,7 @@
           "lots": -1,
           "close": 262.5,
           "chg": "0.5",
-          "rank": 34,
+          "rank": 36,
           "etfs": []
         },
         {
@@ -213841,7 +213880,7 @@
           "lots": -1,
           "close": 59.7,
           "chg": "-1.7",
-          "rank": 35,
+          "rank": 37,
           "etfs": []
         },
         {
@@ -213850,7 +213889,7 @@
           "lots": -1,
           "close": 61.4,
           "chg": "0.1",
-          "rank": 36,
+          "rank": 38,
           "etfs": []
         },
         {
@@ -213859,7 +213898,7 @@
           "lots": -1,
           "close": 749.0,
           "chg": "-14",
-          "rank": 37,
+          "rank": 39,
           "etfs": []
         },
         {
@@ -213868,7 +213907,7 @@
           "lots": -1,
           "close": 263.5,
           "chg": "4",
-          "rank": 38,
+          "rank": 40,
           "etfs": []
         }
       ]
@@ -214014,7 +214053,7 @@
           "lots": 593,
           "close": 203.5,
           "chg": "0.5",
-          "rank": 19,
+          "rank": 21,
           "etfs": [
             {
               "fund_name": "主動統一升級50",
@@ -214037,7 +214076,7 @@
           "lots": 400,
           "close": 571.0,
           "chg": "-17",
-          "rank": 23,
+          "rank": 24,
           "etfs": [
             {
               "fund_name": "主動群益台灣強棒",
@@ -214112,29 +214151,12 @@
           "market": "上市"
         },
         {
-          "ticker": "2603",
-          "name": "長榮",
-          "lots": 509,
-          "close": 263.0,
-          "chg": "3.5",
-          "rank": 20,
-          "etfs": [
-            {
-              "fund_name": "主動摩根台灣鑫收",
-              "delta": 30000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
           "ticker": "2891",
           "name": "中信金",
-          "lots": 468,
+          "lots": 658,
           "close": 60.4,
           "chg": "-1.3",
-          "rank": 22,
+          "rank": 17,
           "etfs": [
             {
               "fund_name": "主動摩根台灣鑫收",
@@ -214148,14 +214170,48 @@
         {
           "ticker": "2884",
           "name": "玉山金",
-          "lots": 311,
+          "lots": 615,
           "close": 39.0,
           "chg": "0.5",
-          "rank": 28,
+          "rank": 18,
           "etfs": [
             {
               "fund_name": "主動摩根台灣鑫收",
               "delta": 304000,
+              "is_new": false,
+              "is_removed": false
+            }
+          ],
+          "market": "上市"
+        },
+        {
+          "ticker": "2603",
+          "name": "長榮",
+          "lots": 539,
+          "close": 263.0,
+          "chg": "3.5",
+          "rank": 22,
+          "etfs": [
+            {
+              "fund_name": "主動摩根台灣鑫收",
+              "delta": 30000,
+              "is_new": false,
+              "is_removed": false
+            }
+          ],
+          "market": "上市"
+        },
+        {
+          "ticker": "1560",
+          "name": "中砂",
+          "lots": 250,
+          "close": 700.0,
+          "chg": "0",
+          "rank": 34,
+          "etfs": [
+            {
+              "fund_name": "主動中信台灣卓越",
+              "delta": 4000,
               "is_new": false,
               "is_removed": false
             }
@@ -214180,12 +214236,46 @@
           "market": "上櫃"
         },
         {
+          "ticker": "6446",
+          "name": "藥華藥",
+          "lots": 195,
+          "close": 1280.0,
+          "chg": "-35",
+          "rank": 38,
+          "etfs": [
+            {
+              "fund_name": "主動復華未來50",
+              "delta": 1000,
+              "is_new": true,
+              "is_removed": false
+            }
+          ],
+          "market": "上市"
+        },
+        {
+          "ticker": "2379",
+          "name": "瑞昱",
+          "lots": 188,
+          "close": 711.0,
+          "chg": "-13",
+          "rank": 40,
+          "etfs": [
+            {
+              "fund_name": "主動摩根台灣鑫收",
+              "delta": 16000,
+              "is_new": false,
+              "is_removed": false
+            }
+          ],
+          "market": "上市"
+        },
+        {
           "ticker": "7769",
           "name": "鴻勁",
           "lots": 175,
           "close": 2990.0,
           "chg": "-30",
-          "rank": 40,
+          "rank": 43,
           "etfs": [
             {
               "fund_name": "主動中信台灣收益",
@@ -214202,7 +214292,7 @@
           "lots": 151,
           "close": 2120.0,
           "chg": "-10",
-          "rank": 41,
+          "rank": 44,
           "etfs": [
             {
               "fund_name": "主動中信台灣收益",
@@ -214219,7 +214309,7 @@
           "lots": 116,
           "close": 4290.0,
           "chg": "60",
-          "rank": 44,
+          "rank": 47,
           "etfs": [
             {
               "fund_name": "主動統一升級50",
@@ -214231,16 +214321,16 @@
           "market": "上市"
         },
         {
-          "ticker": "1560",
-          "name": "中砂",
-          "lots": 96,
-          "close": 700.0,
-          "chg": "0",
-          "rank": 45,
+          "ticker": "6526",
+          "name": "達發",
+          "lots": 114,
+          "close": 727.0,
+          "chg": "-3",
+          "rank": 48,
           "etfs": [
             {
               "fund_name": "主動中信台灣卓越",
-              "delta": 4000,
+              "delta": 9000,
               "is_new": false,
               "is_removed": false
             }
@@ -214248,12 +214338,29 @@
           "market": "上市"
         },
         {
+          "ticker": "5904",
+          "name": "寶雅*",
+          "lots": 112,
+          "close": 68.7,
+          "chg": "-0.7",
+          "rank": 11,
+          "etfs": [
+            {
+              "fund_name": "主動摩根台灣鑫收",
+              "delta": 112000,
+              "is_new": false,
+              "is_removed": false
+            }
+          ],
+          "market": "上櫃"
+        },
+        {
           "ticker": "3491",
           "name": "昇達科",
-          "lots": 79,
+          "lots": 70,
           "close": 1550.0,
           "chg": "-65",
-          "rank": 14,
+          "rank": 16,
           "etfs": [
             {
               "fund_name": "主動兆豐台灣豐收",
@@ -214267,10 +214374,10 @@
         {
           "ticker": "5274",
           "name": "信驊",
-          "lots": 38,
+          "lots": 36,
           "close": 11435.0,
           "chg": "220",
-          "rank": 22,
+          "rank": 23,
           "etfs": [
             {
               "fund_name": "主動中信台灣收益",
@@ -214309,10 +214416,10 @@
         {
           "ticker": "6510",
           "name": "精測",
-          "lots": -42,
+          "lots": -72,
           "close": 2280.0,
           "chg": "-65",
-          "rank": 20,
+          "rank": 15,
           "etfs": [
             {
               "fund_name": "主動第一金台股優",
@@ -214400,7 +214507,7 @@
         {
           "ticker": "2454",
           "name": "聯發科",
-          "lots": -703,
+          "lots": -819,
           "close": 3605.0,
           "chg": "-170",
           "rank": 9,
@@ -214449,12 +214556,29 @@
           "market": "上市"
         },
         {
+          "ticker": "2308",
+          "name": "台達電",
+          "lots": -283,
+          "close": 1040.0,
+          "chg": "-35",
+          "rank": 17,
+          "etfs": [
+            {
+              "fund_name": "主動統一升級50",
+              "delta": -200000,
+              "is_new": false,
+              "is_removed": true
+            }
+          ],
+          "market": "上市"
+        },
+        {
           "ticker": "3026",
           "name": "禾伸堂",
           "lots": -280,
           "close": 384.0,
           "chg": "-10",
-          "rank": 18,
+          "rank": 19,
           "etfs": [
             {
               "fund_name": "主動復華未來50",
@@ -214471,30 +214595,13 @@
           "lots": -277,
           "close": 1445.0,
           "chg": "5",
-          "rank": 19,
+          "rank": 20,
           "etfs": [
             {
               "fund_name": "主動復華未來50",
               "delta": -200000,
               "is_new": false,
               "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2308",
-          "name": "台達電",
-          "lots": -266,
-          "close": 1040.0,
-          "chg": "-35",
-          "rank": 20,
-          "etfs": [
-            {
-              "fund_name": "主動統一升級50",
-              "delta": -200000,
-              "is_new": false,
-              "is_removed": true
             }
           ],
           "market": "上市"
@@ -214522,7 +214629,7 @@
           "lots": -69,
           "close": 1645.0,
           "chg": "-15",
-          "rank": 15,
+          "rank": 16,
           "etfs": [
             {
               "fund_name": "主動復華未來50",
@@ -214539,7 +214646,7 @@
           "lots": -45,
           "close": 259.5,
           "chg": "-16.5",
-          "rank": 41,
+          "rank": 40,
           "etfs": [
             {
               "fund_name": "主動中信台灣卓越",
