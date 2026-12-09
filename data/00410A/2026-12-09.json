@@ -1,0 +1,160 @@
+{
+  "etfid": "00410A",
+  "fund_name": "主動永豐科技趨勢",
+  "data_date": "2026-12-09",
+  "source": "xiaoyu",
+  "lot_precision": true,
+  "holdings": {
+    "1303": {
+      "name": "南亞",
+      "pct": 4.28,
+      "shares": 360000,
+      "price": 239.0
+    },
+    "2455": {
+      "name": "全新",
+      "pct": 4.03,
+      "shares": 250000,
+      "price": 324.0
+    },
+    "3105": {
+      "name": "穩懋",
+      "pct": 5.02,
+      "shares": 180000,
+      "price": 561.0
+    },
+    "3711": {
+      "name": "日月光投控",
+      "pct": 3.93,
+      "shares": 150000,
+      "price": 527.0
+    },
+    "2330": {
+      "name": "台積電",
+      "pct": 8.42,
+      "shares": 80000,
+      "price": 2120.0
+    },
+    "4749": {
+      "name": "新應材",
+      "pct": 2.52,
+      "shares": 80000,
+      "price": 635.0
+    },
+    "8996": {
+      "name": "高力",
+      "pct": 4.24,
+      "shares": 70000,
+      "price": 1220.0
+    },
+    "3081": {
+      "name": "聯亞",
+      "pct": 5.05,
+      "shares": 60000,
+      "price": 1695.0
+    },
+    "3491": {
+      "name": "昇達科",
+      "pct": 4.62,
+      "shares": 60000,
+      "price": 1550.0
+    },
+    "3529": {
+      "name": "力旺",
+      "pct": 7.73,
+      "shares": 50000,
+      "price": 3115.0
+    },
+    "3017": {
+      "name": "奇鋐",
+      "pct": 5.06,
+      "shares": 40000,
+      "price": 2545.0
+    },
+    "3661": {
+      "name": "世芯-KY",
+      "pct": 7.25,
+      "shares": 36000,
+      "price": 4050.0
+    },
+    "2454": {
+      "name": "聯發科",
+      "pct": 6.27,
+      "shares": 35000,
+      "price": 3605.0
+    },
+    "2383": {
+      "name": "台光電",
+      "pct": 5.84,
+      "shares": 30000,
+      "price": 3915.0
+    },
+    "3008": {
+      "name": "大立光",
+      "pct": 4.26,
+      "shares": 20000,
+      "price": 4290.0
+    },
+    "6223": {
+      "name": "旺矽",
+      "pct": 4.0,
+      "shares": 20000,
+      "price": 4020.0
+    },
+    "3653": {
+      "name": "健策",
+      "pct": 3.92,
+      "shares": 17000,
+      "price": 4640.0
+    },
+    "2059": {
+      "name": "川湖",
+      "pct": 3.18,
+      "shares": 10000,
+      "price": 6390.0
+    }
+  },
+  "xy_d1": {
+    "base": "2026-12-08",
+    "buy": [
+      {
+        "code": "3529",
+        "name": "力旺",
+        "lots": 10,
+        "money": 0.31,
+        "chg": 5.59,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "lots": 30,
+        "money": 0.17,
+        "chg": -2.94,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "1303",
+        "name": "南亞",
+        "lots": 60,
+        "money": 0.14,
+        "chg": 2.36,
+        "new": false,
+        "clear": false
+      }
+    ],
+    "sell": [
+      {
+        "code": "2383",
+        "name": "台光電",
+        "lots": -10,
+        "money": -0.39,
+        "chg": -1.63,
+        "new": false,
+        "clear": false
+      }
+    ]
+  }
+}
