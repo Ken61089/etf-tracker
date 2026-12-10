@@ -322,21 +322,21 @@
     "base": "2026-12-09",
     "buy": [
       {
-        "code": "3105",
-        "name": "穩懋",
-        "lots": 37,
-        "money": 0.21,
-        "chg": 0.71,
-        "new": true,
-        "clear": false
-      },
-      {
         "code": "3491",
         "name": "昇達科",
         "lots": 13,
         "money": 0.21,
         "chg": 0.32,
         "new": false,
+        "clear": false
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "lots": 37,
+        "money": 0.21,
+        "chg": 0.71,
+        "new": true,
         "clear": false
       }
     ],
