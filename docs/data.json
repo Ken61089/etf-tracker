@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 10:57",
+  "generated_at": "2026-12-12 14:22",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -212113,32 +212113,32 @@
           "etfs": []
         },
         {
-          "ticker": "4770",
-          "name": "上品",
+          "ticker": "6446",
+          "name": "藥華藥",
           "lots": 209,
-          "close": 247.0,
-          "chg": "-12",
+          "close": 1285.0,
+          "chg": "-40",
           "rank": 49,
           "etfs": [
             {
-              "fund_name": "主動中信台灣收益",
-              "delta": 100000,
+              "fund_name": "主動野村台灣50",
+              "delta": 22000,
               "is_new": false,
               "is_removed": false
             }
           ]
         },
         {
-          "ticker": "6446",
-          "name": "藥華藥",
+          "ticker": "4770",
+          "name": "上品",
           "lots": 209,
-          "close": 1285.0,
-          "chg": "-40",
+          "close": 247.0,
+          "chg": "-12",
           "rank": 50,
           "etfs": [
             {
-              "fund_name": "主動野村台灣50",
-              "delta": 22000,
+              "fund_name": "主動中信台灣收益",
+              "delta": 100000,
               "is_new": false,
               "is_removed": false
             }
@@ -212429,20 +212429,20 @@
           "etfs": []
         },
         {
-          "ticker": "2211",
-          "name": "長榮鋼",
-          "lots": -1000,
-          "close": 72.5,
-          "chg": "-2.1",
-          "rank": 22,
-          "etfs": []
-        },
-        {
           "ticker": "4915",
           "name": "致伸",
           "lots": -1000,
           "close": 41.7,
           "chg": "-1.6",
+          "rank": 22,
+          "etfs": []
+        },
+        {
+          "ticker": "2211",
+          "name": "長榮鋼",
+          "lots": -1000,
+          "close": 72.5,
+          "chg": "-2.1",
           "rank": 23,
           "etfs": []
         },
@@ -213568,16 +213568,16 @@
           "market": "上市"
         },
         {
-          "ticker": "4770",
-          "name": "上品",
+          "ticker": "6446",
+          "name": "藥華藥",
           "lots": 209,
-          "close": 247.0,
-          "chg": "-12",
+          "close": 1285.0,
+          "chg": "-40",
           "rank": 49,
           "etfs": [
             {
-              "fund_name": "主動中信台灣收益",
-              "delta": 100000,
+              "fund_name": "主動野村台灣50",
+              "delta": 22000,
               "is_new": false,
               "is_removed": false
             }
@@ -213585,16 +213585,16 @@
           "market": "上市"
         },
         {
-          "ticker": "6446",
-          "name": "藥華藥",
+          "ticker": "4770",
+          "name": "上品",
           "lots": 209,
-          "close": 1285.0,
-          "chg": "-40",
+          "close": 247.0,
+          "chg": "-12",
           "rank": 50,
           "etfs": [
             {
-              "fund_name": "主動野村台灣50",
-              "delta": 22000,
+              "fund_name": "主動中信台灣收益",
+              "delta": 100000,
               "is_new": false,
               "is_removed": false
             }
