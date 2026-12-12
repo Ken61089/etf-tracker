@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 20:30",
+  "generated_at": "2026-12-12 10:57",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -325,29 +325,29 @@
         "sell_count": 3
       },
       {
-        "ticker": "2368",
-        "name": "金像電",
+        "ticker": "3661",
+        "name": "世芯-KY",
         "buyers": [
           {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": 170000,
-            "is_new": false,
+            "etfid": "00401A",
+            "fund_name": "主動摩根台灣鑫收",
+            "delta": 10000,
+            "is_new": true,
             "is_removed": false
           }
         ],
         "sellers": [
           {
-            "etfid": "00991A",
-            "fund_name": "主動復華未來50",
-            "delta": -1141000,
+            "etfid": "00994A",
+            "fund_name": "主動第一金台股優",
+            "delta": -6000,
             "is_new": false,
             "is_removed": false
           },
           {
-            "etfid": "00403A",
-            "fund_name": "主動統一升級50",
-            "delta": -76000,
+            "etfid": "00408A",
+            "fund_name": "主動第一金優股息",
+            "delta": -4000,
             "is_new": false,
             "is_removed": false
           }
@@ -387,29 +387,29 @@
         "sell_count": 2
       },
       {
-        "ticker": "3661",
-        "name": "世芯-KY",
+        "ticker": "2368",
+        "name": "金像電",
         "buyers": [
           {
-            "etfid": "00401A",
-            "fund_name": "主動摩根台灣鑫收",
-            "delta": 10000,
-            "is_new": true,
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": 170000,
+            "is_new": false,
             "is_removed": false
           }
         ],
         "sellers": [
           {
-            "etfid": "00994A",
-            "fund_name": "主動第一金台股優",
-            "delta": -6000,
+            "etfid": "00991A",
+            "fund_name": "主動復華未來50",
+            "delta": -1141000,
             "is_new": false,
             "is_removed": false
           },
           {
-            "etfid": "00408A",
-            "fund_name": "主動第一金優股息",
-            "delta": -4000,
+            "etfid": "00403A",
+            "fund_name": "主動統一升級50",
+            "delta": -76000,
             "is_new": false,
             "is_removed": false
           }
@@ -476,7 +476,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -13866,7 +13866,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 55,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -29181,7 +29181,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -42569,7 +42569,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 49,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -55877,7 +55877,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 54,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -71132,7 +71132,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 43,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -82869,7 +82869,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -96137,7 +96137,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -111653,7 +111653,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 36,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -128429,7 +128429,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -141809,7 +141809,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 51,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -155242,7 +155242,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 55,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -170071,7 +170071,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 57,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -184686,7 +184686,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 38,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -193660,7 +193660,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 17,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -198907,7 +198907,7 @@
       "prev_date": "2026-12-10",
       "holdings_count": 45,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -212113,32 +212113,32 @@
           "etfs": []
         },
         {
-          "ticker": "6446",
-          "name": "藥華藥",
+          "ticker": "4770",
+          "name": "上品",
           "lots": 209,
-          "close": 1285.0,
-          "chg": "-40",
+          "close": 247.0,
+          "chg": "-12",
           "rank": 49,
           "etfs": [
             {
-              "fund_name": "主動野村台灣50",
-              "delta": 22000,
+              "fund_name": "主動中信台灣收益",
+              "delta": 100000,
               "is_new": false,
               "is_removed": false
             }
           ]
         },
         {
-          "ticker": "4770",
-          "name": "上品",
+          "ticker": "6446",
+          "name": "藥華藥",
           "lots": 209,
-          "close": 247.0,
-          "chg": "-12",
+          "close": 1285.0,
+          "chg": "-40",
           "rank": 50,
           "etfs": [
             {
-              "fund_name": "主動中信台灣收益",
-              "delta": 100000,
+              "fund_name": "主動野村台灣50",
+              "delta": 22000,
               "is_new": false,
               "is_removed": false
             }
@@ -212429,20 +212429,20 @@
           "etfs": []
         },
         {
-          "ticker": "4915",
-          "name": "致伸",
-          "lots": -1000,
-          "close": 41.7,
-          "chg": "-1.6",
-          "rank": 22,
-          "etfs": []
-        },
-        {
           "ticker": "2211",
           "name": "長榮鋼",
           "lots": -1000,
           "close": 72.5,
           "chg": "-2.1",
+          "rank": 22,
+          "etfs": []
+        },
+        {
+          "ticker": "4915",
+          "name": "致伸",
+          "lots": -1000,
+          "close": 41.7,
+          "chg": "-1.6",
           "rank": 23,
           "etfs": []
         },
@@ -213568,16 +213568,16 @@
           "market": "上市"
         },
         {
-          "ticker": "6446",
-          "name": "藥華藥",
+          "ticker": "4770",
+          "name": "上品",
           "lots": 209,
-          "close": 1285.0,
-          "chg": "-40",
+          "close": 247.0,
+          "chg": "-12",
           "rank": 49,
           "etfs": [
             {
-              "fund_name": "主動野村台灣50",
-              "delta": 22000,
+              "fund_name": "主動中信台灣收益",
+              "delta": 100000,
               "is_new": false,
               "is_removed": false
             }
@@ -213585,16 +213585,16 @@
           "market": "上市"
         },
         {
-          "ticker": "4770",
-          "name": "上品",
+          "ticker": "6446",
+          "name": "藥華藥",
           "lots": 209,
-          "close": 247.0,
-          "chg": "-12",
+          "close": 1285.0,
+          "chg": "-40",
           "rank": 50,
           "etfs": [
             {
-              "fund_name": "主動中信台灣收益",
-              "delta": 100000,
+              "fund_name": "主動野村台灣50",
+              "delta": 22000,
               "is_new": false,
               "is_removed": false
             }
