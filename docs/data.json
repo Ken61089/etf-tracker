@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 09:39",
+  "generated_at": "2026-12-13 10:36",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -325,37 +325,6 @@
         "sell_count": 3
       },
       {
-        "ticker": "6531",
-        "name": "愛普*",
-        "buyers": [
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": 70000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00982A",
-            "fund_name": "主動群益台灣強棒",
-            "delta": -358000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00996A",
-            "fund_name": "主動兆豐台灣豐收",
-            "delta": -5000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 2
-      },
-      {
         "ticker": "2368",
         "name": "金像電",
         "buyers": [
@@ -381,6 +350,37 @@
             "delta": -76000,
             "is_new": false,
             "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 2
+      },
+      {
+        "ticker": "6531",
+        "name": "愛普*",
+        "buyers": [
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": 70000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00982A",
+            "fund_name": "主動群益台灣強棒",
+            "delta": -358000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00996A",
+            "fund_name": "主動兆豐台灣豐收",
+            "delta": -5000,
+            "is_new": false,
+            "is_removed": true
           }
         ],
         "buy_count": 1,
@@ -212113,32 +212113,32 @@
           "etfs": []
         },
         {
-          "ticker": "4770",
-          "name": "上品",
+          "ticker": "6446",
+          "name": "藥華藥",
           "lots": 209,
-          "close": 247.0,
-          "chg": "-12",
+          "close": 1285.0,
+          "chg": "-40",
           "rank": 49,
           "etfs": [
             {
-              "fund_name": "主動中信台灣收益",
-              "delta": 100000,
+              "fund_name": "主動野村台灣50",
+              "delta": 22000,
               "is_new": false,
               "is_removed": false
             }
           ]
         },
         {
-          "ticker": "6446",
-          "name": "藥華藥",
+          "ticker": "4770",
+          "name": "上品",
           "lots": 209,
-          "close": 1285.0,
-          "chg": "-40",
+          "close": 247.0,
+          "chg": "-12",
           "rank": 50,
           "etfs": [
             {
-              "fund_name": "主動野村台灣50",
-              "delta": 22000,
+              "fund_name": "主動中信台灣收益",
+              "delta": 100000,
               "is_new": false,
               "is_removed": false
             }
@@ -212429,20 +212429,20 @@
           "etfs": []
         },
         {
-          "ticker": "2211",
-          "name": "長榮鋼",
-          "lots": -1000,
-          "close": 72.5,
-          "chg": "-2.1",
-          "rank": 22,
-          "etfs": []
-        },
-        {
           "ticker": "4915",
           "name": "致伸",
           "lots": -1000,
           "close": 41.7,
           "chg": "-1.6",
+          "rank": 22,
+          "etfs": []
+        },
+        {
+          "ticker": "2211",
+          "name": "長榮鋼",
+          "lots": -1000,
+          "close": 72.5,
+          "chg": "-2.1",
           "rank": 23,
           "etfs": []
         },
@@ -213568,16 +213568,16 @@
           "market": "上市"
         },
         {
-          "ticker": "4770",
-          "name": "上品",
+          "ticker": "6446",
+          "name": "藥華藥",
           "lots": 209,
-          "close": 247.0,
-          "chg": "-12",
+          "close": 1285.0,
+          "chg": "-40",
           "rank": 49,
           "etfs": [
             {
-              "fund_name": "主動中信台灣收益",
-              "delta": 100000,
+              "fund_name": "主動野村台灣50",
+              "delta": 22000,
               "is_new": false,
               "is_removed": false
             }
@@ -213585,16 +213585,16 @@
           "market": "上市"
         },
         {
-          "ticker": "6446",
-          "name": "藥華藥",
+          "ticker": "4770",
+          "name": "上品",
           "lots": 209,
-          "close": 1285.0,
-          "chg": "-40",
+          "close": 247.0,
+          "chg": "-12",
           "rank": 50,
           "etfs": [
             {
-              "fund_name": "主動野村台灣50",
-              "delta": 22000,
+              "fund_name": "主動中信台灣收益",
+              "delta": 100000,
               "is_new": false,
               "is_removed": false
             }
