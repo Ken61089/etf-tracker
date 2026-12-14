@@ -2,42 +2,74 @@
   "etfid": "00409A",
   "fund_name": "主動復華全球50",
   "data_date": "2026-12-11",
+  "source": "xiaoyu",
+  "lot_precision": true,
   "holdings": {
-    "2383": {
-      "name": "台光電",
-      "pct": 3.85,
-      "shares": 103000
-    },
-    "3017": {
-      "name": "奇鋐",
-      "pct": 2.71,
-      "shares": 114000
-    },
-    "3653": {
-      "name": "健策",
-      "pct": 1.82,
-      "shares": 37000
-    },
-    "2345": {
-      "name": "智邦",
-      "pct": 1.77,
-      "shares": 111000
-    },
-    "8996": {
-      "name": "高力",
-      "pct": 1.27,
-      "shares": 100000
+    "2313": {
+      "name": "華通",
+      "pct": 1.16,
+      "shares": 549000,
+      "price": 203.5
     },
     "3037": {
       "name": "欣興",
       "pct": 1.21,
-      "shares": 192000
+      "shares": 192000,
+      "price": 604.0
     },
-    "2313": {
-      "name": "華通",
-      "pct": 1.16,
-      "shares": 549000
+    "3017": {
+      "name": "奇鋐",
+      "pct": 2.71,
+      "shares": 114000,
+      "price": 2285.0
+    },
+    "2345": {
+      "name": "智邦",
+      "pct": 1.77,
+      "shares": 111000,
+      "price": 1535.0
+    },
+    "2383": {
+      "name": "台光電",
+      "pct": 3.85,
+      "shares": 103000,
+      "price": 3590.0
+    },
+    "8996": {
+      "name": "高力",
+      "pct": 1.26,
+      "shares": 100000,
+      "price": 1215.0
+    },
+    "3653": {
+      "name": "健策",
+      "pct": 1.82,
+      "shares": 37000,
+      "price": 4720.0
     }
   },
-  "source": "moneydj"
+  "xy_d1": {
+    "base": "2026-12-10",
+    "buy": [],
+    "sell": [
+      {
+        "code": "3037",
+        "name": "欣興",
+        "lots": -194,
+        "money": -1.18,
+        "chg": 0.17,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "lots": -83,
+        "money": -0.43,
+        "chg": -0.59,
+        "new": false,
+        "clear": true
+      }
+    ]
+  }
 }
