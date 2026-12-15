@@ -226,20 +226,20 @@
     "base": "2026-12-11",
     "buy": [
       {
-        "code": "3653",
-        "name": "健策",
-        "lots": 3,
-        "money": 0.15,
-        "chg": 6.46,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2345",
         "name": "智邦",
         "lots": 9,
         "money": 0.15,
         "chg": 7.82,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "lots": 3,
+        "money": 0.15,
+        "chg": 6.46,
         "new": false,
         "clear": false
       },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 20:30",
+  "generated_at": "2026-12-15 15:10",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -468,37 +468,6 @@
         "sell_count": 5
       },
       {
-        "ticker": "3711",
-        "name": "日月光投控",
-        "buyers": [
-          {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": 800000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": 230000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00990A",
-            "fund_name": "主動元大AI新經濟",
-            "delta": -357000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ],
-        "buy_count": 2,
-        "sell_count": 1
-      },
-      {
         "ticker": "3167",
         "name": "大量",
         "buyers": [
@@ -553,6 +522,37 @@
             "etfid": "00409A",
             "fund_name": "主動復華全球50",
             "delta": -83000,
+            "is_new": false,
+            "is_removed": true
+          }
+        ],
+        "buy_count": 2,
+        "sell_count": 1
+      },
+      {
+        "ticker": "3711",
+        "name": "日月光投控",
+        "buyers": [
+          {
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": 800000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": 230000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00990A",
+            "fund_name": "主動元大AI新經濟",
+            "delta": -357000,
             "is_new": false,
             "is_removed": true
           }
@@ -643,7 +643,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -14043,7 +14043,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 56,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -29294,7 +29294,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 51,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -42730,7 +42730,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 49,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -56037,7 +56037,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 43,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -67733,7 +67733,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 54,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -82940,7 +82940,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -96219,7 +96219,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -111786,7 +111786,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 37,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -120939,7 +120939,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -141953,7 +141953,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 51,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -155358,7 +155358,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 55,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -170150,7 +170150,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 57,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -184785,7 +184785,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 36,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -193825,7 +193825,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 17,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -198950,7 +198950,7 @@
       "prev_date": "2026-12-11",
       "holdings_count": 43,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
