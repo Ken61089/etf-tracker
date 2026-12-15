@@ -232,20 +232,20 @@
     "base": "2026-12-14",
     "buy": [
       {
-        "code": "6669",
-        "name": "緯穎",
-        "lots": 23,
-        "money": 0.32,
-        "chg": -1.79,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "7750",
         "name": "新代",
         "lots": 24,
         "money": 0.32,
         "chg": 0.75,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6669",
+        "name": "緯穎",
+        "lots": 23,
+        "money": 0.32,
+        "chg": -1.79,
         "new": false,
         "clear": false
       }

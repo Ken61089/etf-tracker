@@ -313,6 +313,15 @@
         "clear": false
       },
       {
+        "code": "2610",
+        "name": "華航",
+        "lots": 1,
+        "money": 0.0,
+        "chg": -3.15,
+        "new": true,
+        "clear": false
+      },
+      {
         "code": "2609",
         "name": "陽明",
         "lots": 1,
@@ -327,15 +336,6 @@
         "lots": 1,
         "money": 0.0,
         "chg": 0.0,
-        "new": true,
-        "clear": false
-      },
-      {
-        "code": "2610",
-        "name": "華航",
-        "lots": 1,
-        "money": 0.0,
-        "chg": -3.15,
         "new": true,
         "clear": false
       },
@@ -360,20 +360,20 @@
         "clear": true
       },
       {
-        "code": "3665",
-        "name": "貿聯-KY",
-        "lots": -100,
-        "money": -1.24,
-        "chg": -6.46,
-        "new": false,
-        "clear": true
-      },
-      {
         "code": "4958",
         "name": "臻鼎-KY",
         "lots": -450,
         "money": -1.24,
         "chg": -5.93,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "3665",
+        "name": "貿聯-KY",
+        "lots": -100,
+        "money": -1.24,
+        "chg": -6.46,
         "new": false,
         "clear": true
       },
