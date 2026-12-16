@@ -465,15 +465,6 @@
         "clear": true
       },
       {
-        "code": "6442",
-        "name": "光聖",
-        "lots": -1,
-        "money": -0.01,
-        "chg": 5.08,
-        "new": false,
-        "clear": true
-      },
-      {
         "code": "3665",
         "name": "貿聯-KY",
         "lots": -1,
@@ -483,11 +474,11 @@
         "clear": true
       },
       {
-        "code": "3264",
-        "name": "欣銓",
+        "code": "6442",
+        "name": "光聖",
         "lots": -1,
-        "money": -0.0,
-        "chg": 9.71,
+        "money": -0.01,
+        "chg": 5.08,
         "new": false,
         "clear": true
       },
@@ -497,6 +488,15 @@
         "lots": -1,
         "money": -0.0,
         "chg": 4.03,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "3264",
+        "name": "欣銓",
+        "lots": -1,
+        "money": -0.0,
+        "chg": 9.71,
         "new": false,
         "clear": true
       }

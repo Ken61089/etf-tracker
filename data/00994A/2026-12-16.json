@@ -208,21 +208,21 @@
     "base": "2026-12-15",
     "buy": [
       {
-        "code": "2330",
-        "name": "台積電",
-        "lots": 12,
-        "money": 0.24,
-        "chg": 1.0,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2308",
         "name": "台達電",
         "lots": 26,
         "money": 0.24,
         "chg": 5.66,
         "new": true,
+        "clear": false
+      },
+      {
+        "code": "2330",
+        "name": "台積電",
+        "lots": 12,
+        "money": 0.24,
+        "chg": 1.0,
+        "new": false,
         "clear": false
       },
       {

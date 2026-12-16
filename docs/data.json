@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 20:30",
+  "generated_at": "2026-12-17 03:43",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -657,44 +657,6 @@
         "sell_count": 5
       },
       {
-        "ticker": "1303",
-        "name": "南亞",
-        "buyers": [
-          {
-            "etfid": "00403A",
-            "fund_name": "主動統一升級50",
-            "delta": 1400000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00995A",
-            "fund_name": "主動中信台灣卓越",
-            "delta": -442000,
-            "is_new": false,
-            "is_removed": true
-          },
-          {
-            "etfid": "00418A",
-            "fund_name": "主動復華台灣新星",
-            "delta": -110000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00408A",
-            "fund_name": "主動第一金優股息",
-            "delta": -35000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 3
-      },
-      {
         "ticker": "2368",
         "name": "金像電",
         "buyers": [
@@ -733,35 +695,42 @@
         "sell_count": 3
       },
       {
-        "ticker": "6510",
-        "name": "精測",
+        "ticker": "1303",
+        "name": "南亞",
         "buyers": [
           {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": 36000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00995A",
-            "fund_name": "主動中信台灣卓越",
-            "delta": 19000,
+            "etfid": "00403A",
+            "fund_name": "主動統一升級50",
+            "delta": 1400000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "sellers": [
           {
-            "etfid": "00996A",
-            "fund_name": "主動兆豐台灣豐收",
-            "delta": -22000,
+            "etfid": "00995A",
+            "fund_name": "主動中信台灣卓越",
+            "delta": -442000,
+            "is_new": false,
+            "is_removed": true
+          },
+          {
+            "etfid": "00418A",
+            "fund_name": "主動復華台灣新星",
+            "delta": -110000,
             "is_new": false,
             "is_removed": false
+          },
+          {
+            "etfid": "00408A",
+            "fund_name": "主動第一金優股息",
+            "delta": -35000,
+            "is_new": false,
+            "is_removed": true
           }
         ],
-        "buy_count": 2,
-        "sell_count": 1
+        "buy_count": 1,
+        "sell_count": 3
       },
       {
         "ticker": "2308",
@@ -795,27 +764,34 @@
         "sell_count": 1
       },
       {
-        "ticker": "3037",
-        "name": "欣興",
+        "ticker": "6510",
+        "name": "精測",
         "buyers": [
           {
             "etfid": "00406A",
             "fund_name": "主動中信台灣收益",
-            "delta": 1600000,
-            "is_new": true,
+            "delta": 36000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00995A",
+            "fund_name": "主動中信台灣卓越",
+            "delta": 19000,
+            "is_new": false,
             "is_removed": false
           }
         ],
         "sellers": [
           {
-            "etfid": "00409A",
-            "fund_name": "主動復華全球50",
-            "delta": -192000,
+            "etfid": "00996A",
+            "fund_name": "主動兆豐台灣豐收",
+            "delta": -22000,
             "is_new": false,
-            "is_removed": true
+            "is_removed": false
           }
         ],
-        "buy_count": 1,
+        "buy_count": 2,
         "sell_count": 1
       },
       {
@@ -835,78 +811,6 @@
             "etfid": "00401A",
             "fund_name": "主動摩根台灣鑫收",
             "delta": -27000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 1
-      },
-      {
-        "ticker": "8996",
-        "name": "高力",
-        "buyers": [
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": 67000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00409A",
-            "fund_name": "主動復華全球50",
-            "delta": -100000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 1
-      },
-      {
-        "ticker": "2059",
-        "name": "川湖",
-        "buyers": [
-          {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": 30000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00403A",
-            "fund_name": "主動統一升級50",
-            "delta": -1000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 1
-      },
-      {
-        "ticker": "3017",
-        "name": "奇鋐",
-        "buyers": [
-          {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": 237000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00409A",
-            "fund_name": "主動復華全球50",
-            "delta": -30000,
             "is_new": false,
             "is_removed": false
           }
@@ -937,6 +841,102 @@
         ],
         "buy_count": 1,
         "sell_count": 1
+      },
+      {
+        "ticker": "3017",
+        "name": "奇鋐",
+        "buyers": [
+          {
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": 237000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00409A",
+            "fund_name": "主動復華全球50",
+            "delta": -30000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "2059",
+        "name": "川湖",
+        "buyers": [
+          {
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": 30000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00403A",
+            "fund_name": "主動統一升級50",
+            "delta": -1000,
+            "is_new": false,
+            "is_removed": true
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "8996",
+        "name": "高力",
+        "buyers": [
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": 67000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00409A",
+            "fund_name": "主動復華全球50",
+            "delta": -100000,
+            "is_new": false,
+            "is_removed": true
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "3037",
+        "name": "欣興",
+        "buyers": [
+          {
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": 1600000,
+            "is_new": true,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00409A",
+            "fund_name": "主動復華全球50",
+            "delta": -192000,
+            "is_new": false,
+            "is_removed": true
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
       }
     ]
   },
@@ -949,7 +949,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -14376,7 +14376,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 57,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -29471,7 +29471,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -29514,26 +29514,26 @@
             "pct": 0.0
           },
           {
-            "ticker": "6442",
-            "name": "光聖",
-            "old_shares": 1000,
-            "pct": 0.0
-          },
-          {
             "ticker": "3665",
             "name": "貿聯-KY",
             "old_shares": 1000,
             "pct": 0.0
           },
           {
-            "ticker": "3264",
-            "name": "欣銓",
+            "ticker": "6442",
+            "name": "光聖",
             "old_shares": 1000,
             "pct": 0.0
           },
           {
             "ticker": "8046",
             "name": "南電",
+            "old_shares": 1000,
+            "pct": 0.0
+          },
+          {
+            "ticker": "3264",
+            "name": "欣銓",
             "old_shares": 1000,
             "pct": 0.0
           }
@@ -30320,19 +30320,6 @@
               "nsell": 1
             },
             {
-              "ticker": "6442",
-              "name": "光聖",
-              "act": "clear",
-              "shares": 0,
-              "pct": 0.0,
-              "mv": 0.0,
-              "delta": -1000,
-              "dmoney": -0.01,
-              "dpct": -0.0,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
               "ticker": "3665",
               "name": "貿聯-KY",
               "act": "clear",
@@ -30346,8 +30333,21 @@
               "nsell": 2
             },
             {
-              "ticker": "3264",
-              "name": "欣銓",
+              "ticker": "6442",
+              "name": "光聖",
+              "act": "clear",
+              "shares": 0,
+              "pct": 0.0,
+              "mv": 0.0,
+              "delta": -1000,
+              "dmoney": -0.01,
+              "dpct": -0.0,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "8046",
+              "name": "南電",
               "act": "clear",
               "shares": 0,
               "pct": 0.0,
@@ -30359,8 +30359,8 @@
               "nsell": 1
             },
             {
-              "ticker": "8046",
-              "name": "南電",
+              "ticker": "3264",
+              "name": "欣銓",
               "act": "clear",
               "shares": 0,
               "pct": 0.0,
@@ -43048,7 +43048,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 49,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -56405,7 +56405,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 53,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -71308,7 +71308,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 41,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -83002,7 +83002,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -96292,7 +96292,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -109531,7 +109531,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 37,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -118757,7 +118757,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -139652,7 +139652,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 52,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -153143,7 +153143,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 55,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -167877,7 +167877,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 55,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -182529,7 +182529,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 33,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -191630,7 +191630,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 16,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -196560,7 +196560,7 @@
       "prev_date": "2026-12-15",
       "holdings_count": 39,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [

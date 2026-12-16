@@ -351,20 +351,20 @@
     ],
     "sell": [
       {
-        "code": "6187",
-        "name": "萬潤",
-        "lots": -27,
-        "money": -0.18,
-        "chg": 2.38,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2455",
         "name": "全新",
         "lots": -65,
         "money": -0.18,
         "chg": 1.76,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6187",
+        "name": "萬潤",
+        "lots": -27,
+        "money": -0.18,
+        "chg": 2.38,
         "new": false,
         "clear": false
       },
