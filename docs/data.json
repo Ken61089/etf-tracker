@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 20:28",
+  "generated_at": "2026-12-16 12:35",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -310,6 +310,30 @@
         "sell_count": 1
       },
       {
+        "ticker": "2610",
+        "name": "華航",
+        "buyers": [
+          {
+            "etfid": "00991A",
+            "fund_name": "主動復華未來50",
+            "delta": 1000,
+            "is_new": true,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": -4483000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
         "ticker": "2609",
         "name": "陽明",
         "buyers": [
@@ -356,30 +380,6 @@
         ],
         "buy_count": 1,
         "sell_count": 1
-      },
-      {
-        "ticker": "2610",
-        "name": "華航",
-        "buyers": [
-          {
-            "etfid": "00991A",
-            "fund_name": "主動復華未來50",
-            "delta": 1000,
-            "is_new": true,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": -4483000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 1
       }
     ]
   },
@@ -392,7 +392,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -13800,7 +13800,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 56,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -28906,7 +28906,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 52,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -42319,13 +42319,13 @@
       "prev_date": "2026-12-14",
       "holdings_count": 49,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
           {
-            "ticker": "2610",
-            "name": "華航",
+            "ticker": "2912",
+            "name": "統一超",
             "shares": 1000,
             "pct": 0.0
           },
@@ -42336,8 +42336,8 @@
             "pct": 0.0
           },
           {
-            "ticker": "2912",
-            "name": "統一超",
+            "ticker": "2610",
+            "name": "華航",
             "shares": 1000,
             "pct": 0.0
           },
@@ -42385,8 +42385,8 @@
             "money": 2.06
           },
           {
-            "ticker": "2610",
-            "name": "華航",
+            "ticker": "2912",
+            "name": "統一超",
             "delta": 1000,
             "old_shares": 0,
             "new_shares": 1000,
@@ -42405,8 +42405,8 @@
             "is_new": true
           },
           {
-            "ticker": "2912",
-            "name": "統一超",
+            "ticker": "2610",
+            "name": "華航",
             "delta": 1000,
             "old_shares": 0,
             "new_shares": 1000,
@@ -55723,7 +55723,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 54,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -70887,7 +70887,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 43,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -82589,7 +82589,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -95861,7 +95861,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -111248,7 +111248,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 37,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -120441,7 +120441,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -141350,7 +141350,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -154776,7 +154776,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 55,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -169482,7 +169482,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 56,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -184115,7 +184115,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 33,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -193187,7 +193187,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 16,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -198226,7 +198226,7 @@
       "prev_date": "2026-12-14",
       "holdings_count": 40,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
