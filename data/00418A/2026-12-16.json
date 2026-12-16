@@ -233,20 +233,20 @@
     "buy": [],
     "sell": [
       {
-        "code": "1303",
-        "name": "南亞",
-        "lots": -110,
-        "money": -0.2,
-        "chg": 5.09,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "3189",
         "name": "景碩",
         "lots": -52,
         "money": -0.2,
         "chg": 4.37,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "1303",
+        "name": "南亞",
+        "lots": -110,
+        "money": -0.2,
+        "chg": 5.09,
         "new": false,
         "clear": false
       }
