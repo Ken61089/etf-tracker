@@ -248,7 +248,7 @@
         "name": "台積電",
         "lots": 10,
         "money": 0.2,
-        "chg": 1.0,
+        "chg": 3.47,
         "new": false,
         "clear": false
       },
@@ -257,7 +257,7 @@
         "name": "台達電",
         "lots": 17,
         "money": 0.16,
-        "chg": 5.66,
+        "chg": 6.59,
         "new": true,
         "clear": false
       },
@@ -266,16 +266,7 @@
         "name": "世芯-KY",
         "lots": 3,
         "money": 0.13,
-        "chg": 9.9,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "lots": 12,
-        "money": 0.06,
-        "chg": 6.19,
+        "chg": -0.33,
         "new": false,
         "clear": false
       },
@@ -284,7 +275,16 @@
         "name": "智邦",
         "lots": 4,
         "money": 0.06,
-        "chg": 7.26,
+        "chg": 7.65,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "lots": 12,
+        "money": 0.06,
+        "chg": 9.96,
         "new": false,
         "clear": false
       },
@@ -293,7 +293,7 @@
         "name": "啟碁",
         "lots": 16,
         "money": 0.03,
-        "chg": 9.93,
+        "chg": 9.89,
         "new": true,
         "clear": false
       }
@@ -304,7 +304,7 @@
         "name": "中信金",
         "lots": -225,
         "money": -0.12,
-        "chg": -1.27,
+        "chg": 0.0,
         "new": false,
         "clear": true
       },
@@ -313,7 +313,7 @@
         "name": "聯茂",
         "lots": -26,
         "money": -0.11,
-        "chg": 9.93,
+        "chg": 9.88,
         "new": false,
         "clear": true
       },
@@ -322,7 +322,7 @@
         "name": "南亞",
         "lots": -35,
         "money": -0.06,
-        "chg": 5.09,
+        "chg": 9.95,
         "new": false,
         "clear": true
       }

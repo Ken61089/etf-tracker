@@ -2,27 +2,56 @@
   "etfid": "00409A",
   "fund_name": "主動復華全球50",
   "data_date": "2026-12-16",
+  "source": "xiaoyu",
+  "lot_precision": true,
   "holdings": {
-    "2383": {
-      "name": "台光電",
-      "pct": 2.61,
-      "shares": 68000
-    },
     "2345": {
       "name": "智邦",
       "pct": 2.38,
-      "shares": 138000
-    },
-    "3653": {
-      "name": "健策",
-      "pct": 2.34,
-      "shares": 46000
+      "shares": 138000,
+      "price": 1700.0
     },
     "3017": {
       "name": "奇鋐",
       "pct": 2.01,
-      "shares": 84000
+      "shares": 84000,
+      "price": 2360.0
+    },
+    "2383": {
+      "name": "台光電",
+      "pct": 2.61,
+      "shares": 68000,
+      "price": 3775.0
+    },
+    "3653": {
+      "name": "健策",
+      "pct": 2.34,
+      "shares": 46000,
+      "price": 5005.0
     }
   },
-  "source": "moneydj"
+  "xy_d1": {
+    "base": "2026-12-15",
+    "buy": [
+      {
+        "code": "2345",
+        "name": "智邦",
+        "lots": 27,
+        "money": 0.44,
+        "chg": 7.65,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "lots": 9,
+        "money": 0.43,
+        "chg": 9.99,
+        "new": false,
+        "clear": false
+      }
+    ],
+    "sell": []
+  }
 }
