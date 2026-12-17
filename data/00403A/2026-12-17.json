@@ -409,20 +409,20 @@
         "clear": false
       },
       {
-        "code": "2049",
-        "name": "上銀",
-        "lots": 36,
-        "money": 0.11,
-        "chg": 9.95,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2360",
         "name": "致茂",
         "lots": 11,
         "money": 0.11,
         "chg": 9.68,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2049",
+        "name": "上銀",
+        "lots": 36,
+        "money": 0.11,
+        "chg": 9.95,
         "new": false,
         "clear": false
       }
