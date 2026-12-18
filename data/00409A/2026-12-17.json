@@ -46,21 +46,21 @@
     "base": "2026-12-16",
     "buy": [
       {
-        "code": "2345",
-        "name": "智邦",
-        "lots": 52,
-        "money": 0.95,
-        "chg": 0.55,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "6223",
         "name": "旺矽",
         "lots": 23,
         "money": 0.95,
         "chg": -9.98,
         "new": true,
+        "clear": false
+      },
+      {
+        "code": "2345",
+        "name": "智邦",
+        "lots": 52,
+        "money": 0.95,
+        "chg": 0.55,
+        "new": false,
         "clear": false
       },
       {

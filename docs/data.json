@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 21:31",
+  "generated_at": "2026-12-18 23:59",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -515,30 +515,6 @@
         "sell_count": 1
       },
       {
-        "ticker": "8996",
-        "name": "高力",
-        "buyers": [
-          {
-            "etfid": "00407A",
-            "fund_name": "主動凱基台灣",
-            "delta": 41000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": -187000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 1
-      },
-      {
         "ticker": "1303",
         "name": "南亞",
         "buyers": [
@@ -555,6 +531,30 @@
             "etfid": "00407A",
             "fund_name": "主動凱基台灣",
             "delta": -778000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "8996",
+        "name": "高力",
+        "buyers": [
+          {
+            "etfid": "00407A",
+            "fund_name": "主動凱基台灣",
+            "delta": 41000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": -187000,
             "is_new": false,
             "is_removed": false
           }
