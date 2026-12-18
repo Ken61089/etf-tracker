@@ -2,37 +2,86 @@
   "etfid": "00409A",
   "fund_name": "主動復華全球50",
   "data_date": "2026-12-17",
+  "source": "xiaoyu",
+  "lot_precision": true,
   "holdings": {
     "2345": {
       "name": "智邦",
       "pct": 3.38,
-      "shares": 190000
+      "shares": 190000,
+      "price": 1830.0
     },
-    "3653": {
-      "name": "健策",
-      "pct": 2.73,
-      "shares": 51000
+    "3017": {
+      "name": "奇鋐",
+      "pct": 2.1,
+      "shares": 84000,
+      "price": 2580.0
     },
     "2383": {
       "name": "台光電",
       "pct": 2.65,
-      "shares": 68000
+      "shares": 68000,
+      "price": 4010.0
     },
-    "3017": {
-      "name": "奇鋐",
-      "pct": 2.11,
-      "shares": 84000
+    "3653": {
+      "name": "健策",
+      "pct": 2.73,
+      "shares": 51000,
+      "price": 5505.0
     },
     "6223": {
       "name": "旺矽",
       "pct": 0.93,
-      "shares": 23000
+      "shares": 23000,
+      "price": 4160.0
     },
     "3661": {
       "name": "世芯-KY",
       "pct": 0.83,
-      "shares": 19000
+      "shares": 19000,
+      "price": 4480.0
     }
   },
-  "source": "moneydj"
+  "xy_d1": {
+    "base": "2026-12-16",
+    "buy": [
+      {
+        "code": "2345",
+        "name": "智邦",
+        "lots": 52,
+        "money": 0.95,
+        "chg": 0.55,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6223",
+        "name": "旺矽",
+        "lots": 23,
+        "money": 0.95,
+        "chg": -9.98,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "3661",
+        "name": "世芯-KY",
+        "lots": 19,
+        "money": 0.89,
+        "chg": 2.34,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "lots": 5,
+        "money": 0.27,
+        "chg": -1.45,
+        "new": false,
+        "clear": false
+      }
+    ],
+    "sell": []
+  }
 }
