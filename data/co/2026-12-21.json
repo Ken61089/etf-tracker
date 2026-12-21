@@ -10,9 +10,9 @@
       "chg": "25",
       "f_lots": 8679,
       "f_rank": 15,
-      "t_lots": 2781,
-      "t_rank": 26,
-      "amount": 31.74,
+      "t_lots": 5479,
+      "t_rank": 16,
+      "amount": 39.22,
       "pct_vol": null
     },
     {
@@ -24,7 +24,7 @@
       "f_lots": 6389,
       "f_rank": 26,
       "t_lots": 583,
-      "t_rank": 45,
+      "t_rank": 46,
       "amount": 153.04,
       "pct_vol": null
     },
@@ -37,7 +37,7 @@
       "f_lots": 3808,
       "f_rank": 44,
       "t_lots": 1640,
-      "t_rank": 31,
+      "t_rank": 32,
       "amount": 3.27,
       "pct_vol": null
     },
@@ -135,6 +135,19 @@
   ],
   "sell": [
     {
+      "ticker": "2313",
+      "name": "華通",
+      "market": "上市",
+      "close": 180.0,
+      "chg": "-7",
+      "f_lots": -8122,
+      "f_rank": 11,
+      "t_lots": -3467,
+      "t_rank": 20,
+      "amount": -20.86,
+      "pct_vol": null
+    },
+    {
       "ticker": "1815",
       "name": "富喬",
       "market": "上櫃",
@@ -143,7 +156,7 @@
       "f_lots": -1128,
       "f_rank": 7,
       "t_lots": -283,
-      "t_rank": 6,
+      "t_rank": 7,
       "amount": -1.4,
       "pct_vol": null
     },
@@ -156,7 +169,7 @@
       "f_lots": -429,
       "f_rank": 33,
       "t_lots": -19,
-      "t_rank": 13,
+      "t_rank": 14,
       "amount": -2.64,
       "pct_vol": null
     },
@@ -169,7 +182,7 @@
       "f_lots": -400,
       "f_rank": 34,
       "t_lots": -17,
-      "t_rank": 14,
+      "t_rank": 15,
       "amount": -1.24,
       "pct_vol": null
     }
