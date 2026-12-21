@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 21:31",
+  "generated_at": "2026-12-22 03:36",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -410,37 +410,6 @@
     ],
     "diverge": [
       {
-        "ticker": "2308",
-        "name": "台達電",
-        "buyers": [
-          {
-            "etfid": "00994A",
-            "fund_name": "主動第一金台股優",
-            "delta": 12000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00408A",
-            "fund_name": "主動第一金優股息",
-            "delta": 10000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00991A",
-            "fund_name": "主動復華未來50",
-            "delta": -149000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 2,
-        "sell_count": 1
-      },
-      {
         "ticker": "2345",
         "name": "智邦",
         "buyers": [
@@ -470,6 +439,37 @@
         ],
         "buy_count": 2,
         "sell_count": 1
+      },
+      {
+        "ticker": "2308",
+        "name": "台達電",
+        "buyers": [
+          {
+            "etfid": "00994A",
+            "fund_name": "主動第一金台股優",
+            "delta": 12000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00408A",
+            "fund_name": "主動第一金優股息",
+            "delta": 10000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00991A",
+            "fund_name": "主動復華未來50",
+            "delta": -149000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 2,
+        "sell_count": 1
       }
     ]
   },
@@ -482,7 +482,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 51,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -13930,7 +13930,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 58,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -28870,7 +28870,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -42335,7 +42335,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 49,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -55588,7 +55588,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 53,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -69841,7 +69841,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 42,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -81414,7 +81414,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -94612,7 +94612,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -109856,7 +109856,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 35,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -119385,7 +119385,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -140262,7 +140262,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -153745,7 +153745,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 53,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -168289,7 +168289,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 56,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -183063,7 +183063,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 34,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -192406,7 +192406,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 17,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -197172,7 +197172,7 @@
       "prev_date": "2026-12-18",
       "holdings_count": 41,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -210295,20 +210295,20 @@
           "etfs": []
         },
         {
-          "ticker": "6415",
-          "name": "矽力*-KY",
-          "lots": 1086,
-          "close": 344.5,
-          "chg": "14",
-          "rank": 36,
-          "etfs": []
-        },
-        {
           "ticker": "2607",
           "name": "榮運",
           "lots": 1086,
           "close": 57.3,
           "chg": "1.9",
+          "rank": 36,
+          "etfs": []
+        },
+        {
+          "ticker": "6415",
+          "name": "矽力*-KY",
+          "lots": 1086,
+          "close": 344.5,
+          "chg": "14",
           "rank": 37,
           "etfs": []
         },
