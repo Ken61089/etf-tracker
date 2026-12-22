@@ -112,20 +112,20 @@
     "base": "2026-12-21",
     "buy": [
       {
-        "code": "4749",
-        "name": "新應材",
-        "lots": 20,
-        "money": 0.12,
-        "chg": 5.57,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "3037",
         "name": "欣興",
         "lots": 20,
         "money": 0.12,
         "chg": -9.98,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "4749",
+        "name": "新應材",
+        "lots": 20,
+        "money": 0.12,
+        "chg": 5.57,
         "new": false,
         "clear": false
       }
