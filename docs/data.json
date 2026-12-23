@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 03:28",
+  "generated_at": "2026-12-24 03:45",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -210423,20 +210423,20 @@
           "etfs": []
         },
         {
-          "ticker": "8112",
-          "name": "至上",
-          "lots": 400,
-          "close": 78.1,
-          "chg": "-0.3",
-          "rank": 49,
-          "etfs": []
-        },
-        {
           "ticker": "2637",
           "name": "慧洋-KY",
           "lots": 400,
           "close": 87.6,
           "chg": "-1.9",
+          "rank": 49,
+          "etfs": []
+        },
+        {
+          "ticker": "8112",
+          "name": "至上",
+          "lots": 400,
+          "close": 78.1,
+          "chg": "-0.3",
           "rank": 50,
           "etfs": []
         }
