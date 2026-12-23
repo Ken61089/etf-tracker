@@ -310,20 +310,20 @@
     "base": "2026-12-22",
     "buy": [
       {
-        "code": "2881",
-        "name": "富邦金",
-        "lots": 700,
-        "money": 0.88,
-        "chg": -1.95,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2313",
         "name": "華通",
         "lots": 500,
         "money": 0.88,
         "chg": -5.52,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2881",
+        "name": "富邦金",
+        "lots": 700,
+        "money": 0.88,
+        "chg": -1.95,
         "new": false,
         "clear": false
       },
