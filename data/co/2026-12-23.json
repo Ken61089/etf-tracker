@@ -1,0 +1,125 @@
+{
+  "data_date": "2026-12-23",
+  "source": "rank",
+  "buy": [
+    {
+      "ticker": "5388",
+      "name": "中磊",
+      "market": "上市",
+      "close": 102.0,
+      "chg": "8.8",
+      "f_lots": 22087,
+      "f_rank": 7,
+      "t_lots": 963,
+      "t_rank": 37,
+      "amount": 23.51,
+      "pct_vol": null
+    },
+    {
+      "ticker": "2412",
+      "name": "中華電",
+      "market": "上市",
+      "close": 169.5,
+      "chg": "-3",
+      "f_lots": 2489,
+      "f_rank": 30,
+      "t_lots": 954,
+      "t_rank": 38,
+      "amount": 5.84,
+      "pct_vol": null
+    },
+    {
+      "ticker": "3596",
+      "name": "智易",
+      "market": "上市",
+      "close": 208.0,
+      "chg": "18.5",
+      "f_lots": 2040,
+      "f_rank": 33,
+      "t_lots": 3073,
+      "t_rank": 22,
+      "amount": 10.64,
+      "pct_vol": null
+    },
+    {
+      "ticker": "6213",
+      "name": "聯茂",
+      "market": "上市",
+      "close": 392.0,
+      "chg": "-43.5",
+      "f_lots": 2002,
+      "f_rank": 35,
+      "t_lots": 630,
+      "t_rank": 42,
+      "amount": 10.32,
+      "pct_vol": null
+    },
+    {
+      "ticker": "6488",
+      "name": "環球晶",
+      "market": "上櫃",
+      "close": 516.0,
+      "chg": "-34",
+      "f_lots": 471,
+      "f_rank": 18,
+      "t_lots": 18,
+      "t_rank": 19,
+      "amount": 2.52,
+      "pct_vol": null
+    },
+    {
+      "ticker": "5904",
+      "name": "寶雅*",
+      "market": "上櫃",
+      "close": 60.2,
+      "chg": "1.6",
+      "f_lots": 407,
+      "f_rank": 24,
+      "t_lots": 97,
+      "t_rank": 11,
+      "amount": 0.3,
+      "pct_vol": null
+    },
+    {
+      "ticker": "8299",
+      "name": "群聯",
+      "market": "上櫃",
+      "close": 1560.0,
+      "chg": "-40",
+      "f_lots": 249,
+      "f_rank": 32,
+      "t_lots": 7,
+      "t_rank": 21,
+      "amount": 3.99,
+      "pct_vol": null
+    },
+    {
+      "ticker": "3227",
+      "name": "原相",
+      "market": "上櫃",
+      "close": 206.0,
+      "chg": "-3.5",
+      "f_lots": 215,
+      "f_rank": 34,
+      "t_lots": 6,
+      "t_rank": 22,
+      "amount": 0.46,
+      "pct_vol": null
+    }
+  ],
+  "sell": [
+    {
+      "ticker": "3081",
+      "name": "聯亞",
+      "market": "上櫃",
+      "close": 1345.0,
+      "chg": "-145",
+      "f_lots": -457,
+      "f_rank": 33,
+      "t_lots": -130,
+      "t_rank": 11,
+      "amount": -7.9,
+      "pct_vol": null
+    }
+  ]
+}
