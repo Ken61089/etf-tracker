@@ -304,20 +304,20 @@
     "base": "2026-12-23",
     "buy": [
       {
-        "code": "3491",
-        "name": "昇達科",
-        "lots": 12,
-        "money": 0.19,
-        "chg": 1.64,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2049",
         "name": "上銀",
         "lots": 49,
         "money": 0.19,
         "chg": 4.09,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3491",
+        "name": "昇達科",
+        "lots": 12,
+        "money": 0.19,
+        "chg": 1.64,
         "new": false,
         "clear": false
       },

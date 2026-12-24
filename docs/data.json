@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 20:31",
+  "generated_at": "2026-12-25 00:55",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -357,20 +357,20 @@
       "prev_date": "2026-12-23",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
         "removed": [
           {
-            "ticker": "2408",
-            "name": "南亞科",
+            "ticker": "4958",
+            "name": "臻鼎-KY",
             "old_shares": 1000,
             "pct": 0.0
           },
           {
-            "ticker": "4958",
-            "name": "臻鼎-KY",
+            "ticker": "2408",
+            "name": "南亞科",
             "old_shares": 1000,
             "pct": 0.0
           }
@@ -406,8 +406,8 @@
             "money": -3.62
           },
           {
-            "ticker": "2408",
-            "name": "南亞科",
+            "ticker": "4958",
+            "name": "臻鼎-KY",
             "delta": -1000,
             "old_shares": 1000,
             "new_shares": 0,
@@ -416,8 +416,8 @@
             "is_removed": true
           },
           {
-            "ticker": "4958",
-            "name": "臻鼎-KY",
+            "ticker": "2408",
+            "name": "南亞科",
             "delta": -1000,
             "old_shares": 1000,
             "new_shares": 0,
@@ -1084,8 +1084,8 @@
               "nsell": 0
             },
             {
-              "ticker": "2408",
-              "name": "南亞科",
+              "ticker": "4958",
+              "name": "臻鼎-KY",
               "act": "clear",
               "shares": 0,
               "pct": 0.0,
@@ -1097,8 +1097,8 @@
               "nsell": 2
             },
             {
-              "ticker": "4958",
-              "name": "臻鼎-KY",
+              "ticker": "2408",
+              "name": "南亞科",
               "act": "clear",
               "shares": 0,
               "pct": 0.0,
@@ -13864,7 +13864,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 58,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -28803,7 +28803,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -42294,7 +42294,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 49,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -55485,7 +55485,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 53,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -69665,7 +69665,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 42,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -81170,7 +81170,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -94368,7 +94368,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -107640,7 +107640,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 35,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -117173,7 +117173,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -138025,7 +138025,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 55,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -152487,7 +152487,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 49,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -166114,7 +166114,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 57,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [
@@ -181055,7 +181055,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 32,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -190366,7 +190366,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 16,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -195103,7 +195103,7 @@
       "prev_date": "2026-12-23",
       "holdings_count": 38,
       "is_baseline": false,
-      "is_current": true,
+      "is_current": false,
       "source": "xiaoyu",
       "diff": {
         "added": [],
@@ -214286,20 +214286,42 @@
   },
   "co": {
     "data_date": "2026-12-24",
-    "source": "rank",
+    "source": "full",
     "buy": [
+      {
+        "ticker": "2330",
+        "name": "台積電",
+        "market": "上市",
+        "close": 2120.0,
+        "chg": "+55.00",
+        "f_lots": 3015,
+        "t_lots": 134,
+        "amount": 66.76,
+        "pct_vol": 21.2,
+        "etfs": []
+      },
+      {
+        "ticker": "3017",
+        "name": "奇鋐",
+        "market": "上市",
+        "close": 2325.0,
+        "chg": "+210.00",
+        "f_lots": 547,
+        "t_lots": 61,
+        "amount": 14.13,
+        "pct_vol": 18.8,
+        "etfs": []
+      },
       {
         "ticker": "3529",
         "name": "力旺",
         "market": "上櫃",
         "close": 3670.0,
-        "chg": "-115",
+        "chg": "-115.00",
         "f_lots": 172,
-        "f_rank": 43,
         "t_lots": 140,
-        "t_rank": 7,
-        "amount": 11.45,
-        "pct_vol": null,
+        "amount": 11.41,
+        "pct_vol": 14.3,
         "etfs": [
           {
             "fund_name": "主動復華未來50",
@@ -214320,13 +214342,11 @@
         "name": "穩懋",
         "market": "上櫃",
         "close": 537.0,
-        "chg": "19",
+        "chg": "+19.00",
         "f_lots": 2059,
-        "f_rank": 5,
         "t_lots": 50,
-        "t_rank": 14,
         "amount": 11.33,
-        "pct_vol": null,
+        "pct_vol": 5.4,
         "etfs": [
           {
             "fund_name": "主動統一升級50",
@@ -214337,33 +214357,300 @@
         ]
       },
       {
+        "ticker": "2345",
+        "name": "智邦",
+        "market": "上市",
+        "close": 1590.0,
+        "chg": "+95.00",
+        "f_lots": 517,
+        "t_lots": 104,
+        "amount": 9.86,
+        "pct_vol": 13.2,
+        "etfs": [
+          {
+            "fund_name": "主動凱基台灣",
+            "delta": 51000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ]
+      },
+      {
+        "ticker": "6446",
+        "name": "藥華藥",
+        "market": "上市",
+        "close": 1440.0,
+        "chg": "-5.00",
+        "f_lots": 184,
+        "t_lots": 269,
+        "amount": 6.51,
+        "pct_vol": 7.3,
+        "etfs": []
+      },
+      {
+        "ticker": "3443",
+        "name": "創意",
+        "market": "上市",
+        "close": 6445.0,
+        "chg": "+415.00",
+        "f_lots": 39,
+        "t_lots": 43,
+        "amount": 5.27,
+        "pct_vol": 4.8,
+        "etfs": []
+      },
+      {
+        "ticker": "5388",
+        "name": "中磊",
+        "market": "上市",
+        "close": 109.5,
+        "chg": "+7.50",
+        "f_lots": 3041,
+        "t_lots": 230,
+        "amount": 3.58,
+        "pct_vol": 4.2,
+        "etfs": []
+      },
+      {
+        "ticker": "3596",
+        "name": "智易",
+        "market": "上市",
+        "close": 208.0,
+        "chg": "0.00",
+        "f_lots": 646,
+        "t_lots": 1050,
+        "amount": 3.53,
+        "pct_vol": 10.1,
+        "etfs": []
+      },
+      {
+        "ticker": "2395",
+        "name": "研華",
+        "market": "上市",
+        "close": 807.0,
+        "chg": "-6.00",
+        "f_lots": 241,
+        "t_lots": 122,
+        "amount": 2.93,
+        "pct_vol": 9.7,
+        "etfs": []
+      },
+      {
+        "ticker": "6472",
+        "name": "保瑞",
+        "market": "上市",
+        "close": 380.5,
+        "chg": "+8.50",
+        "f_lots": 215,
+        "t_lots": 175,
+        "amount": 1.49,
+        "pct_vol": 10.3,
+        "etfs": []
+      },
+      {
+        "ticker": "3029",
+        "name": "零壹",
+        "market": "上市",
+        "close": 165.5,
+        "chg": "+1.00",
+        "f_lots": 691,
+        "t_lots": 80,
+        "amount": 1.28,
+        "pct_vol": 9.7,
+        "etfs": []
+      },
+      {
+        "ticker": "1476",
+        "name": "儒鴻",
+        "market": "上市",
+        "close": 386.5,
+        "chg": "0.00",
+        "f_lots": 118,
+        "t_lots": 162,
+        "amount": 1.08,
+        "pct_vol": 22.3,
+        "etfs": []
+      },
+      {
+        "ticker": "4749",
+        "name": "新應材",
+        "market": "上櫃",
+        "close": 636.0,
+        "chg": "+13.00",
+        "f_lots": 90,
+        "t_lots": 35,
+        "amount": 0.8,
+        "pct_vol": 22.8,
+        "etfs": []
+      },
+      {
+        "ticker": "2006",
+        "name": "東和鋼鐵",
+        "market": "上市",
+        "close": 88.9,
+        "chg": "-0.60",
+        "f_lots": 476,
+        "t_lots": 330,
+        "amount": 0.72,
+        "pct_vol": 30.0,
+        "etfs": []
+      },
+      {
+        "ticker": "9939",
+        "name": "宏全",
+        "market": "上市",
+        "close": 138.0,
+        "chg": "+1.50",
+        "f_lots": 251,
+        "t_lots": 243,
+        "amount": 0.68,
+        "pct_vol": 43.5,
+        "etfs": []
+      },
+      {
+        "ticker": "1301",
+        "name": "台塑",
+        "market": "上市",
+        "close": 59.0,
+        "chg": "+0.80",
+        "f_lots": 934,
+        "t_lots": 14,
+        "amount": 0.56,
+        "pct_vol": 12.5,
+        "etfs": []
+      },
+      {
+        "ticker": "6922",
+        "name": "宸曜",
+        "market": "上櫃",
+        "close": 266.0,
+        "chg": "+24.00",
+        "f_lots": 132,
+        "t_lots": 77,
+        "amount": 0.56,
+        "pct_vol": 9.4,
+        "etfs": []
+      },
+      {
+        "ticker": "5536",
+        "name": "聖暉*",
+        "market": "上櫃",
+        "close": 709.0,
+        "chg": "+19.00",
+        "f_lots": 27,
+        "t_lots": 46,
+        "amount": 0.52,
+        "pct_vol": 22.6,
+        "etfs": []
+      },
+      {
+        "ticker": "6753",
+        "name": "龍德造船",
+        "market": "上市",
+        "close": 127.0,
+        "chg": "+5.00",
+        "f_lots": 259,
+        "t_lots": 131,
+        "amount": 0.5,
+        "pct_vol": 34.0,
+        "etfs": []
+      },
+      {
+        "ticker": "1795",
+        "name": "美時",
+        "market": "上市",
+        "close": 183.5,
+        "chg": "+0.50",
+        "f_lots": 130,
+        "t_lots": 97,
+        "amount": 0.42,
+        "pct_vol": 15.9,
+        "etfs": []
+      },
+      {
+        "ticker": "6670",
+        "name": "復盛應用",
+        "market": "上市",
+        "close": 290.0,
+        "chg": "-4.50",
+        "f_lots": 36,
+        "t_lots": 70,
+        "amount": 0.31,
+        "pct_vol": 45.8,
+        "etfs": []
+      },
+      {
+        "ticker": "2480",
+        "name": "敦陽科",
+        "market": "上市",
+        "close": 203.0,
+        "chg": "+2.50",
+        "f_lots": 53,
+        "t_lots": 65,
+        "amount": 0.24,
+        "pct_vol": 8.4,
+        "etfs": []
+      },
+      {
         "ticker": "8415",
         "name": "大國鋼",
         "market": "上櫃",
         "close": 53.0,
-        "chg": "-0.1",
+        "chg": "-0.10",
         "f_lots": 277,
-        "f_rank": 30,
         "t_lots": 40,
-        "t_rank": 18,
         "amount": 0.17,
-        "pct_vol": null,
+        "pct_vol": 51.4,
+        "etfs": []
+      },
+      {
+        "ticker": "6561",
+        "name": "是方",
+        "market": "上櫃",
+        "close": 389.0,
+        "chg": "+2.00",
+        "f_lots": 37,
+        "t_lots": 1,
+        "amount": 0.15,
+        "pct_vol": 24.6,
+        "etfs": []
+      },
+      {
+        "ticker": "3217",
+        "name": "優群",
+        "market": "上櫃",
+        "close": 100.5,
+        "chg": "+0.80",
+        "f_lots": 21,
+        "t_lots": 20,
+        "amount": 0.04,
+        "pct_vol": 40.7,
         "etfs": []
       }
     ],
     "sell": [
       {
+        "ticker": "8996",
+        "name": "高力",
+        "market": "上市",
+        "close": 1215.0,
+        "chg": "+80.00",
+        "f_lots": -564,
+        "t_lots": -48,
+        "amount": -7.43,
+        "pct_vol": -18.2,
+        "etfs": []
+      },
+      {
         "ticker": "6274",
         "name": "台燿",
         "market": "上櫃",
         "close": 520.0,
-        "chg": "11",
+        "chg": "+11.00",
         "f_lots": -235,
-        "f_rank": 34,
         "t_lots": -592,
-        "t_rank": 5,
         "amount": -4.3,
-        "pct_vol": null,
+        "pct_vol": -7.1,
         "etfs": [
           {
             "fund_name": "主動兆豐台灣豐收",
@@ -214374,17 +214661,27 @@
         ]
       },
       {
+        "ticker": "6770",
+        "name": "力積電",
+        "market": "上市",
+        "close": 46.65,
+        "chg": "-0.60",
+        "f_lots": -8633,
+        "t_lots": -165,
+        "amount": -4.1,
+        "pct_vol": -19.9,
+        "etfs": []
+      },
+      {
         "ticker": "2344",
         "name": "華邦電",
         "market": "上市",
         "close": 98.1,
-        "chg": "-1.9",
+        "chg": "-1.90",
         "f_lots": -1436,
-        "f_rank": 40,
         "t_lots": -2160,
-        "t_rank": 22,
         "amount": -3.53,
-        "pct_vol": null,
+        "pct_vol": -7.0,
         "etfs": []
       },
       {
@@ -214392,13 +214689,47 @@
         "name": "第一金",
         "market": "上市",
         "close": 32.55,
-        "chg": "-0.1",
+        "chg": "-0.10",
         "f_lots": -3944,
-        "f_rank": 18,
         "t_lots": -2075,
-        "t_rank": 23,
         "amount": -1.96,
-        "pct_vol": null,
+        "pct_vol": -32.4,
+        "etfs": []
+      },
+      {
+        "ticker": "2458",
+        "name": "義隆",
+        "market": "上市",
+        "close": 105.5,
+        "chg": "-2.00",
+        "f_lots": -858,
+        "t_lots": -632,
+        "amount": -1.57,
+        "pct_vol": -60.2,
+        "etfs": []
+      },
+      {
+        "ticker": "2412",
+        "name": "中華電",
+        "market": "上市",
+        "close": 170.0,
+        "chg": "+0.50",
+        "f_lots": -21,
+        "t_lots": -764,
+        "amount": -1.33,
+        "pct_vol": -14.2,
+        "etfs": []
+      },
+      {
+        "ticker": "6271",
+        "name": "同欣電",
+        "market": "上市",
+        "close": 202.0,
+        "chg": "-2.50",
+        "f_lots": -441,
+        "t_lots": -168,
+        "amount": -1.23,
+        "pct_vol": -19.3,
         "etfs": []
       },
       {
@@ -214406,13 +214737,35 @@
         "name": "世界",
         "market": "上櫃",
         "close": 113.0,
-        "chg": "0",
+        "chg": "0.00",
         "f_lots": -689,
-        "f_rank": 8,
         "t_lots": -1,
-        "t_rank": 18,
         "amount": -0.78,
-        "pct_vol": null,
+        "pct_vol": -19.7,
+        "etfs": []
+      },
+      {
+        "ticker": "6409",
+        "name": "旭隼",
+        "market": "上市",
+        "close": 773.0,
+        "chg": "-35.00",
+        "f_lots": -99,
+        "t_lots": -1,
+        "amount": -0.77,
+        "pct_vol": -30.2,
+        "etfs": []
+      },
+      {
+        "ticker": "1560",
+        "name": "中砂",
+        "market": "上市",
+        "close": 573.0,
+        "chg": "+1.00",
+        "f_lots": -105,
+        "t_lots": -10,
+        "amount": -0.66,
+        "pct_vol": -9.8,
         "etfs": []
       },
       {
@@ -214420,13 +214773,107 @@
         "name": "原相",
         "market": "上櫃",
         "close": 204.0,
-        "chg": "-2",
+        "chg": "-2.00",
         "f_lots": -265,
-        "f_rank": 29,
         "t_lots": -1,
-        "t_rank": 19,
         "amount": -0.54,
-        "pct_vol": null,
+        "pct_vol": -19.6,
+        "etfs": []
+      },
+      {
+        "ticker": "3042",
+        "name": "晶技",
+        "market": "上市",
+        "close": 121.0,
+        "chg": "+3.00",
+        "f_lots": -223,
+        "t_lots": -69,
+        "amount": -0.35,
+        "pct_vol": -14.8,
+        "etfs": []
+      },
+      {
+        "ticker": "4961",
+        "name": "天鈺",
+        "market": "上市",
+        "close": 182.5,
+        "chg": "-6.50",
+        "f_lots": -91,
+        "t_lots": -50,
+        "amount": -0.26,
+        "pct_vol": -21.2,
+        "etfs": []
+      },
+      {
+        "ticker": "9904",
+        "name": "寶成",
+        "market": "上市",
+        "close": 24.05,
+        "chg": "+0.10",
+        "f_lots": -479,
+        "t_lots": -615,
+        "amount": -0.26,
+        "pct_vol": -15.2,
+        "etfs": []
+      },
+      {
+        "ticker": "6691",
+        "name": "洋基工程",
+        "market": "上市",
+        "close": 575.0,
+        "chg": "+4.00",
+        "f_lots": -6,
+        "t_lots": -37,
+        "amount": -0.25,
+        "pct_vol": -18.4,
+        "etfs": []
+      },
+      {
+        "ticker": "6415",
+        "name": "矽力*-KY",
+        "market": "上市",
+        "close": 320.5,
+        "chg": "-2.00",
+        "f_lots": -57,
+        "t_lots": -21,
+        "amount": -0.25,
+        "pct_vol": -4.9,
+        "etfs": []
+      },
+      {
+        "ticker": "8016",
+        "name": "矽創",
+        "market": "上市",
+        "close": 256.5,
+        "chg": "-3.00",
+        "f_lots": -90,
+        "t_lots": -1,
+        "amount": -0.23,
+        "pct_vol": -48.5,
+        "etfs": []
+      },
+      {
+        "ticker": "6548",
+        "name": "長科*",
+        "market": "上櫃",
+        "close": 52.2,
+        "chg": "-1.80",
+        "f_lots": -29,
+        "t_lots": -150,
+        "amount": -0.09,
+        "pct_vol": -11.0,
+        "etfs": []
+      },
+      {
+        "ticker": "2646",
+        "name": "星宇航空",
+        "market": "上市",
+        "close": 17.15,
+        "chg": "+0.05",
+        "f_lots": -370,
+        "t_lots": -12,
+        "amount": -0.07,
+        "pct_vol": -23.0,
         "etfs": []
       }
     ],
