@@ -1,0 +1,112 @@
+{
+  "data_date": "2026-12-24",
+  "source": "rank",
+  "buy": [
+    {
+      "ticker": "3105",
+      "name": "穩懋",
+      "market": "上櫃",
+      "close": 537.0,
+      "chg": "19",
+      "f_lots": 2059,
+      "f_rank": 5,
+      "t_lots": 50,
+      "t_rank": 14,
+      "amount": 11.33,
+      "pct_vol": null
+    },
+    {
+      "ticker": "8415",
+      "name": "大國鋼",
+      "market": "上櫃",
+      "close": 53.0,
+      "chg": "-0.1",
+      "f_lots": 277,
+      "f_rank": 30,
+      "t_lots": 40,
+      "t_rank": 18,
+      "amount": 0.17,
+      "pct_vol": null
+    },
+    {
+      "ticker": "3529",
+      "name": "力旺",
+      "market": "上櫃",
+      "close": 3670.0,
+      "chg": "-115",
+      "f_lots": 172,
+      "f_rank": 43,
+      "t_lots": 140,
+      "t_rank": 7,
+      "amount": 11.45,
+      "pct_vol": null
+    }
+  ],
+  "sell": [
+    {
+      "ticker": "2892",
+      "name": "第一金",
+      "market": "上市",
+      "close": 32.55,
+      "chg": "-0.1",
+      "f_lots": -3944,
+      "f_rank": 18,
+      "t_lots": -2075,
+      "t_rank": 23,
+      "amount": -1.96,
+      "pct_vol": null
+    },
+    {
+      "ticker": "2344",
+      "name": "華邦電",
+      "market": "上市",
+      "close": 98.1,
+      "chg": "-1.9",
+      "f_lots": -1436,
+      "f_rank": 40,
+      "t_lots": -2160,
+      "t_rank": 22,
+      "amount": -3.53,
+      "pct_vol": null
+    },
+    {
+      "ticker": "5347",
+      "name": "世界",
+      "market": "上櫃",
+      "close": 113.0,
+      "chg": "0",
+      "f_lots": -689,
+      "f_rank": 8,
+      "t_lots": -1,
+      "t_rank": 17,
+      "amount": -0.78,
+      "pct_vol": null
+    },
+    {
+      "ticker": "3227",
+      "name": "原相",
+      "market": "上櫃",
+      "close": 204.0,
+      "chg": "-2",
+      "f_lots": -265,
+      "f_rank": 29,
+      "t_lots": -1,
+      "t_rank": 18,
+      "amount": -0.54,
+      "pct_vol": null
+    },
+    {
+      "ticker": "6274",
+      "name": "台燿",
+      "market": "上櫃",
+      "close": 520.0,
+      "chg": "11",
+      "f_lots": -235,
+      "f_rank": 34,
+      "t_lots": -592,
+      "t_rank": 4,
+      "amount": -4.3,
+      "pct_vol": null
+    }
+  ]
+}
