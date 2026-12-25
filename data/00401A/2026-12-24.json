@@ -360,15 +360,6 @@
     ],
     "sell": [
       {
-        "code": "4958",
-        "name": "臻鼎-KY",
-        "lots": -45,
-        "money": -0.12,
-        "chg": 0.77,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "1477",
         "name": "聚陽",
         "lots": -40,
@@ -383,6 +374,15 @@
         "lots": -272,
         "money": -0.12,
         "chg": 0.0,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "4958",
+        "name": "臻鼎-KY",
+        "lots": -45,
+        "money": -0.12,
+        "chg": 0.77,
         "new": false,
         "clear": false
       }

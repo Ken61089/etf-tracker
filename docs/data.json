@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 00:55",
+  "generated_at": "2026-12-25 19:31",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -363,14 +363,14 @@
         "added": [],
         "removed": [
           {
-            "ticker": "4958",
-            "name": "臻鼎-KY",
+            "ticker": "2408",
+            "name": "南亞科",
             "old_shares": 1000,
             "pct": 0.0
           },
           {
-            "ticker": "2408",
-            "name": "南亞科",
+            "ticker": "4958",
+            "name": "臻鼎-KY",
             "old_shares": 1000,
             "pct": 0.0
           }
@@ -406,8 +406,8 @@
             "money": -3.62
           },
           {
-            "ticker": "4958",
-            "name": "臻鼎-KY",
+            "ticker": "2408",
+            "name": "南亞科",
             "delta": -1000,
             "old_shares": 1000,
             "new_shares": 0,
@@ -416,8 +416,8 @@
             "is_removed": true
           },
           {
-            "ticker": "2408",
-            "name": "南亞科",
+            "ticker": "4958",
+            "name": "臻鼎-KY",
             "delta": -1000,
             "old_shares": 1000,
             "new_shares": 0,
@@ -1084,8 +1084,8 @@
               "nsell": 0
             },
             {
-              "ticker": "4958",
-              "name": "臻鼎-KY",
+              "ticker": "2408",
+              "name": "南亞科",
               "act": "clear",
               "shares": 0,
               "pct": 0.0,
@@ -1097,8 +1097,8 @@
               "nsell": 2
             },
             {
-              "ticker": "2408",
-              "name": "南亞科",
+              "ticker": "4958",
+              "name": "臻鼎-KY",
               "act": "clear",
               "shares": 0,
               "pct": 0.0,
