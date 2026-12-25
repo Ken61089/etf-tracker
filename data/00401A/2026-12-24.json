@@ -360,15 +360,6 @@
     ],
     "sell": [
       {
-        "code": "1477",
-        "name": "聚陽",
-        "lots": -40,
-        "money": -0.12,
-        "chg": 0.52,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2886",
         "name": "兆豐金",
         "lots": -272,
@@ -383,6 +374,15 @@
         "lots": -45,
         "money": -0.12,
         "chg": 0.77,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "1477",
+        "name": "聚陽",
+        "lots": -40,
+        "money": -0.12,
+        "chg": 0.52,
         "new": false,
         "clear": false
       }
