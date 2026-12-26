@@ -304,20 +304,20 @@
     "base": "2026-12-23",
     "buy": [
       {
-        "code": "3491",
-        "name": "昇達科",
-        "lots": 12,
-        "money": 0.19,
-        "chg": 1.64,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2049",
         "name": "上銀",
         "lots": 49,
         "money": 0.19,
         "chg": 4.09,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3491",
+        "name": "昇達科",
+        "lots": 12,
+        "money": 0.19,
+        "chg": 1.64,
         "new": false,
         "clear": false
       },
@@ -331,20 +331,20 @@
         "clear": false
       },
       {
-        "code": "3023",
-        "name": "信邦",
-        "lots": 36,
-        "money": 0.12,
-        "chg": -1.75,
-        "new": true,
-        "clear": false
-      },
-      {
         "code": "3036",
         "name": "文曄",
         "lots": 57,
         "money": 0.12,
         "chg": 8.33,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "3023",
+        "name": "信邦",
+        "lots": 36,
+        "money": 0.12,
+        "chg": -1.75,
         "new": true,
         "clear": false
       },
