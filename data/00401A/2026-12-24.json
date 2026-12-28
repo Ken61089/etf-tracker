@@ -344,7 +344,7 @@
         "name": "中砂",
         "lots": 34,
         "money": 0.19,
-        "chg": 0.17,
+        "chg": -0.52,
         "new": true,
         "clear": false
       },
@@ -353,18 +353,18 @@
         "name": "華固",
         "lots": 101,
         "money": 0.12,
-        "chg": 2.17,
+        "chg": -6.38,
         "new": false,
         "clear": false
       }
     ],
     "sell": [
       {
-        "code": "2886",
-        "name": "兆豐金",
-        "lots": -272,
+        "code": "1477",
+        "name": "聚陽",
+        "lots": -40,
         "money": -0.12,
-        "chg": 0.0,
+        "chg": -1.03,
         "new": false,
         "clear": false
       },
@@ -373,16 +373,16 @@
         "name": "臻鼎-KY",
         "lots": -45,
         "money": -0.12,
-        "chg": 0.77,
+        "chg": -1.52,
         "new": false,
         "clear": false
       },
       {
-        "code": "1477",
-        "name": "聚陽",
-        "lots": -40,
+        "code": "2886",
+        "name": "兆豐金",
+        "lots": -272,
         "money": -0.12,
-        "chg": 0.52,
+        "chg": -0.94,
         "new": false,
         "clear": false
       }
