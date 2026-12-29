@@ -2,257 +2,873 @@
   "etfid": "00993A",
   "fund_name": "主動安聯台灣",
   "data_date": "2026-12-29",
+  "source": "xiaoyu",
+  "lot_precision": true,
   "holdings": {
-    "2330": {
-      "name": "台積電",
-      "pct": 12.36,
-      "shares": 405000
-    },
-    "2383": {
-      "name": "台光電",
-      "pct": 8.05,
-      "shares": 163000
-    },
-    "3443": {
-      "name": "創意",
-      "pct": 5.1,
-      "shares": 54000
-    },
-    "3105": {
-      "name": "穩懋",
-      "pct": 5.01,
-      "shares": 609000
-    },
-    "2454": {
-      "name": "聯發科",
-      "pct": 4.66,
-      "shares": 89000
-    },
-    "3653": {
-      "name": "健策",
-      "pct": 3.62,
-      "shares": 46000
-    },
-    "3017": {
-      "name": "奇鋐",
-      "pct": 3.51,
-      "shares": 98000
-    },
-    "3037": {
-      "name": "欣興",
-      "pct": 3.49,
-      "shares": 403000
-    },
-    "3529": {
-      "name": "力旺",
-      "pct": 3.3,
-      "shares": 58000
-    },
-    "3711": {
-      "name": "日月光投控",
-      "pct": 3.17,
-      "shares": 427000
-    },
-    "3293": {
-      "name": "鈊象",
-      "pct": 2.82,
-      "shares": 242000
-    },
     "1303": {
       "name": "南亞",
       "pct": 2.34,
-      "shares": 862000
-    },
-    "2059": {
-      "name": "川湖",
-      "pct": 2.3,
-      "shares": 25000
-    },
-    "3189": {
-      "name": "景碩",
-      "pct": 2.12,
-      "shares": 380000
-    },
-    "2345": {
-      "name": "智邦",
-      "pct": 1.98,
-      "shares": 81000
-    },
-    "6213": {
-      "name": "聯茂",
-      "pct": 1.92,
-      "shares": 316000
-    },
-    "3008": {
-      "name": "大立光",
-      "pct": 1.7,
-      "shares": 28000
-    },
-    "6223": {
-      "name": "旺矽",
-      "pct": 1.52,
-      "shares": 34000
-    },
-    "2308": {
-      "name": "台達電",
-      "pct": 1.08,
-      "shares": 69000
-    },
-    "2408": {
-      "name": "南亞科",
-      "pct": 1.05,
-      "shares": 255000
-    },
-    "6285": {
-      "name": "啟碁",
-      "pct": 0.99,
-      "shares": 261000
+      "shares": 862000,
+      "price": 190.0
     },
     "3702": {
       "name": "大聯大",
       "pct": 0.96,
-      "shares": 734000
+      "shares": 734000,
+      "price": 91.7
     },
-    "5274": {
-      "name": "信驊",
-      "pct": 0.94,
-      "shares": 6600
-    },
-    "3406": {
-      "name": "玉晶光",
-      "pct": 0.89,
-      "shares": 89000
-    },
-    "2455": {
-      "name": "全新",
-      "pct": 0.87,
-      "shares": 214000
-    },
-    "3491": {
-      "name": "昇達科",
-      "pct": 0.85,
-      "shares": 40000
-    },
-    "3081": {
-      "name": "聯亞",
-      "pct": 0.83,
-      "shares": 42000
-    },
-    "3044": {
-      "name": "健鼎",
-      "pct": 0.83,
-      "shares": 117000
-    },
-    "6139": {
-      "name": "亞翔",
-      "pct": 0.82,
-      "shares": 93000
-    },
-    "6531": {
-      "name": "愛普*",
-      "pct": 0.82,
-      "shares": 131000
-    },
-    "2368": {
-      "name": "金像電",
-      "pct": 0.75,
-      "shares": 82000
-    },
-    "2376": {
-      "name": "技嘉",
-      "pct": 0.69,
-      "shares": 187000
-    },
-    "7750": {
-      "name": "新代",
-      "pct": 0.69,
-      "shares": 30000
-    },
-    "2395": {
-      "name": "研華",
-      "pct": 0.68,
-      "shares": 57000
-    },
-    "2379": {
-      "name": "瑞昱",
-      "pct": 0.66,
-      "shares": 51000
-    },
-    "8996": {
-      "name": "高力",
-      "pct": 0.59,
-      "shares": 33000
-    },
-    "6805": {
-      "name": "富世達",
-      "pct": 0.57,
-      "shares": 30000
-    },
-    "2637": {
-      "name": "慧洋-KY",
-      "pct": 0.55,
-      "shares": 441000
-    },
-    "6446": {
-      "name": "藥華藥",
-      "pct": 0.52,
-      "shares": 25000
-    },
-    "6782": {
-      "name": "視陽",
-      "pct": 0.46,
-      "shares": 93000
+    "3105": {
+      "name": "穩懋",
+      "pct": 5.01,
+      "shares": 609000,
+      "price": 577.0
     },
     "5904": {
       "name": "寶雅*",
       "pct": 0.44,
-      "shares": 500000
+      "shares": 500000,
+      "price": 61.3
     },
-    "2301": {
-      "name": "光寶科",
-      "pct": 0.44,
-      "shares": 133000
+    "2637": {
+      "name": "慧洋-KY",
+      "pct": 0.55,
+      "shares": 441000,
+      "price": 88.2
     },
-    "6526": {
-      "name": "達發",
-      "pct": 0.43,
-      "shares": 33000
+    "3711": {
+      "name": "日月光投控",
+      "pct": 3.17,
+      "shares": 427000,
+      "price": 520.0
     },
-    "1560": {
-      "name": "中砂",
-      "pct": 0.39,
-      "shares": 46000
+    "2330": {
+      "name": "台積電",
+      "pct": 12.36,
+      "shares": 405000,
+      "price": 2140.0
     },
-    "2727": {
-      "name": "王品",
-      "pct": 0.38,
-      "shares": 118000
+    "3037": {
+      "name": "欣興",
+      "pct": 3.49,
+      "shares": 403000,
+      "price": 608.0
     },
-    "3036": {
-      "name": "文曄",
-      "pct": 0.38,
-      "shares": 122000
+    "3189": {
+      "name": "景碩",
+      "pct": 2.12,
+      "shares": 380000,
+      "price": 391.5
     },
-    "3023": {
-      "name": "信邦",
-      "pct": 0.36,
-      "shares": 77000
+    "6213": {
+      "name": "聯茂",
+      "pct": 1.92,
+      "shares": 316000,
+      "price": 425.0
+    },
+    "6285": {
+      "name": "啟碁",
+      "pct": 0.99,
+      "shares": 261000,
+      "price": 265.0
+    },
+    "2408": {
+      "name": "南亞科",
+      "pct": 1.05,
+      "shares": 255000,
+      "price": 287.5
+    },
+    "3293": {
+      "name": "鈊象",
+      "pct": 2.82,
+      "shares": 242000,
+      "price": 818.0
+    },
+    "2455": {
+      "name": "全新",
+      "pct": 0.87,
+      "shares": 214000,
+      "price": 284.0
+    },
+    "2376": {
+      "name": "技嘉",
+      "pct": 0.69,
+      "shares": 187000,
+      "price": 260.0
     },
     "3045": {
       "name": "台灣大",
       "pct": 0.31,
-      "shares": 174000
+      "shares": 174000,
+      "price": 126.0
     },
-    "5434": {
-      "name": "崇越",
-      "pct": 0.31,
-      "shares": 52000
+    "2383": {
+      "name": "台光電",
+      "pct": 8.05,
+      "shares": 163000,
+      "price": 3465.0
+    },
+    "2301": {
+      "name": "光寶科",
+      "pct": 0.44,
+      "shares": 133000,
+      "price": 230.0
+    },
+    "6531": {
+      "name": "愛普*",
+      "pct": 0.82,
+      "shares": 131000,
+      "price": 439.5
+    },
+    "3036": {
+      "name": "文曄",
+      "pct": 0.38,
+      "shares": 122000,
+      "price": 217.5
+    },
+    "2727": {
+      "name": "王品",
+      "pct": 0.38,
+      "shares": 118000,
+      "price": 224.5
+    },
+    "3044": {
+      "name": "健鼎",
+      "pct": 0.83,
+      "shares": 117000,
+      "price": 499.0
+    },
+    "3017": {
+      "name": "奇鋐",
+      "pct": 3.51,
+      "shares": 98000,
+      "price": 2510.0
+    },
+    "6139": {
+      "name": "亞翔",
+      "pct": 0.82,
+      "shares": 93000,
+      "price": 616.0
+    },
+    "6782": {
+      "name": "視陽",
+      "pct": 0.46,
+      "shares": 93000,
+      "price": 346.5
+    },
+    "2454": {
+      "name": "聯發科",
+      "pct": 4.66,
+      "shares": 89000,
+      "price": 3675.0
+    },
+    "3406": {
+      "name": "玉晶光",
+      "pct": 0.89,
+      "shares": 89000,
+      "price": 702.0
+    },
+    "2368": {
+      "name": "金像電",
+      "pct": 0.75,
+      "shares": 82000,
+      "price": 639.0
+    },
+    "2345": {
+      "name": "智邦",
+      "pct": 1.98,
+      "shares": 81000,
+      "price": 1710.0
+    },
+    "3023": {
+      "name": "信邦",
+      "pct": 0.36,
+      "shares": 77000,
+      "price": 323.5
     },
     "8016": {
       "name": "矽創",
       "pct": 0.28,
-      "shares": 74000
+      "shares": 74000,
+      "price": 261.0
+    },
+    "2308": {
+      "name": "台達電",
+      "pct": 1.08,
+      "shares": 69000,
+      "price": 1100.0
+    },
+    "3529": {
+      "name": "力旺",
+      "pct": 3.3,
+      "shares": 58000,
+      "price": 3985.0
+    },
+    "2395": {
+      "name": "研華",
+      "pct": 0.68,
+      "shares": 57000,
+      "price": 838.0
+    },
+    "3443": {
+      "name": "創意",
+      "pct": 5.1,
+      "shares": 54000,
+      "price": 6625.0
+    },
+    "5434": {
+      "name": "崇越",
+      "pct": 0.31,
+      "shares": 52000,
+      "price": 417.5
+    },
+    "2379": {
+      "name": "瑞昱",
+      "pct": 0.66,
+      "shares": 51000,
+      "price": 910.0
+    },
+    "1560": {
+      "name": "中砂",
+      "pct": 0.39,
+      "shares": 46000,
+      "price": 595.0
+    },
+    "3653": {
+      "name": "健策",
+      "pct": 3.62,
+      "shares": 46000,
+      "price": 5515.0
+    },
+    "3081": {
+      "name": "聯亞",
+      "pct": 0.83,
+      "shares": 42000,
+      "price": 1390.0
+    },
+    "3491": {
+      "name": "昇達科",
+      "pct": 0.85,
+      "shares": 40000,
+      "price": 1490.0
+    },
+    "6223": {
+      "name": "旺矽",
+      "pct": 1.52,
+      "shares": 34000,
+      "price": 3130.0
+    },
+    "6526": {
+      "name": "達發",
+      "pct": 0.43,
+      "shares": 33000,
+      "price": 916.0
+    },
+    "8996": {
+      "name": "高力",
+      "pct": 0.59,
+      "shares": 33000,
+      "price": 1245.0
+    },
+    "6805": {
+      "name": "富世達",
+      "pct": 0.57,
+      "shares": 30000,
+      "price": 1335.0
+    },
+    "7750": {
+      "name": "新代",
+      "pct": 0.69,
+      "shares": 30000,
+      "price": 1605.0
+    },
+    "3008": {
+      "name": "大立光",
+      "pct": 1.7,
+      "shares": 28000,
+      "price": 4255.0
+    },
+    "2059": {
+      "name": "川湖",
+      "pct": 2.3,
+      "shares": 25000,
+      "price": 6455.0
+    },
+    "6446": {
+      "name": "藥華藥",
+      "pct": 0.52,
+      "shares": 25000,
+      "price": 1460.0
+    },
+    "5274": {
+      "name": "信驊",
+      "pct": 0.94,
+      "shares": 7000,
+      "price": 9995.0
     }
   },
-  "source": "moneydj"
+  "xy_d1": {
+    "base": "2026-12-28",
+    "buy": [
+      {
+        "code": "3529",
+        "name": "力旺",
+        "lots": 58,
+        "money": 2.27,
+        "chg": 4.18,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "3293",
+        "name": "鈊象",
+        "lots": 242,
+        "money": 1.97,
+        "chg": 2.89,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "2454",
+        "name": "聯發科",
+        "lots": 50,
+        "money": 1.82,
+        "chg": 5.76,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6213",
+        "name": "聯茂",
+        "lots": 316,
+        "money": 1.34,
+        "chg": 3.66,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "2345",
+        "name": "智邦",
+        "lots": 50,
+        "money": 0.84,
+        "chg": 4.59,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3008",
+        "name": "大立光",
+        "lots": 17,
+        "money": 0.73,
+        "chg": 4.8,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6139",
+        "name": "亞翔",
+        "lots": 93,
+        "money": 0.57,
+        "chg": 2.84,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "6531",
+        "name": "愛普*",
+        "lots": 131,
+        "money": 0.57,
+        "chg": 6.29,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "3017",
+        "name": "奇鋐",
+        "lots": 20,
+        "money": 0.5,
+        "chg": 3.08,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "lots": 46,
+        "money": 0.5,
+        "chg": 5.26,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2376",
+        "name": "技嘉",
+        "lots": 187,
+        "money": 0.48,
+        "chg": 3.79,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "2379",
+        "name": "瑞昱",
+        "lots": 51,
+        "money": 0.46,
+        "chg": 2.25,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "3653",
+        "name": "健策",
+        "lots": 8,
+        "money": 0.44,
+        "chg": 7.71,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2637",
+        "name": "慧洋-KY",
+        "lots": 441,
+        "money": 0.39,
+        "chg": 1.5,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "3443",
+        "name": "創意",
+        "lots": 6,
+        "money": 0.39,
+        "chg": 9.96,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2455",
+        "name": "全新",
+        "lots": 140,
+        "money": 0.39,
+        "chg": 9.86,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "7750",
+        "name": "新代",
+        "lots": 23,
+        "money": 0.37,
+        "chg": 4.56,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3702",
+        "name": "大聯大",
+        "lots": 400,
+        "money": 0.37,
+        "chg": -3.78,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3044",
+        "name": "健鼎",
+        "lots": 70,
+        "money": 0.35,
+        "chg": 3.85,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6782",
+        "name": "視陽",
+        "lots": 93,
+        "money": 0.32,
+        "chg": -0.86,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "2301",
+        "name": "光寶科",
+        "lots": 133,
+        "money": 0.31,
+        "chg": 6.73,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "5904",
+        "name": "寶雅*",
+        "lots": 500,
+        "money": 0.3,
+        "chg": 3.37,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "6526",
+        "name": "達發",
+        "lots": 33,
+        "money": 0.3,
+        "chg": 4.33,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "1560",
+        "name": "中砂",
+        "lots": 46,
+        "money": 0.27,
+        "chg": 4.39,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "2727",
+        "name": "王品",
+        "lots": 118,
+        "money": 0.26,
+        "chg": 1.13,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "lots": 93,
+        "money": 0.25,
+        "chg": 1.15,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3023",
+        "name": "信邦",
+        "lots": 77,
+        "money": 0.24,
+        "chg": 4.69,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "5434",
+        "name": "崇越",
+        "lots": 52,
+        "money": 0.22,
+        "chg": 0.6,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "3045",
+        "name": "台灣大",
+        "lots": 174,
+        "money": 0.22,
+        "chg": 1.61,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "8016",
+        "name": "矽創",
+        "lots": 74,
+        "money": 0.19,
+        "chg": 3.16,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "3036",
+        "name": "文曄",
+        "lots": 28,
+        "money": 0.06,
+        "chg": -2.9,
+        "new": false,
+        "clear": false
+      }
+    ],
+    "sell": [
+      {
+        "code": "3491",
+        "name": "昇達科",
+        "lots": -245,
+        "money": -3.7,
+        "chg": -1.0,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3665",
+        "name": "貿聯-KY",
+        "lots": -137,
+        "money": -1.64,
+        "chg": 6.64,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "2344",
+        "name": "華邦電",
+        "lots": -1462,
+        "money": -1.46,
+        "chg": 5.18,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "8046",
+        "name": "南電",
+        "lots": -269,
+        "money": -1.31,
+        "chg": 9.92,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "8299",
+        "name": "群聯",
+        "lots": -63,
+        "money": -1.11,
+        "chg": 8.18,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "lots": -190,
+        "money": -1.07,
+        "chg": 9.9,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2408",
+        "name": "南亞科",
+        "lots": -354,
+        "money": -1.0,
+        "chg": 6.48,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6505",
+        "name": "台塑化",
+        "lots": -1073,
+        "money": -0.83,
+        "chg": 6.41,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "3189",
+        "name": "景碩",
+        "lots": -200,
+        "money": -0.77,
+        "chg": 9.97,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "1303",
+        "name": "南亞",
+        "lots": -264,
+        "money": -0.5,
+        "chg": 5.26,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "5274",
+        "name": "信驊",
+        "lots": -5,
+        "money": -0.49,
+        "chg": 4.06,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3711",
+        "name": "日月光投控",
+        "lots": -92,
+        "money": -0.48,
+        "chg": 4.42,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6274",
+        "name": "台燿",
+        "lots": -80,
+        "money": -0.44,
+        "chg": 8.61,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "2383",
+        "name": "台光電",
+        "lots": -12,
+        "money": -0.41,
+        "chg": 8.79,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6223",
+        "name": "旺矽",
+        "lots": -13,
+        "money": -0.41,
+        "chg": 6.1,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "lots": -460,
+        "money": -0.39,
+        "chg": 3.92,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "4958",
+        "name": "臻鼎-KY",
+        "lots": -141,
+        "money": -0.38,
+        "chg": 4.64,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "3037",
+        "name": "欣興",
+        "lots": -60,
+        "money": -0.36,
+        "chg": 9.95,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3231",
+        "name": "緯創",
+        "lots": -236,
+        "money": -0.35,
+        "chg": 3.07,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "2049",
+        "name": "上銀",
+        "lots": -77,
+        "money": -0.31,
+        "chg": 3.51,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "2395",
+        "name": "研華",
+        "lots": -33,
+        "money": -0.27,
+        "chg": 3.97,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6669",
+        "name": "緯穎",
+        "lots": -16,
+        "money": -0.26,
+        "chg": 3.47,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "2885",
+        "name": "元大金",
+        "lots": -439,
+        "money": -0.26,
+        "chg": 2.44,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "2883",
+        "name": "凱基金",
+        "lots": -644,
+        "money": -0.19,
+        "chg": 1.94,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "2368",
+        "name": "金像電",
+        "lots": -29,
+        "money": -0.18,
+        "chg": 5.97,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6510",
+        "name": "精測",
+        "lots": -10,
+        "money": -0.17,
+        "chg": 4.18,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "2027",
+        "name": "大成鋼",
+        "lots": -343,
+        "money": -0.16,
+        "chg": 1.08,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "3081",
+        "name": "聯亞",
+        "lots": -11,
+        "money": -0.15,
+        "chg": 5.3,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "8021",
+        "name": "尖點",
+        "lots": -64,
+        "money": -0.13,
+        "chg": 8.03,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "2603",
+        "name": "長榮",
+        "lots": -46,
+        "money": -0.12,
+        "chg": 2.15,
+        "new": false,
+        "clear": true
+      },
+      {
+        "code": "2881",
+        "name": "富邦金",
+        "lots": -89,
+        "money": -0.11,
+        "chg": 3.27,
+        "new": false,
+        "clear": true
+      }
+    ]
+  }
 }
