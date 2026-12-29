@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 04:27",
+  "generated_at": "2026-12-29 08:04",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -371,30 +371,6 @@
         "sell_count": 1
       },
       {
-        "ticker": "6510",
-        "name": "精測",
-        "buyers": [
-          {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": 120000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00982A",
-            "fund_name": "主動群益台灣強棒",
-            "delta": -50000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 1
-      },
-      {
         "ticker": "3105",
         "name": "穩懋",
         "buyers": [
@@ -435,6 +411,30 @@
             "etfid": "00401A",
             "fund_name": "主動摩根台灣鑫收",
             "delta": -15000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "6510",
+        "name": "精測",
+        "buyers": [
+          {
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": 120000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00982A",
+            "fund_name": "主動群益台灣強棒",
+            "delta": -50000,
             "is_new": false,
             "is_removed": false
           }
@@ -209775,12 +209775,21 @@
           "etfs": []
         },
         {
+          "ticker": "2610",
+          "name": "華航",
+          "lots": 1850,
+          "close": 20.75,
+          "chg": "-0.2",
+          "rank": 25,
+          "etfs": []
+        },
+        {
           "ticker": "2316",
           "name": "楠梓電",
           "lots": 1850,
           "close": 157.5,
           "chg": "0.5",
-          "rank": 25,
+          "rank": 26,
           "etfs": [
             {
               "fund_name": "主動群益台灣強棒",
@@ -209789,15 +209798,6 @@
               "is_removed": false
             }
           ]
-        },
-        {
-          "ticker": "2610",
-          "name": "華航",
-          "lots": 1850,
-          "close": 20.75,
-          "chg": "-0.2",
-          "rank": 26,
-          "etfs": []
         },
         {
           "ticker": "0050",
@@ -211603,7 +211603,7 @@
           "lots": 1850,
           "close": 157.5,
           "chg": "0.5",
-          "rank": 25,
+          "rank": 26,
           "etfs": [
             {
               "fund_name": "主動群益台灣強棒",
