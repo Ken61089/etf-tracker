@@ -334,20 +334,20 @@
     "base": "2026-12-28",
     "buy": [
       {
-        "code": "2881",
-        "name": "富邦金",
-        "lots": 96,
-        "money": 0.12,
-        "chg": 3.27,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "1560",
         "name": "中砂",
         "lots": 21,
         "money": 0.12,
         "chg": 4.39,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2881",
+        "name": "富邦金",
+        "lots": 96,
+        "money": 0.12,
+        "chg": 3.27,
         "new": false,
         "clear": false
       },

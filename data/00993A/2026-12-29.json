@@ -364,15 +364,6 @@
         "clear": false
       },
       {
-        "code": "6139",
-        "name": "亞翔",
-        "lots": 93,
-        "money": 0.57,
-        "chg": 2.84,
-        "new": true,
-        "clear": false
-      },
-      {
         "code": "6531",
         "name": "愛普*",
         "lots": 131,
@@ -382,12 +373,12 @@
         "clear": false
       },
       {
-        "code": "3017",
-        "name": "奇鋐",
-        "lots": 20,
-        "money": 0.5,
-        "chg": 3.08,
-        "new": false,
+        "code": "6139",
+        "name": "亞翔",
+        "lots": 93,
+        "money": 0.57,
+        "chg": 2.84,
+        "new": true,
         "clear": false
       },
       {
@@ -396,6 +387,15 @@
         "lots": 46,
         "money": 0.5,
         "chg": 5.26,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3017",
+        "name": "奇鋐",
+        "lots": 20,
+        "money": 0.5,
+        "chg": 3.08,
         "new": false,
         "clear": false
       },
@@ -427,21 +427,21 @@
         "clear": false
       },
       {
-        "code": "2637",
-        "name": "慧洋-KY",
-        "lots": 441,
-        "money": 0.39,
-        "chg": 1.5,
-        "new": true,
-        "clear": false
-      },
-      {
         "code": "3443",
         "name": "創意",
         "lots": 6,
         "money": 0.39,
         "chg": 9.96,
         "new": false,
+        "clear": false
+      },
+      {
+        "code": "2637",
+        "name": "慧洋-KY",
+        "lots": 441,
+        "money": 0.39,
+        "chg": 1.5,
+        "new": true,
         "clear": false
       },
       {
@@ -499,20 +499,20 @@
         "clear": false
       },
       {
-        "code": "5904",
-        "name": "寶雅*",
-        "lots": 500,
-        "money": 0.3,
-        "chg": 3.37,
-        "new": true,
-        "clear": false
-      },
-      {
         "code": "6526",
         "name": "達發",
         "lots": 33,
         "money": 0.3,
         "chg": 4.33,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "5904",
+        "name": "寶雅*",
+        "lots": 500,
+        "money": 0.3,
+        "chg": 3.37,
         "new": true,
         "clear": false
       },
@@ -553,20 +553,20 @@
         "clear": false
       },
       {
-        "code": "5434",
-        "name": "崇越",
-        "lots": 52,
-        "money": 0.22,
-        "chg": 0.6,
-        "new": true,
-        "clear": false
-      },
-      {
         "code": "3045",
         "name": "台灣大",
         "lots": 174,
         "money": 0.22,
         "chg": 1.61,
+        "new": true,
+        "clear": false
+      },
+      {
+        "code": "5434",
+        "name": "崇越",
+        "lots": 52,
+        "money": 0.22,
+        "chg": 0.6,
         "new": true,
         "clear": false
       },
@@ -708,20 +708,20 @@
         "clear": true
       },
       {
-        "code": "2383",
-        "name": "台光電",
-        "lots": -12,
-        "money": -0.41,
-        "chg": 8.79,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "6223",
         "name": "旺矽",
         "lots": -13,
         "money": -0.41,
         "chg": 6.1,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2383",
+        "name": "台光電",
+        "lots": -12,
+        "money": -0.41,
+        "chg": 8.79,
         "new": false,
         "clear": false
       },
