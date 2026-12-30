@@ -1,0 +1,38 @@
+{
+  "etfid": "00990A",
+  "fund_name": "主動元大AI新經濟",
+  "data_date": "2026-12-29",
+  "source": "xiaoyu",
+  "lot_precision": true,
+  "holdings": {
+    "2330": {
+      "name": "台積電",
+      "pct": 3.07,
+      "shares": 385000,
+      "price": 2140.0
+    },
+    "8996": {
+      "name": "高力",
+      "pct": 0.85,
+      "shares": 184000,
+      "price": 1245.0
+    },
+    "2454": {
+      "name": "聯發科",
+      "pct": 1.11,
+      "shares": 81000,
+      "price": 3675.0
+    },
+    "3443": {
+      "name": "創意",
+      "pct": 0.54,
+      "shares": 22000,
+      "price": 6625.0
+    }
+  },
+  "xy_d1": {
+    "base": "2026-12-28",
+    "buy": [],
+    "sell": []
+  }
+}
