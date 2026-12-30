@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 19:30",
+  "generated_at": "2026-12-30 20:31",
   "consensus": {
     "has_data": true,
     "threshold": 2,
@@ -63,28 +63,6 @@
         ]
       },
       {
-        "ticker": "2379",
-        "name": "瑞昱",
-        "count": 2,
-        "flag_count": 1,
-        "etfs": [
-          {
-            "etfid": "00403A",
-            "fund_name": "主動統一升級50",
-            "delta": 100000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": 51000,
-            "is_new": true,
-            "is_removed": false
-          }
-        ]
-      },
-      {
         "ticker": "6488",
         "name": "環球晶",
         "count": 2,
@@ -107,94 +85,6 @@
         ]
       },
       {
-        "ticker": "2376",
-        "name": "技嘉",
-        "count": 2,
-        "flag_count": 1,
-        "etfs": [
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": 187000,
-            "is_new": true,
-            "is_removed": false
-          },
-          {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": 89000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
-      },
-      {
-        "ticker": "3293",
-        "name": "鈊象",
-        "count": 2,
-        "flag_count": 1,
-        "etfs": [
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": 242000,
-            "is_new": true,
-            "is_removed": false
-          },
-          {
-            "etfid": "00991A",
-            "fund_name": "主動復華未來50",
-            "delta": 30000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
-      },
-      {
-        "ticker": "3529",
-        "name": "力旺",
-        "count": 2,
-        "flag_count": 1,
-        "etfs": [
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": 58000,
-            "is_new": true,
-            "is_removed": false
-          },
-          {
-            "etfid": "00996A",
-            "fund_name": "主動兆豐台灣豐收",
-            "delta": 8000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
-      },
-      {
-        "ticker": "1560",
-        "name": "中砂",
-        "count": 2,
-        "flag_count": 1,
-        "etfs": [
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": 46000,
-            "is_new": true,
-            "is_removed": false
-          },
-          {
-            "etfid": "00996A",
-            "fund_name": "主動兆豐台灣豐收",
-            "delta": 13000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
-      },
-      {
         "ticker": "2345",
         "name": "智邦",
         "count": 2,
@@ -210,7 +100,29 @@
           {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
-            "delta": 50000,
+            "delta": 4000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ]
+      },
+      {
+        "ticker": "2379",
+        "name": "瑞昱",
+        "count": 2,
+        "flag_count": 0,
+        "etfs": [
+          {
+            "etfid": "00403A",
+            "fund_name": "主動統一升級50",
+            "delta": 100000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": 4000,
             "is_new": false,
             "is_removed": false
           }
@@ -254,7 +166,7 @@
           {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
-            "delta": 46000,
+            "delta": 4000,
             "is_new": false,
             "is_removed": false
           }
@@ -276,7 +188,29 @@
           {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
-            "delta": 8000,
+            "delta": 2000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ]
+      },
+      {
+        "ticker": "2376",
+        "name": "技嘉",
+        "count": 2,
+        "flag_count": 0,
+        "etfs": [
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": 89000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": 14000,
             "is_new": false,
             "is_removed": false
           }
@@ -298,29 +232,51 @@
           {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
-            "delta": 70000,
+            "delta": 7000,
             "is_new": false,
             "is_removed": false
           }
         ]
       },
       {
-        "ticker": "6285",
-        "name": "啟碁",
+        "ticker": "3293",
+        "name": "鈊象",
         "count": 2,
         "flag_count": 0,
         "etfs": [
           {
-            "etfid": "00996A",
-            "fund_name": "主動兆豐台灣豐收",
-            "delta": 148000,
+            "etfid": "00991A",
+            "fund_name": "主動復華未來50",
+            "delta": 30000,
             "is_new": false,
             "is_removed": false
           },
           {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
-            "delta": 93000,
+            "delta": 18000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ]
+      },
+      {
+        "ticker": "3529",
+        "name": "力旺",
+        "count": 2,
+        "flag_count": 0,
+        "etfs": [
+          {
+            "etfid": "00996A",
+            "fund_name": "主動兆豐台灣豐收",
+            "delta": 8000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": 4000,
             "is_new": false,
             "is_removed": false
           }
@@ -328,86 +284,6 @@
       }
     ],
     "sell": [
-      {
-        "ticker": "5274",
-        "name": "信驊",
-        "count": 3,
-        "flag_count": 1,
-        "etfs": [
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -5000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00994A",
-            "fund_name": "主動第一金台股優",
-            "delta": -5000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00408A",
-            "fund_name": "主動第一金優股息",
-            "delta": -1000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ]
-      },
-      {
-        "ticker": "6223",
-        "name": "旺矽",
-        "count": 3,
-        "flag_count": 0,
-        "etfs": [
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -13000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00994A",
-            "fund_name": "主動第一金台股優",
-            "delta": -5000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00408A",
-            "fund_name": "主動第一金優股息",
-            "delta": -3000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
-      },
-      {
-        "ticker": "3231",
-        "name": "緯創",
-        "count": 2,
-        "flag_count": 1,
-        "etfs": [
-          {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": -1500000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -236000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ]
-      },
       {
         "ticker": "2383",
         "name": "台光電",
@@ -431,66 +307,66 @@
         ]
       },
       {
-        "ticker": "6669",
-        "name": "緯穎",
+        "ticker": "5274",
+        "name": "信驊",
         "count": 2,
         "flag_count": 1,
         "etfs": [
           {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -16000,
+            "etfid": "00994A",
+            "fund_name": "主動第一金台股優",
+            "delta": -5000,
             "is_new": false,
-            "is_removed": true
+            "is_removed": false
           },
           {
-            "etfid": "00412A",
-            "fund_name": "主動安聯亞半導體",
+            "etfid": "00408A",
+            "fund_name": "主動第一金優股息",
             "delta": -1000,
             "is_new": false,
-            "is_removed": false
-          }
-        ]
-      },
-      {
-        "ticker": "4958",
-        "name": "臻鼎-KY",
-        "count": 2,
-        "flag_count": 1,
-        "etfs": [
-          {
-            "etfid": "00996A",
-            "fund_name": "主動兆豐台灣豐收",
-            "delta": -177000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -141000,
-            "is_new": false,
             "is_removed": true
           }
         ]
       },
       {
-        "ticker": "3711",
-        "name": "日月光投控",
+        "ticker": "6223",
+        "name": "旺矽",
         "count": 2,
         "flag_count": 0,
         "etfs": [
           {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": -445000,
+            "etfid": "00994A",
+            "fund_name": "主動第一金台股優",
+            "delta": -5000,
             "is_new": false,
             "is_removed": false
           },
           {
+            "etfid": "00408A",
+            "fund_name": "主動第一金優股息",
+            "delta": -3000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ]
+      },
+      {
+        "ticker": "3406",
+        "name": "玉晶光",
+        "count": 2,
+        "flag_count": 0,
+        "etfs": [
+          {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
-            "delta": -92000,
+            "delta": -15000,
+            "is_new": false,
+            "is_removed": false
+          },
+          {
+            "etfid": "00412A",
+            "fund_name": "主動安聯亞半導體",
+            "delta": -2000,
             "is_new": false,
             "is_removed": false
           }
@@ -521,44 +397,6 @@
     ],
     "diverge": [
       {
-        "ticker": "2603",
-        "name": "長榮",
-        "buyers": [
-          {
-            "etfid": "00991A",
-            "fund_name": "主動復華未來50",
-            "delta": 100000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00408A",
-            "fund_name": "主動第一金優股息",
-            "delta": 45000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00994A",
-            "fund_name": "主動第一金台股優",
-            "delta": 40000,
-            "is_new": true,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -46000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ],
-        "buy_count": 3,
-        "sell_count": 1
-      },
-      {
         "ticker": "3037",
         "name": "欣興",
         "buyers": [
@@ -588,7 +426,7 @@
           {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
-            "delta": -60000,
+            "delta": -10000,
             "is_new": false,
             "is_removed": false
           }
@@ -597,35 +435,35 @@
         "sell_count": 1
       },
       {
-        "ticker": "3036",
-        "name": "文曄",
+        "ticker": "2308",
+        "name": "台達電",
         "buyers": [
+          {
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": 170000,
+            "is_new": false,
+            "is_removed": false
+          },
           {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
-            "delta": 28000,
+            "delta": 4000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "sellers": [
           {
-            "etfid": "00985A",
-            "fund_name": "主動野村台灣50",
-            "delta": -957000,
+            "etfid": "00996A",
+            "fund_name": "主動兆豐台灣豐收",
+            "delta": -49000,
             "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00992A",
-            "fund_name": "主動群益科技創新",
-            "delta": -864000,
-            "is_new": false,
-            "is_removed": false
+            "is_removed": true
           }
         ],
-        "buy_count": 1,
-        "sell_count": 2
+        "buy_count": 2,
+        "sell_count": 1
       },
       {
         "ticker": "2383",
@@ -659,75 +497,37 @@
         "sell_count": 2
       },
       {
-        "ticker": "6669",
-        "name": "緯穎",
+        "ticker": "6805",
+        "name": "富世達",
         "buyers": [
           {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": 153000,
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": 14000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "sellers": [
           {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -16000,
-            "is_new": false,
-            "is_removed": true
-          },
-          {
-            "etfid": "00412A",
-            "fund_name": "主動安聯亞半導體",
-            "delta": -1000,
+            "etfid": "00403A",
+            "fund_name": "主動統一升級50",
+            "delta": -159000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "buy_count": 1,
-        "sell_count": 2
-      },
-      {
-        "ticker": "2308",
-        "name": "台達電",
-        "buyers": [
-          {
-            "etfid": "00406A",
-            "fund_name": "主動中信台灣收益",
-            "delta": 170000,
-            "is_new": false,
-            "is_removed": false
-          },
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": 46000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00996A",
-            "fund_name": "主動兆豐台灣豐收",
-            "delta": -49000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ],
-        "buy_count": 2,
         "sell_count": 1
       },
       {
-        "ticker": "6505",
-        "name": "台塑化",
+        "ticker": "3105",
+        "name": "穩懋",
         "buyers": [
           {
-            "etfid": "00403A",
-            "fund_name": "主動統一升級50",
-            "delta": 600000,
+            "etfid": "00996A",
+            "fund_name": "主動兆豐台灣豐收",
+            "delta": 34000,
             "is_new": false,
             "is_removed": false
           }
@@ -736,9 +536,33 @@
           {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
-            "delta": -1073000,
+            "delta": -100000,
             "is_new": false,
-            "is_removed": true
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "2059",
+        "name": "川湖",
+        "buyers": [
+          {
+            "etfid": "00410A",
+            "fund_name": "主動永豐科技趨勢",
+            "delta": 2000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": -6000,
+            "is_new": false,
+            "is_removed": false
           }
         ],
         "buy_count": 1,
@@ -751,7 +575,7 @@
           {
             "etfid": "00993A",
             "fund_name": "主動安聯台灣",
-            "delta": 400000,
+            "delta": 209000,
             "is_new": false,
             "is_removed": false
           }
@@ -761,30 +585,6 @@
             "etfid": "00985A",
             "fund_name": "主動野村台灣50",
             "delta": -1686000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 1,
-        "sell_count": 1
-      },
-      {
-        "ticker": "3017",
-        "name": "奇鋐",
-        "buyers": [
-          {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": 20000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00412A",
-            "fund_name": "主動安聯亞半導體",
-            "delta": -2000,
             "is_new": false,
             "is_removed": false
           }
@@ -817,24 +617,72 @@
         "sell_count": 1
       },
       {
-        "ticker": "3105",
-        "name": "穩懋",
+        "ticker": "6669",
+        "name": "緯穎",
         "buyers": [
           {
-            "etfid": "00996A",
-            "fund_name": "主動兆豐台灣豐收",
-            "delta": 34000,
+            "etfid": "00406A",
+            "fund_name": "主動中信台灣收益",
+            "delta": 153000,
             "is_new": false,
             "is_removed": false
           }
         ],
         "sellers": [
           {
-            "etfid": "00993A",
-            "fund_name": "主動安聯台灣",
-            "delta": -190000,
+            "etfid": "00412A",
+            "fund_name": "主動安聯亞半導體",
+            "delta": -1000,
             "is_new": false,
             "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "3017",
+        "name": "奇鋐",
+        "buyers": [
+          {
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": 13000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00412A",
+            "fund_name": "主動安聯亞半導體",
+            "delta": -2000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 1,
+        "sell_count": 1
+      },
+      {
+        "ticker": "6446",
+        "name": "藥華藥",
+        "buyers": [
+          {
+            "etfid": "00993A",
+            "fund_name": "主動安聯台灣",
+            "delta": 7000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00985A",
+            "fund_name": "主動野村台灣50",
+            "delta": -84000,
+            "is_new": false,
+            "is_removed": true
           }
         ],
         "buy_count": 1,
@@ -915,7 +763,7 @@
               "dmoney": null,
               "dpct": 0.19,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2330",
@@ -979,7 +827,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -992,7 +840,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.03,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 1
             },
             {
@@ -1018,7 +866,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.21,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -1058,7 +906,7 @@
               "dmoney": null,
               "dpct": -0.1,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "2454",
@@ -1070,7 +918,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.08,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -1174,7 +1022,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.07,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -1187,7 +1035,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -1213,7 +1061,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -1226,7 +1074,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.12,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -1239,7 +1087,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -1343,7 +1191,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -1486,7 +1334,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -14334,7 +14182,7 @@
               "dmoney": null,
               "dpct": 0.05,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2886",
@@ -14437,7 +14285,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -14516,7 +14364,7 @@
               "dmoney": 12.34,
               "dpct": 0.68,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2881",
@@ -14555,7 +14403,7 @@
               "dmoney": null,
               "dpct": -0.03,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2368",
@@ -14580,7 +14428,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.18,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -14593,7 +14441,7 @@
               "delta": 170000,
               "dmoney": 1.84,
               "dpct": 0.07,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 1
             },
             {
@@ -14606,7 +14454,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -14620,7 +14468,7 @@
               "dmoney": 3.34,
               "dpct": 0.06,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "2454",
@@ -14632,7 +14480,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.06,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -14736,7 +14584,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -14762,7 +14610,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.03,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -14775,7 +14623,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -14801,7 +14649,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -14840,7 +14688,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -14853,7 +14701,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.12,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -14918,7 +14766,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -14931,7 +14779,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -14945,7 +14793,7 @@
               "dmoney": null,
               "dpct": -0.06,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3661",
@@ -15036,7 +14884,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "5274",
@@ -29295,7 +29143,7 @@
               "dmoney": null,
               "dpct": 0.05,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2891",
@@ -29334,7 +29182,7 @@
               "dmoney": null,
               "dpct": 0.16,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2882",
@@ -29424,7 +29272,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.19,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -29463,7 +29311,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.09,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -29489,7 +29337,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.03,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -29502,7 +29350,7 @@
               "delta": 70000,
               "dmoney": 1.17,
               "dpct": 0.1,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -29516,7 +29364,7 @@
               "dmoney": null,
               "dpct": -0.07,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "3653",
@@ -29528,7 +29376,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.06,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -29606,7 +29454,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.18,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -29619,7 +29467,7 @@
               "delta": 100000,
               "dmoney": 0.92,
               "dpct": 0.09,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -29632,7 +29480,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -29671,7 +29519,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -29723,7 +29571,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -29801,7 +29649,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 1
             },
             {
@@ -29815,7 +29663,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3533",
@@ -29854,7 +29702,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "8299",
@@ -29879,7 +29727,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -29931,7 +29779,7 @@
               "delta": -159000,
               "dmoney": -2.08,
               "dpct": -0.19,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             }
           ]
@@ -42747,7 +42595,7 @@
               "dmoney": null,
               "dpct": 0.13,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2313",
@@ -42773,7 +42621,7 @@
               "dmoney": null,
               "dpct": 0.27,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3189",
@@ -42786,7 +42634,7 @@
               "dmoney": null,
               "dpct": 0.05,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3711",
@@ -42863,7 +42711,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.22,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -42876,7 +42724,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -42890,7 +42738,7 @@
               "dmoney": null,
               "dpct": -0.12,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "2454",
@@ -42902,7 +42750,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.13,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -42942,7 +42790,7 @@
               "dmoney": null,
               "dpct": -0.2,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "6223",
@@ -42967,7 +42815,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.06,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -42980,7 +42828,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -43006,7 +42854,7 @@
               "delta": 110000,
               "dmoney": 0.54,
               "dpct": 0.1,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -43032,7 +42880,7 @@
               "delta": 30000,
               "dmoney": 0.25,
               "dpct": 0.04,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -43214,7 +43062,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 1
             },
             {
@@ -43357,7 +43205,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -55881,7 +55729,7 @@
               "dmoney": null,
               "dpct": -0.13,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3702",
@@ -55893,7 +55741,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.04,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -55945,7 +55793,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.08,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -56062,7 +55910,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -56088,7 +55936,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -56101,7 +55949,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -56153,7 +56001,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.04,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -56180,7 +56028,7 @@
               "dmoney": null,
               "dpct": 0.03,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2351",
@@ -56244,7 +56092,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.17,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -56296,7 +56144,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.07,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -56322,7 +56170,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.03,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -56336,7 +56184,7 @@
               "dmoney": null,
               "dpct": -0.03,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "2327",
@@ -56388,7 +56236,7 @@
               "dmoney": 1.85,
               "dpct": 0.49,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3008",
@@ -56400,7 +56248,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -56440,7 +56288,7 @@
               "dmoney": null,
               "dpct": -0.06,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "7722",
@@ -56465,7 +56313,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -56517,7 +56365,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -56530,7 +56378,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -69999,7 +69847,7 @@
               "dmoney": null,
               "dpct": 0.06,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3037",
@@ -70012,7 +69860,7 @@
               "dmoney": null,
               "dpct": 0.16,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3231",
@@ -70089,7 +69937,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.1,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -70115,7 +69963,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -70129,7 +69977,7 @@
               "dmoney": null,
               "dpct": 0.02,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2330",
@@ -70206,7 +70054,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -70219,7 +70067,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.17,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -70232,7 +70080,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -70285,7 +70133,7 @@
               "dmoney": null,
               "dpct": -0.08,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "3491",
@@ -70298,7 +70146,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "6213",
@@ -70310,7 +70158,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -70336,7 +70184,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.06,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -70388,7 +70236,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.05,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -70427,7 +70275,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -70441,7 +70289,7 @@
               "dmoney": null,
               "dpct": 0.01,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3443",
@@ -70453,7 +70301,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.15,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -70467,7 +70315,7 @@
               "dmoney": null,
               "dpct": -0.13,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2357",
@@ -70492,7 +70340,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.03,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -81657,7 +81505,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.09,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -81671,7 +81519,7 @@
               "dmoney": null,
               "dpct": 0.06,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2313",
@@ -81696,7 +81544,7 @@
               "delta": 89000,
               "dmoney": 0.23,
               "dpct": 0.09,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -81709,7 +81557,7 @@
               "delta": -1686000,
               "dmoney": -1.51,
               "dpct": -0.65,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -81775,7 +81623,7 @@
               "dmoney": null,
               "dpct": 0.14,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2330",
@@ -81918,7 +81766,7 @@
               "dmoney": null,
               "dpct": 0.02,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "6442",
@@ -81943,7 +81791,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -81956,7 +81804,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 1
             },
             {
@@ -81982,7 +81830,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.03,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -82009,7 +81857,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2383",
@@ -82022,7 +81870,7 @@
               "dmoney": null,
               "dpct": -0.03,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "7750",
@@ -82034,7 +81882,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.04,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -82047,7 +81895,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.05,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -82099,7 +81947,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.04,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -82112,7 +81960,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.04,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -82126,7 +81974,7 @@
               "dmoney": null,
               "dpct": -0.08,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3008",
@@ -82138,7 +81986,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -82152,7 +82000,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2603",
@@ -82190,7 +82038,7 @@
               "delta": -84000,
               "dmoney": -1.2,
               "dpct": -0.49,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             }
           ]
@@ -94791,7 +94639,7 @@
               "dmoney": null,
               "dpct": 0.03,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3711",
@@ -94816,7 +94664,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.03,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -94843,7 +94691,7 @@
               "dmoney": null,
               "dpct": 0.14,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2330",
@@ -94894,7 +94742,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.03,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -94907,7 +94755,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.2,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -94920,7 +94768,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.03,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 1
             },
             {
@@ -94933,7 +94781,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.08,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -94947,7 +94795,7 @@
               "dmoney": null,
               "dpct": -0.11,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "1476",
@@ -94998,7 +94846,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.03,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -95064,7 +94912,7 @@
               "dmoney": null,
               "dpct": -0.01,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3260",
@@ -95089,7 +94937,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -95103,7 +94951,7 @@
               "dmoney": null,
               "dpct": -0.02,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3653",
@@ -95115,7 +94963,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.04,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -95129,7 +94977,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3044",
@@ -95141,7 +94989,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -95154,7 +95002,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.16,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -95258,7 +95106,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -95271,7 +95119,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -95285,7 +95133,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3008",
@@ -95297,7 +95145,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -95310,7 +95158,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -95323,7 +95171,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -95349,7 +95197,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -95402,7 +95250,7 @@
               "dmoney": null,
               "dpct": -0.03,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             }
           ]
         },
@@ -107963,7 +107811,7 @@
               "dmoney": null,
               "dpct": 0.08,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3231",
@@ -107988,7 +107836,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -108002,7 +107850,7 @@
               "dmoney": null,
               "dpct": 0.18,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "4958",
@@ -108053,7 +107901,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.03,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 1
             },
             {
@@ -108067,7 +107915,7 @@
               "dmoney": null,
               "dpct": -0.04,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3167",
@@ -108092,7 +107940,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.16,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -108157,7 +108005,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -108171,7 +108019,7 @@
               "dmoney": null,
               "dpct": -0.06,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "3711",
@@ -108209,7 +108057,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -108222,7 +108070,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.03,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -108236,7 +108084,7 @@
               "dmoney": null,
               "dpct": 0.02,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "6669",
@@ -108274,7 +108122,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.07,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -108300,7 +108148,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.05,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -108313,7 +108161,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.04,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -108340,7 +108188,7 @@
               "dmoney": null,
               "dpct": -0.11,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3008",
@@ -108352,7 +108200,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -108365,7 +108213,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -108378,7 +108226,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.07,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -108417,7 +108265,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             }
           ]
@@ -117504,339 +117352,769 @@
     {
       "etfid": "00993A",
       "fund_name": "主動安聯台灣",
-      "aum": 70.1,
-      "data_date": "2026-12-29",
-      "prev_date": "2026-12-28",
+      "aum": 70.2,
+      "data_date": "2026-12-30",
+      "prev_date": "2026-12-29",
       "holdings_count": 50,
       "is_baseline": false,
-      "is_current": false,
+      "is_current": true,
       "source": "xiaoyu",
       "diff": {
-        "added": [
-          {
-            "ticker": "5904",
-            "name": "寶雅*",
-            "shares": 500000,
-            "pct": 0.44
-          },
-          {
-            "ticker": "2637",
-            "name": "慧洋-KY",
-            "shares": 441000,
-            "pct": 0.55
-          },
-          {
-            "ticker": "6213",
-            "name": "聯茂",
-            "shares": 316000,
-            "pct": 1.92
-          },
-          {
-            "ticker": "3293",
-            "name": "鈊象",
-            "shares": 242000,
-            "pct": 2.82
-          },
-          {
-            "ticker": "2376",
-            "name": "技嘉",
-            "shares": 187000,
-            "pct": 0.69
-          },
-          {
-            "ticker": "3045",
-            "name": "台灣大",
-            "shares": 174000,
-            "pct": 0.31
-          },
-          {
-            "ticker": "2301",
-            "name": "光寶科",
-            "shares": 133000,
-            "pct": 0.44
-          },
-          {
-            "ticker": "6531",
-            "name": "愛普*",
-            "shares": 131000,
-            "pct": 0.82
-          },
-          {
-            "ticker": "2727",
-            "name": "王品",
-            "shares": 118000,
-            "pct": 0.38
-          },
-          {
-            "ticker": "6139",
-            "name": "亞翔",
-            "shares": 93000,
-            "pct": 0.82
-          },
-          {
-            "ticker": "6782",
-            "name": "視陽",
-            "shares": 93000,
-            "pct": 0.46
-          },
-          {
-            "ticker": "3023",
-            "name": "信邦",
-            "shares": 77000,
-            "pct": 0.36
-          },
-          {
-            "ticker": "8016",
-            "name": "矽創",
-            "shares": 74000,
-            "pct": 0.28
-          },
-          {
-            "ticker": "3529",
-            "name": "力旺",
-            "shares": 58000,
-            "pct": 3.3
-          },
-          {
-            "ticker": "5434",
-            "name": "崇越",
-            "shares": 52000,
-            "pct": 0.31
-          },
-          {
-            "ticker": "2379",
-            "name": "瑞昱",
-            "shares": 51000,
-            "pct": 0.66
-          },
-          {
-            "ticker": "1560",
-            "name": "中砂",
-            "shares": 46000,
-            "pct": 0.39
-          },
-          {
-            "ticker": "6526",
-            "name": "達發",
-            "shares": 33000,
-            "pct": 0.43
-          }
-        ],
-        "removed": [
-          {
-            "ticker": "2344",
-            "name": "華邦電",
-            "old_shares": 1462000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "6505",
-            "name": "台塑化",
-            "old_shares": 1073000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "2883",
-            "name": "凱基金",
-            "old_shares": 644000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "2303",
-            "name": "聯電",
-            "old_shares": 460000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "2885",
-            "name": "元大金",
-            "old_shares": 439000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "2027",
-            "name": "大成鋼",
-            "old_shares": 343000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "8046",
-            "name": "南電",
-            "old_shares": 269000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "3231",
-            "name": "緯創",
-            "old_shares": 236000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "4958",
-            "name": "臻鼎-KY",
-            "old_shares": 141000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "3665",
-            "name": "貿聯-KY",
-            "old_shares": 137000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "2881",
-            "name": "富邦金",
-            "old_shares": 89000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "6274",
-            "name": "台燿",
-            "old_shares": 80000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "2049",
-            "name": "上銀",
-            "old_shares": 77000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "8021",
-            "name": "尖點",
-            "old_shares": 64000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "8299",
-            "name": "群聯",
-            "old_shares": 63000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "2603",
-            "name": "長榮",
-            "old_shares": 46000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "6669",
-            "name": "緯穎",
-            "old_shares": 16000,
-            "pct": 0.0
-          },
-          {
-            "ticker": "6510",
-            "name": "精測",
-            "old_shares": 10000,
-            "pct": 0.0
-          }
-        ],
+        "added": [],
+        "removed": [],
         "buys": [
           {
             "ticker": "5904",
             "name": "寶雅*",
-            "delta": 500000,
-            "old_shares": 0,
-            "new_shares": 500000,
-            "pct": 0.44,
-            "money": 0.3,
-            "is_new": true
-          },
-          {
-            "ticker": "2637",
-            "name": "慧洋-KY",
-            "delta": 441000,
-            "old_shares": 0,
-            "new_shares": 441000,
-            "pct": 0.55,
-            "money": 0.39,
-            "is_new": true
+            "delta": 1000000,
+            "old_shares": 500000,
+            "new_shares": 1500000,
+            "pct": 1.32,
+            "money": 0.62
           },
           {
             "ticker": "3702",
             "name": "大聯大",
-            "delta": 400000,
-            "old_shares": 334000,
-            "new_shares": 734000,
-            "pct": 0.96,
-            "money": 0.37
+            "delta": 209000,
+            "old_shares": 734000,
+            "new_shares": 943000,
+            "pct": 1.19,
+            "money": 0.19
+          },
+          {
+            "ticker": "8996",
+            "name": "高力",
+            "delta": 74000,
+            "old_shares": 33000,
+            "new_shares": 107000,
+            "pct": 1.93,
+            "money": 0.91
           },
           {
             "ticker": "6213",
             "name": "聯茂",
-            "delta": 316000,
-            "old_shares": 0,
-            "new_shares": 316000,
-            "pct": 1.92,
-            "money": 1.34,
-            "is_new": true
+            "delta": 32000,
+            "old_shares": 316000,
+            "new_shares": 348000,
+            "pct": 2.14,
+            "money": 0.13
           },
           {
-            "ticker": "3293",
-            "name": "鈊象",
-            "delta": 242000,
-            "old_shares": 0,
-            "new_shares": 242000,
-            "pct": 2.82,
-            "money": 1.97,
-            "is_new": true
+            "ticker": "2454",
+            "name": "聯發科",
+            "delta": 24000,
+            "old_shares": 89000,
+            "new_shares": 113000,
+            "pct": 5.99,
+            "money": 0.88
           }
         ],
         "sells": [
           {
-            "ticker": "2344",
-            "name": "華邦電",
-            "delta": -1462000,
-            "old_shares": 1462000,
-            "new_shares": 0,
-            "pct": 0.0,
-            "money": -1.46,
-            "is_removed": true
+            "ticker": "3189",
+            "name": "景碩",
+            "delta": -180000,
+            "old_shares": 380000,
+            "new_shares": 200000,
+            "pct": 1.13,
+            "money": -0.7
           },
           {
-            "ticker": "6505",
-            "name": "台塑化",
-            "delta": -1073000,
-            "old_shares": 1073000,
-            "new_shares": 0,
-            "pct": 0.0,
-            "money": -0.83,
-            "is_removed": true
+            "ticker": "3105",
+            "name": "穩懋",
+            "delta": -100000,
+            "old_shares": 609000,
+            "new_shares": 509000,
+            "pct": 4.11,
+            "money": -0.56
           },
           {
-            "ticker": "2883",
-            "name": "凱基金",
-            "delta": -644000,
-            "old_shares": 644000,
-            "new_shares": 0,
-            "pct": 0.0,
-            "money": -0.19,
-            "is_removed": true
+            "ticker": "1303",
+            "name": "南亞",
+            "delta": -22000,
+            "old_shares": 862000,
+            "new_shares": 840000,
+            "pct": 2.32,
+            "money": -0.04
           },
           {
-            "ticker": "2303",
-            "name": "聯電",
-            "delta": -460000,
-            "old_shares": 460000,
-            "new_shares": 0,
-            "pct": 0.0,
-            "money": -0.39,
-            "is_removed": true
+            "ticker": "3406",
+            "name": "玉晶光",
+            "delta": -15000,
+            "old_shares": 89000,
+            "new_shares": 74000,
+            "pct": 0.73,
+            "money": -0.1
           },
           {
-            "ticker": "2885",
-            "name": "元大金",
-            "delta": -439000,
-            "old_shares": 439000,
-            "new_shares": 0,
-            "pct": 0.0,
-            "money": -0.26,
-            "is_removed": true
+            "ticker": "2383",
+            "name": "台光電",
+            "delta": -12000,
+            "old_shares": 163000,
+            "new_shares": 151000,
+            "pct": 7.35,
+            "money": -0.4
           }
         ]
       },
       "history": [
+        {
+          "date": "2026-12-30",
+          "prev_date": "2026-12-29",
+          "holdings_count": 50,
+          "rows": [
+            {
+              "ticker": "5904",
+              "name": "寶雅*",
+              "act": "add",
+              "shares": 1500000,
+              "pct": 1.32,
+              "mv": 0.93,
+              "delta": 1000000,
+              "dmoney": 0.62,
+              "dpct": 0.88,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "3702",
+              "name": "大聯大",
+              "act": "add",
+              "shares": 943000,
+              "pct": 1.19,
+              "mv": 0.84,
+              "delta": 209000,
+              "dmoney": 0.19,
+              "dpct": 0.23,
+              "nbuy": 1,
+              "nsell": 1
+            },
+            {
+              "ticker": "1303",
+              "name": "南亞",
+              "act": "reduce",
+              "shares": 840000,
+              "pct": 2.32,
+              "mv": 1.63,
+              "delta": -22000,
+              "dmoney": -0.04,
+              "dpct": -0.02,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "3105",
+              "name": "穩懋",
+              "act": "reduce",
+              "shares": 509000,
+              "pct": 4.11,
+              "mv": 2.88,
+              "delta": -100000,
+              "dmoney": -0.56,
+              "dpct": -0.9,
+              "nbuy": 1,
+              "nsell": 1
+            },
+            {
+              "ticker": "2637",
+              "name": "慧洋-KY",
+              "act": "add",
+              "shares": 453000,
+              "pct": 0.6,
+              "mv": 0.42,
+              "delta": 12000,
+              "dmoney": 0.01,
+              "dpct": 0.05,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "3711",
+              "name": "日月光投控",
+              "act": "hold",
+              "shares": 427000,
+              "pct": 3.13,
+              "mv": 2.19,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.04,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "2330",
+              "name": "台積電",
+              "act": "hold",
+              "shares": 405000,
+              "pct": 12.56,
+              "mv": 8.81,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.2,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "3037",
+              "name": "欣興",
+              "act": "reduce",
+              "shares": 393000,
+              "pct": 3.54,
+              "mv": 2.48,
+              "delta": -10000,
+              "dmoney": -0.06,
+              "dpct": 0.05,
+              "nbuy": 3,
+              "nsell": 1
+            },
+            {
+              "ticker": "6213",
+              "name": "聯茂",
+              "act": "add",
+              "shares": 348000,
+              "pct": 2.14,
+              "mv": 1.5,
+              "delta": 32000,
+              "dmoney": 0.13,
+              "dpct": 0.22,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "6285",
+              "name": "啟碁",
+              "act": "hold",
+              "shares": 261000,
+              "pct": 1.01,
+              "mv": 0.71,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.02,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "3293",
+              "name": "鈊象",
+              "act": "add",
+              "shares": 260000,
+              "pct": 3.01,
+              "mv": 2.11,
+              "delta": 18000,
+              "dmoney": 0.15,
+              "dpct": 0.19,
+              "nbuy": 2,
+              "nsell": 0
+            },
+            {
+              "ticker": "2408",
+              "name": "南亞科",
+              "act": "hold",
+              "shares": 255000,
+              "pct": 1.03,
+              "mv": 0.72,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.02,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2455",
+              "name": "全新",
+              "act": "add",
+              "shares": 235000,
+              "pct": 0.95,
+              "mv": 0.67,
+              "delta": 21000,
+              "dmoney": 0.06,
+              "dpct": 0.08,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "2376",
+              "name": "技嘉",
+              "act": "add",
+              "shares": 201000,
+              "pct": 0.74,
+              "mv": 0.52,
+              "delta": 14000,
+              "dmoney": 0.04,
+              "dpct": 0.05,
+              "nbuy": 2,
+              "nsell": 0
+            },
+            {
+              "ticker": "3189",
+              "name": "景碩",
+              "act": "reduce",
+              "shares": 200000,
+              "pct": 1.13,
+              "mv": 0.79,
+              "delta": -180000,
+              "dmoney": -0.7,
+              "dpct": -0.99,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "3045",
+              "name": "台灣大",
+              "act": "hold",
+              "shares": 174000,
+              "pct": 0.32,
+              "mv": 0.22,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.01,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2301",
+              "name": "光寶科",
+              "act": "add",
+              "shares": 151000,
+              "pct": 0.49,
+              "mv": 0.34,
+              "delta": 18000,
+              "dmoney": 0.04,
+              "dpct": 0.05,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "2383",
+              "name": "台光電",
+              "act": "reduce",
+              "shares": 151000,
+              "pct": 7.35,
+              "mv": 5.16,
+              "delta": -12000,
+              "dmoney": -0.4,
+              "dpct": -0.7,
+              "nbuy": 1,
+              "nsell": 2
+            },
+            {
+              "ticker": "6531",
+              "name": "愛普*",
+              "act": "add",
+              "shares": 147000,
+              "pct": 0.9,
+              "mv": 0.63,
+              "delta": 16000,
+              "dmoney": 0.07,
+              "dpct": 0.08,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "3044",
+              "name": "健鼎",
+              "act": "add",
+              "shares": 124000,
+              "pct": 0.88,
+              "mv": 0.62,
+              "delta": 7000,
+              "dmoney": 0.03,
+              "dpct": 0.05,
+              "nbuy": 2,
+              "nsell": 0
+            },
+            {
+              "ticker": "3036",
+              "name": "文曄",
+              "act": "hold",
+              "shares": 122000,
+              "pct": 0.36,
+              "mv": 0.25,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.02,
+              "nbuy": 0,
+              "nsell": 2
+            },
+            {
+              "ticker": "2727",
+              "name": "王品",
+              "act": "hold",
+              "shares": 118000,
+              "pct": 0.38,
+              "mv": 0.27,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2454",
+              "name": "聯發科",
+              "act": "add",
+              "shares": 113000,
+              "pct": 5.99,
+              "mv": 4.2,
+              "delta": 24000,
+              "dmoney": 0.88,
+              "dpct": 1.33,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "3017",
+              "name": "奇鋐",
+              "act": "add",
+              "shares": 111000,
+              "pct": 3.86,
+              "mv": 2.71,
+              "delta": 13000,
+              "dmoney": 0.32,
+              "dpct": 0.35,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "8996",
+              "name": "高力",
+              "act": "add",
+              "shares": 107000,
+              "pct": 1.93,
+              "mv": 1.35,
+              "delta": 74000,
+              "dmoney": 0.91,
+              "dpct": 1.34,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "6139",
+              "name": "亞翔",
+              "act": "add",
+              "shares": 100000,
+              "pct": 0.88,
+              "mv": 0.62,
+              "delta": 7000,
+              "dmoney": 0.04,
+              "dpct": 0.06,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "6782",
+              "name": "視陽",
+              "act": "add",
+              "shares": 96000,
+              "pct": 0.48,
+              "mv": 0.33,
+              "delta": 3000,
+              "dmoney": 0.01,
+              "dpct": 0.02,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "2345",
+              "name": "智邦",
+              "act": "add",
+              "shares": 85000,
+              "pct": 2.07,
+              "mv": 1.45,
+              "delta": 4000,
+              "dmoney": 0.07,
+              "dpct": 0.09,
+              "nbuy": 2,
+              "nsell": 0
+            },
+            {
+              "ticker": "2368",
+              "name": "金像電",
+              "act": "hold",
+              "shares": 82000,
+              "pct": 0.73,
+              "mv": 0.51,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.02,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "3023",
+              "name": "信邦",
+              "act": "hold",
+              "shares": 77000,
+              "pct": 0.33,
+              "mv": 0.23,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.03,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "3406",
+              "name": "玉晶光",
+              "act": "reduce",
+              "shares": 74000,
+              "pct": 0.73,
+              "mv": 0.51,
+              "delta": -15000,
+              "dmoney": -0.1,
+              "dpct": -0.16,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "8016",
+              "name": "矽創",
+              "act": "hold",
+              "shares": 74000,
+              "pct": 0.28,
+              "mv": 0.2,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "2308",
+              "name": "台達電",
+              "act": "add",
+              "shares": 73000,
+              "pct": 1.13,
+              "mv": 0.8,
+              "delta": 4000,
+              "dmoney": 0.04,
+              "dpct": 0.05,
+              "nbuy": 2,
+              "nsell": 1
+            },
+            {
+              "ticker": "3529",
+              "name": "力旺",
+              "act": "add",
+              "shares": 62000,
+              "pct": 3.52,
+              "mv": 2.47,
+              "delta": 4000,
+              "dmoney": 0.16,
+              "dpct": 0.22,
+              "nbuy": 2,
+              "nsell": 0
+            },
+            {
+              "ticker": "2395",
+              "name": "研華",
+              "act": "hold",
+              "shares": 57000,
+              "pct": 0.65,
+              "mv": 0.46,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.03,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "3443",
+              "name": "創意",
+              "act": "add",
+              "shares": 57000,
+              "pct": 5.57,
+              "mv": 3.91,
+              "delta": 3000,
+              "dmoney": 0.2,
+              "dpct": 0.47,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "2379",
+              "name": "瑞昱",
+              "act": "add",
+              "shares": 55000,
+              "pct": 0.72,
+              "mv": 0.5,
+              "delta": 4000,
+              "dmoney": 0.04,
+              "dpct": 0.06,
+              "nbuy": 2,
+              "nsell": 0
+            },
+            {
+              "ticker": "5434",
+              "name": "崇越",
+              "act": "hold",
+              "shares": 52000,
+              "pct": 0.31,
+              "mv": 0.21,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "3653",
+              "name": "健策",
+              "act": "add",
+              "shares": 48000,
+              "pct": 3.81,
+              "mv": 2.67,
+              "delta": 2000,
+              "dmoney": 0.11,
+              "dpct": 0.19,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "1560",
+              "name": "中砂",
+              "act": "hold",
+              "shares": 46000,
+              "pct": 0.39,
+              "mv": 0.27,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": 0.0,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "6805",
+              "name": "富世達",
+              "act": "add",
+              "shares": 44000,
+              "pct": 0.83,
+              "mv": 0.58,
+              "delta": 14000,
+              "dmoney": 0.18,
+              "dpct": 0.26,
+              "nbuy": 1,
+              "nsell": 1
+            },
+            {
+              "ticker": "3081",
+              "name": "聯亞",
+              "act": "reduce",
+              "shares": 41000,
+              "pct": 0.82,
+              "mv": 0.57,
+              "delta": -1000,
+              "dmoney": -0.01,
+              "dpct": -0.01,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "3491",
+              "name": "昇達科",
+              "act": "reduce",
+              "shares": 38000,
+              "pct": 0.81,
+              "mv": 0.57,
+              "delta": -2000,
+              "dmoney": -0.03,
+              "dpct": -0.04,
+              "nbuy": 0,
+              "nsell": 1
+            },
+            {
+              "ticker": "6223",
+              "name": "旺矽",
+              "act": "hold",
+              "shares": 34000,
+              "pct": 1.48,
+              "mv": 1.04,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.04,
+              "nbuy": 0,
+              "nsell": 2
+            },
+            {
+              "ticker": "6526",
+              "name": "達發",
+              "act": "hold",
+              "shares": 33000,
+              "pct": 0.42,
+              "mv": 0.3,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.01,
+              "nbuy": 0,
+              "nsell": 0
+            },
+            {
+              "ticker": "6446",
+              "name": "藥華藥",
+              "act": "add",
+              "shares": 32000,
+              "pct": 0.65,
+              "mv": 0.46,
+              "delta": 7000,
+              "dmoney": 0.1,
+              "dpct": 0.13,
+              "nbuy": 1,
+              "nsell": 1
+            },
+            {
+              "ticker": "7750",
+              "name": "新代",
+              "act": "add",
+              "shares": 32000,
+              "pct": 0.71,
+              "mv": 0.5,
+              "delta": 2000,
+              "dmoney": 0.03,
+              "dpct": 0.02,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "3008",
+              "name": "大立光",
+              "act": "add",
+              "shares": 29000,
+              "pct": 1.74,
+              "mv": 1.22,
+              "delta": 1000,
+              "dmoney": 0.04,
+              "dpct": 0.04,
+              "nbuy": 1,
+              "nsell": 0
+            },
+            {
+              "ticker": "2059",
+              "name": "川湖",
+              "act": "reduce",
+              "shares": 19000,
+              "pct": 1.69,
+              "mv": 1.19,
+              "delta": -6000,
+              "dmoney": -0.38,
+              "dpct": -0.61,
+              "nbuy": 1,
+              "nsell": 1
+            },
+            {
+              "ticker": "5274",
+              "name": "信驊",
+              "act": "hold",
+              "shares": 7000,
+              "pct": 0.92,
+              "mv": 0.68,
+              "delta": 0,
+              "dmoney": null,
+              "dpct": -0.02,
+              "nbuy": 0,
+              "nsell": 2
+            }
+          ]
+        },
         {
           "date": "2026-12-29",
           "prev_date": "2026-12-28",
@@ -130553,754 +130831,6 @@
               "nsell": 0
             }
           ]
-        },
-        {
-          "date": "2026-12-01",
-          "prev_date": "2026-11-30",
-          "holdings_count": 50,
-          "rows": [
-            {
-              "ticker": "2344",
-              "name": "華邦電",
-              "act": "add",
-              "shares": 1339000,
-              "pct": 2.04,
-              "mv": 1.63,
-              "delta": 665000,
-              "dmoney": 0.82,
-              "dpct": 1.02,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "1303",
-              "name": "南亞",
-              "act": "add",
-              "shares": 1102000,
-              "pct": 3.67,
-              "mv": 2.94,
-              "delta": 186000,
-              "dmoney": 0.51,
-              "dpct": 0.51,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "6505",
-              "name": "台塑化",
-              "act": "add",
-              "shares": 1063000,
-              "pct": 1.19,
-              "mv": 0.96,
-              "delta": 529000,
-              "dmoney": 0.48,
-              "dpct": 0.55,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "3105",
-              "name": "穩懋",
-              "act": "add",
-              "shares": 799000,
-              "pct": 5.35,
-              "mv": 4.29,
-              "delta": 239000,
-              "dmoney": 1.28,
-              "dpct": 1.71,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "2883",
-              "name": "凱基金",
-              "act": "reduce",
-              "shares": 680000,
-              "pct": 0.26,
-              "mv": 0.21,
-              "delta": -413000,
-              "dmoney": -0.13,
-              "dpct": -0.19,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "2408",
-              "name": "南亞科",
-              "act": "add",
-              "shares": 575000,
-              "pct": 2.65,
-              "mv": 2.12,
-              "delta": 303000,
-              "dmoney": 1.12,
-              "dpct": 1.42,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "3189",
-              "name": "景碩",
-              "act": "add",
-              "shares": 554000,
-              "pct": 4.19,
-              "mv": 3.36,
-              "delta": 100000,
-              "dmoney": 0.62,
-              "dpct": 0.69,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "3711",
-              "name": "日月光投控",
-              "act": "add",
-              "shares": 523000,
-              "pct": 3.72,
-              "mv": 2.99,
-              "delta": 101000,
-              "dmoney": 0.58,
-              "dpct": 0.56,
-              "nbuy": 2,
-              "nsell": 0
-            },
-            {
-              "ticker": "2885",
-              "name": "元大金",
-              "act": "reduce",
-              "shares": 473000,
-              "pct": 0.38,
-              "mv": 0.31,
-              "delta": -199000,
-              "dmoney": -0.13,
-              "dpct": -0.19,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "2303",
-              "name": "聯電",
-              "act": "new",
-              "shares": 460000,
-              "pct": 0.54,
-              "mv": 0.44,
-              "delta": 460000,
-              "dmoney": 0.44,
-              "dpct": 0.54,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "3037",
-              "name": "欣興",
-              "act": "hold",
-              "shares": 436000,
-              "pct": 4.25,
-              "mv": 3.41,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.13,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "2330",
-              "name": "台積電",
-              "act": "add",
-              "shares": 408000,
-              "pct": 11.6,
-              "mv": 9.3,
-              "delta": 32000,
-              "dmoney": 0.73,
-              "dpct": 0.19,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "2027",
-              "name": "大成鋼",
-              "act": "new",
-              "shares": 343000,
-              "pct": 0.19,
-              "mv": 0.15,
-              "delta": 343000,
-              "dmoney": 0.15,
-              "dpct": 0.19,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "3702",
-              "name": "大聯大",
-              "act": "add",
-              "shares": 337000,
-              "pct": 0.34,
-              "mv": 0.27,
-              "delta": 167000,
-              "dmoney": 0.14,
-              "dpct": 0.16,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "3491",
-              "name": "昇達科",
-              "act": "add",
-              "shares": 273000,
-              "pct": 5.86,
-              "mv": 4.7,
-              "delta": 20000,
-              "dmoney": 0.35,
-              "dpct": 0.39,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "8046",
-              "name": "南電",
-              "act": "add",
-              "shares": 249000,
-              "pct": 2.46,
-              "mv": 1.97,
-              "delta": 24000,
-              "dmoney": 0.19,
-              "dpct": 0.22,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "3231",
-              "name": "緯創",
-              "act": "new",
-              "shares": 236000,
-              "pct": 0.49,
-              "mv": 0.39,
-              "delta": 236000,
-              "dmoney": 0.39,
-              "dpct": 0.49,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "2383",
-              "name": "台光電",
-              "act": "add",
-              "shares": 175000,
-              "pct": 9.06,
-              "mv": 7.26,
-              "delta": 84000,
-              "dmoney": 3.55,
-              "dpct": 4.26,
-              "nbuy": 2,
-              "nsell": 0
-            },
-            {
-              "ticker": "6285",
-              "name": "啟碁",
-              "act": "add",
-              "shares": 170000,
-              "pct": 0.45,
-              "mv": 0.36,
-              "delta": 29000,
-              "dmoney": 0.06,
-              "dpct": 0.04,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "4958",
-              "name": "臻鼎-KY",
-              "act": "reduce",
-              "shares": 142000,
-              "pct": 0.72,
-              "mv": 0.58,
-              "delta": -88000,
-              "dmoney": -0.36,
-              "dpct": -0.45,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "3665",
-              "name": "貿聯-KY",
-              "act": "add",
-              "shares": 138000,
-              "pct": 3.14,
-              "mv": 2.52,
-              "delta": 20000,
-              "dmoney": 0.36,
-              "dpct": 0.27,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "2368",
-              "name": "金像電",
-              "act": "add",
-              "shares": 112000,
-              "pct": 1.38,
-              "mv": 1.11,
-              "delta": 17000,
-              "dmoney": 0.17,
-              "dpct": 0.09,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "2881",
-              "name": "富邦金",
-              "act": "reduce",
-              "shares": 95000,
-              "pct": 0.17,
-              "mv": 0.13,
-              "delta": -82000,
-              "dmoney": -0.11,
-              "dpct": -0.16,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "2395",
-              "name": "研華",
-              "act": "reduce",
-              "shares": 94000,
-              "pct": 0.72,
-              "mv": 0.58,
-              "delta": -22000,
-              "dmoney": -0.14,
-              "dpct": -0.23,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "3036",
-              "name": "文曄",
-              "act": "new",
-              "shares": 94000,
-              "pct": 0.2,
-              "mv": 0.16,
-              "delta": 94000,
-              "dmoney": 0.16,
-              "dpct": 0.2,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "3406",
-              "name": "玉晶光",
-              "act": "reduce",
-              "shares": 90000,
-              "pct": 0.96,
-              "mv": 0.77,
-              "delta": -28000,
-              "dmoney": -0.24,
-              "dpct": -0.26,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "3017",
-              "name": "奇鋐",
-              "act": "reduce",
-              "shares": 84000,
-              "pct": 3.04,
-              "mv": 2.44,
-              "delta": -34000,
-              "dmoney": -1.01,
-              "dpct": -1.71,
-              "nbuy": 1,
-              "nsell": 1
-            },
-            {
-              "ticker": "6274",
-              "name": "台燿",
-              "act": "reduce",
-              "shares": 80000,
-              "pct": 0.82,
-              "mv": 0.66,
-              "delta": -40000,
-              "dmoney": -0.34,
-              "dpct": -0.46,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "2049",
-              "name": "上銀",
-              "act": "add",
-              "shares": 78000,
-              "pct": 0.3,
-              "mv": 0.24,
-              "delta": 19000,
-              "dmoney": 0.06,
-              "dpct": 0.06,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "2455",
-              "name": "全新",
-              "act": "reduce",
-              "shares": 75000,
-              "pct": 0.32,
-              "mv": 0.26,
-              "delta": -153000,
-              "dmoney": -0.52,
-              "dpct": -0.64,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "8021",
-              "name": "尖點",
-              "act": "reduce",
-              "shares": 65000,
-              "pct": 0.25,
-              "mv": 0.2,
-              "delta": -118000,
-              "dmoney": -0.36,
-              "dpct": -0.44,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "8299",
-              "name": "群聯",
-              "act": "add",
-              "shares": 61000,
-              "pct": 1.39,
-              "mv": 1.12,
-              "delta": 24000,
-              "dmoney": 0.45,
-              "dpct": 0.54,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "3443",
-              "name": "創意",
-              "act": "hold",
-              "shares": 59000,
-              "pct": 4.52,
-              "mv": 3.63,
-              "delta": 0,
-              "dmoney": null,
-              "dpct": 0.12,
-              "nbuy": 0,
-              "nsell": 0
-            },
-            {
-              "ticker": "3081",
-              "name": "聯亞",
-              "act": "reduce",
-              "shares": 53000,
-              "pct": 1.11,
-              "mv": 0.89,
-              "delta": -18000,
-              "dmoney": -0.3,
-              "dpct": -0.34,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "2603",
-              "name": "長榮",
-              "act": "reduce",
-              "shares": 49000,
-              "pct": 0.16,
-              "mv": 0.12,
-              "delta": -17000,
-              "dmoney": -0.04,
-              "dpct": -0.06,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "3044",
-              "name": "健鼎",
-              "act": "add",
-              "shares": 48000,
-              "pct": 0.32,
-              "mv": 0.25,
-              "delta": 3000,
-              "dmoney": 0.02,
-              "dpct": 0.02,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "6223",
-              "name": "旺矽",
-              "act": "reduce",
-              "shares": 47000,
-              "pct": 2.78,
-              "mv": 2.23,
-              "delta": -11000,
-              "dmoney": -0.52,
-              "dpct": -0.56,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "2454",
-              "name": "聯發科",
-              "act": "reduce",
-              "shares": 40000,
-              "pct": 2.07,
-              "mv": 1.66,
-              "delta": -4000,
-              "dmoney": -0.16,
-              "dpct": -0.27,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "3653",
-              "name": "健策",
-              "act": "reduce",
-              "shares": 38000,
-              "pct": 2.51,
-              "mv": 2.02,
-              "delta": -26000,
-              "dmoney": -1.41,
-              "dpct": -1.93,
-              "nbuy": 1,
-              "nsell": 1
-            },
-            {
-              "ticker": "8996",
-              "name": "高力",
-              "act": "reduce",
-              "shares": 34000,
-              "pct": 0.47,
-              "mv": 0.38,
-              "delta": -66000,
-              "dmoney": -0.73,
-              "dpct": -0.87,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "2345",
-              "name": "智邦",
-              "act": "new",
-              "shares": 31000,
-              "pct": 0.64,
-              "mv": 0.51,
-              "delta": 31000,
-              "dmoney": 0.52,
-              "dpct": 0.64,
-              "nbuy": 2,
-              "nsell": 0
-            },
-            {
-              "ticker": "6805",
-              "name": "富世達",
-              "act": "reduce",
-              "shares": 30000,
-              "pct": 0.72,
-              "mv": 0.58,
-              "delta": -20000,
-              "dmoney": -0.38,
-              "dpct": -0.47,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "2308",
-              "name": "台達電",
-              "act": "reduce",
-              "shares": 25000,
-              "pct": 0.36,
-              "mv": 0.29,
-              "delta": -9000,
-              "dmoney": -0.11,
-              "dpct": -0.17,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "6446",
-              "name": "藥華藥",
-              "act": "new",
-              "shares": 25000,
-              "pct": 0.39,
-              "mv": 0.32,
-              "delta": 25000,
-              "dmoney": 0.32,
-              "dpct": 0.39,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "2059",
-              "name": "川湖",
-              "act": "add",
-              "shares": 24000,
-              "pct": 2.35,
-              "mv": 1.88,
-              "delta": 16000,
-              "dmoney": 1.26,
-              "dpct": 1.54,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "6669",
-              "name": "緯穎",
-              "act": "new",
-              "shares": 16000,
-              "pct": 0.33,
-              "mv": 0.27,
-              "delta": 16000,
-              "dmoney": 0.27,
-              "dpct": 0.33,
-              "nbuy": 1,
-              "nsell": 0
-            },
-            {
-              "ticker": "5274",
-              "name": "信驊",
-              "act": "reduce",
-              "shares": 13000,
-              "pct": 1.76,
-              "mv": 1.45,
-              "delta": -8000,
-              "dmoney": -0.91,
-              "dpct": -1.14,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "3008",
-              "name": "大立光",
-              "act": "reduce",
-              "shares": 11000,
-              "pct": 0.65,
-              "mv": 0.52,
-              "delta": -7000,
-              "dmoney": -0.33,
-              "dpct": -0.45,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "6510",
-              "name": "精測",
-              "act": "reduce",
-              "shares": 10000,
-              "pct": 0.36,
-              "mv": 0.29,
-              "delta": -12000,
-              "dmoney": -0.34,
-              "dpct": -0.4,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "7750",
-              "name": "新代",
-              "act": "reduce",
-              "shares": 8000,
-              "pct": 0.14,
-              "mv": 0.11,
-              "delta": -1000,
-              "dmoney": -0.01,
-              "dpct": -0.01,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "6213",
-              "name": "聯茂",
-              "act": "clear",
-              "shares": 0,
-              "pct": 0.0,
-              "mv": 0.0,
-              "delta": -313000,
-              "dmoney": -1.49,
-              "dpct": -1.86,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "2404",
-              "name": "漢唐",
-              "act": "clear",
-              "shares": 0,
-              "pct": 0.0,
-              "mv": 0.0,
-              "delta": -34000,
-              "dmoney": -0.34,
-              "dpct": -0.45,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "3661",
-              "name": "世芯-KY",
-              "act": "clear",
-              "shares": 0,
-              "pct": 0.0,
-              "mv": 0.0,
-              "delta": -7000,
-              "dmoney": -0.3,
-              "dpct": -0.37,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "1560",
-              "name": "中砂",
-              "act": "clear",
-              "shares": 0,
-              "pct": 0.0,
-              "mv": 0.0,
-              "delta": -32000,
-              "dmoney": -0.24,
-              "dpct": -0.31,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "6415",
-              "name": "矽力*-KY",
-              "act": "clear",
-              "shares": 0,
-              "pct": 0.0,
-              "mv": 0.0,
-              "delta": -53000,
-              "dmoney": -0.19,
-              "dpct": -0.24,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "6147",
-              "name": "頎邦",
-              "act": "clear",
-              "shares": 0,
-              "pct": 0.0,
-              "mv": 0.0,
-              "delta": -108000,
-              "dmoney": -0.16,
-              "dpct": -0.2,
-              "nbuy": 0,
-              "nsell": 1
-            },
-            {
-              "ticker": "2301",
-              "name": "光寶科",
-              "act": "clear",
-              "shares": 0,
-              "pct": 0.0,
-              "mv": 0.0,
-              "delta": -53000,
-              "dmoney": -0.12,
-              "dpct": -0.15,
-              "nbuy": 0,
-              "nsell": 1
-            }
-          ]
         }
       ]
     },
@@ -138319,7 +137849,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.02,
-              "nbuy": 1,
+              "nbuy": 0,
               "nsell": 0
             },
             {
@@ -138332,7 +137862,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.22,
-              "nbuy": 1,
+              "nbuy": 0,
               "nsell": 0
             },
             {
@@ -138359,7 +137889,7 @@
               "dmoney": null,
               "dpct": 0.06,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "3711",
@@ -138371,7 +137901,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
-              "nbuy": 2,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -138385,7 +137915,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "3406",
@@ -138398,7 +137928,7 @@
               "dmoney": null,
               "dpct": 0.13,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "6715",
@@ -138437,7 +137967,7 @@
               "dmoney": null,
               "dpct": -0.04,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "3189",
@@ -138449,7 +137979,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.02,
-              "nbuy": 1,
+              "nbuy": 0,
               "nsell": 0
             },
             {
@@ -138462,7 +137992,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.04,
-              "nbuy": 1,
+              "nbuy": 0,
               "nsell": 0
             },
             {
@@ -138476,7 +138006,7 @@
               "dmoney": null,
               "dpct": 0.1,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "3017",
@@ -138489,7 +138019,7 @@
               "dmoney": null,
               "dpct": -0.22,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "6805",
@@ -138502,7 +138032,7 @@
               "dmoney": null,
               "dpct": 0.11,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "2345",
@@ -138514,7 +138044,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 2,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -138528,7 +138058,7 @@
               "dmoney": null,
               "dpct": 0.05,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "2383",
@@ -138540,7 +138070,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.06,
-              "nbuy": 2,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -138554,7 +138084,7 @@
               "dmoney": null,
               "dpct": 0.04,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "3443",
@@ -138580,7 +138110,7 @@
               "dmoney": null,
               "dpct": 0.06,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "6274",
@@ -138593,7 +138123,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "2360",
@@ -138619,7 +138149,7 @@
               "dmoney": null,
               "dpct": -0.01,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "3529",
@@ -138644,7 +138174,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.04,
-              "nbuy": 1,
+              "nbuy": 0,
               "nsell": 0
             },
             {
@@ -138658,7 +138188,7 @@
               "dmoney": null,
               "dpct": 0.08,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "5274",
@@ -138671,7 +138201,7 @@
               "dmoney": null,
               "dpct": 0.05,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "2059",
@@ -138683,7 +138213,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 1,
+              "nbuy": 0,
               "nsell": 0
             }
           ]
@@ -138774,7 +138304,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -139060,7 +138590,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -139112,7 +138642,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.04,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -139151,7 +138681,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 1
             },
             {
@@ -139217,7 +138747,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "7828",
@@ -139243,7 +138773,7 @@
               "dmoney": null,
               "dpct": 0.01,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3661",
@@ -139294,7 +138824,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -139307,7 +138837,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.06,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -139334,7 +138864,7 @@
               "dmoney": null,
               "dpct": -0.06,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2345",
@@ -139346,7 +138876,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -139372,7 +138902,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -139386,7 +138916,7 @@
               "dmoney": null,
               "dpct": -0.02,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "6515",
@@ -153154,7 +152684,7 @@
               "dmoney": null,
               "dpct": 0.06,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "4958",
@@ -153231,7 +152761,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.03,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -153310,7 +152840,7 @@
               "dmoney": 0.19,
               "dpct": 0.42,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3491",
@@ -153323,7 +152853,7 @@
               "dmoney": null,
               "dpct": 0.01,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3711",
@@ -153400,7 +152930,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.11,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -153426,7 +152956,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.1,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -153440,7 +152970,7 @@
               "dmoney": null,
               "dpct": -0.05,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "6239",
@@ -153530,7 +153060,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.19,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -153543,7 +153073,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -153595,7 +153125,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -153609,7 +153139,7 @@
               "dmoney": null,
               "dpct": -0.09,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3529",
@@ -153621,7 +153151,7 @@
               "delta": 8000,
               "dmoney": 0.32,
               "dpct": 0.74,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -153647,7 +153177,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.03,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -153661,7 +153191,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2345",
@@ -153673,7 +153203,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -153764,7 +153294,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -153790,7 +153320,7 @@
               "delta": -49000,
               "dmoney": -0.53,
               "dpct": -1.25,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 1
             },
             {
@@ -166790,7 +166320,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -166830,7 +166360,7 @@
               "dmoney": null,
               "dpct": 0.11,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "1727",
@@ -166869,7 +166399,7 @@
               "dmoney": null,
               "dpct": -0.02,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "1519",
@@ -166894,7 +166424,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 1
             },
             {
@@ -166920,7 +166450,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.12,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -166959,7 +166489,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.16,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -166999,7 +166529,7 @@
               "dmoney": null,
               "dpct": -0.04,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "2345",
@@ -167011,7 +166541,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.02,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -167024,7 +166554,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -167050,7 +166580,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.04,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -167089,7 +166619,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.03,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -167102,7 +166632,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.1,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -167115,7 +166645,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -167128,7 +166658,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -167154,7 +166684,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.15,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -167194,7 +166724,7 @@
               "dmoney": null,
               "dpct": -0.03,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "8046",
@@ -167219,7 +166749,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -167297,7 +166827,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -167349,7 +166879,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -181612,7 +181142,7 @@
               "dmoney": null,
               "dpct": 0.26,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2330",
@@ -181650,7 +181180,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.02,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -181663,7 +181193,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -181676,7 +181206,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.16,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -181689,7 +181219,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 1
             },
             {
@@ -181729,7 +181259,7 @@
               "dmoney": null,
               "dpct": -0.02,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "2345",
@@ -181741,7 +181271,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -181754,7 +181284,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.13,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -181767,7 +181297,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.05,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -181820,7 +181350,7 @@
               "dmoney": null,
               "dpct": -0.04,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "2395",
@@ -181858,7 +181388,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.09,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -181924,7 +181454,7 @@
               "dmoney": null,
               "dpct": 0.01,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3443",
@@ -181936,7 +181466,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.17,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -181950,7 +181480,7 @@
               "dmoney": null,
               "dpct": 0.01,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "6691",
@@ -182001,7 +181531,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -190889,7 +190419,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -190903,7 +190433,7 @@
               "dmoney": null,
               "dpct": -0.11,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3037",
@@ -190916,7 +190446,7 @@
               "dmoney": 0.12,
               "dpct": 0.73,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "4749",
@@ -190954,7 +190484,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.07,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -190968,7 +190498,7 @@
               "dmoney": null,
               "dpct": 0.03,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3491",
@@ -190981,7 +190511,7 @@
               "dmoney": null,
               "dpct": 0.0,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3529",
@@ -190993,7 +190523,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -191006,7 +190536,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.14,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -191032,7 +190562,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.08,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -191046,7 +190576,7 @@
               "dmoney": null,
               "dpct": -0.08,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "3008",
@@ -191058,7 +190588,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.06,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -191071,7 +190601,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.04,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 1
             },
             {
@@ -191084,7 +190614,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.05,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -191098,7 +190628,7 @@
               "dmoney": 0.13,
               "dpct": 0.52,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             }
           ]
         },
@@ -195660,7 +195190,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.03,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -195687,7 +195217,7 @@
               "dmoney": null,
               "dpct": 0.15,
               "nbuy": 3,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3044",
@@ -195699,7 +195229,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.01,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -195790,7 +195320,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.02,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 1
             },
             {
@@ -195803,7 +195333,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 1,
+              "nbuy": 2,
               "nsell": 0
             },
             {
@@ -195830,7 +195360,7 @@
               "dmoney": null,
               "dpct": -0.02,
               "nbuy": 1,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "8996",
@@ -195842,7 +195372,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.06,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -195881,7 +195411,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.11,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -195920,7 +195450,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.08,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -195973,7 +195503,7 @@
               "dmoney": null,
               "dpct": 0.02,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3491",
@@ -195986,7 +195516,7 @@
               "dmoney": null,
               "dpct": 0.01,
               "nbuy": 0,
-              "nsell": 0
+              "nsell": 1
             },
             {
               "ticker": "3653",
@@ -195998,7 +195528,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.06,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -196063,7 +195593,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.01,
-              "nbuy": 0,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -196090,7 +195620,7 @@
               "dmoney": -0.28,
               "dpct": -2.6,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 2
             },
             {
               "ticker": "5274",
@@ -208471,7 +208001,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": 0.0,
-              "nbuy": 2,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -208485,7 +208015,7 @@
               "dmoney": null,
               "dpct": 0.1,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "3017",
@@ -208498,7 +208028,7 @@
               "dmoney": 0.42,
               "dpct": 0.26,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "2383",
@@ -208510,7 +208040,7 @@
               "delta": 11000,
               "dmoney": 0.46,
               "dpct": 0.55,
-              "nbuy": 2,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -208523,7 +208053,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.04,
-              "nbuy": 1,
+              "nbuy": 0,
               "nsell": 0
             },
             {
@@ -208537,7 +208067,7 @@
               "dmoney": 1.3,
               "dpct": 1.23,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "6223",
@@ -208550,7 +208080,7 @@
               "dmoney": null,
               "dpct": 0.05,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             }
           ]
         }
@@ -210008,7 +209538,7 @@
               "delta": 0,
               "dmoney": null,
               "dpct": -0.08,
-              "nbuy": 1,
+              "nbuy": 0,
               "nsell": 0
             },
             {
@@ -210021,7 +209551,7 @@
               "delta": 380000,
               "dmoney": 2.18,
               "dpct": 0.77,
-              "nbuy": 2,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -210035,7 +209565,7 @@
               "dmoney": null,
               "dpct": 0.06,
               "nbuy": 0,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "3017",
@@ -210048,7 +209578,7 @@
               "dmoney": null,
               "dpct": -0.12,
               "nbuy": 1,
-              "nsell": 1
+              "nsell": 0
             },
             {
               "ticker": "2345",
@@ -210060,7 +209590,7 @@
               "delta": 128000,
               "dmoney": 2.13,
               "dpct": 0.75,
-              "nbuy": 2,
+              "nbuy": 1,
               "nsell": 0
             },
             {
@@ -210101,14 +209631,7 @@
           "close": 230.0,
           "chg": "14.5",
           "rank": 2,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 133000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "4938",
@@ -210135,14 +209658,7 @@
           "close": 217.5,
           "chg": "-6.5",
           "rank": 5,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 28000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2313",
@@ -210196,14 +209712,7 @@
           "close": 46.65,
           "chg": "0.5",
           "rank": 11,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -343000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "3702",
@@ -210212,14 +209721,7 @@
           "close": 91.7,
           "chg": "-3.6",
           "rank": 12,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 400000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "0050",
@@ -210237,14 +209739,7 @@
           "close": 78.0,
           "chg": "4.7",
           "rank": 14,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -1073000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2385",
@@ -210262,14 +209757,7 @@
           "close": 260.0,
           "chg": "9.5",
           "rank": 16,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 187000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2451",
@@ -210287,14 +209775,7 @@
           "close": 28.95,
           "chg": "0.55",
           "rank": 18,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -644000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2393",
@@ -210339,14 +209820,7 @@
           "close": 261.0,
           "chg": "5.5",
           "rank": 23,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -46000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2851",
@@ -210409,14 +209883,7 @@
           "close": 1710.0,
           "chg": "75",
           "rank": 30,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 50000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2610",
@@ -210445,12 +209912,6 @@
           "rank": 33,
           "etfs": [
             {
-              "fund_name": "主動安聯台灣",
-              "delta": -16000,
-              "is_new": false,
-              "is_removed": true
-            },
-            {
               "fund_name": "主動安聯亞半導體",
               "delta": -1000,
               "is_new": false,
@@ -210465,14 +209926,7 @@
           "close": 391.5,
           "chg": "35.5",
           "rank": 34,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -200000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2882",
@@ -210499,14 +209953,7 @@
           "close": 498.5,
           "chg": "45",
           "rank": 37,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -269000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "6213",
@@ -210515,14 +209962,7 @@
           "close": 425.0,
           "chg": "15",
           "rank": 38,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 316000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2637",
@@ -210531,14 +209971,7 @@
           "close": 88.2,
           "chg": "1.3",
           "rank": 39,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 441000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2607",
@@ -210592,14 +210025,7 @@
           "close": 1100.0,
           "chg": "55",
           "rank": 45,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 46000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2449",
@@ -210635,14 +210061,7 @@
           "close": 616.0,
           "chg": "17",
           "rank": 49,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 93000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "6753",
@@ -210716,14 +210135,7 @@
           "close": 190.0,
           "chg": "9.5",
           "rank": 7,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -264000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "4915",
@@ -210804,14 +210216,7 @@
           "close": 151.0,
           "chg": "4.5",
           "rank": 16,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -236000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "1216",
@@ -210838,14 +210243,7 @@
           "close": 126.0,
           "chg": "2",
           "rank": 19,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 174000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2890",
@@ -210881,14 +210279,7 @@
           "close": 84.8,
           "chg": "3.2",
           "rank": 23,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -460000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2903",
@@ -210942,14 +210333,7 @@
           "close": 101.5,
           "chg": "5",
           "rank": 29,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -1462000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "5469",
@@ -210994,14 +210378,7 @@
           "close": 417.5,
           "chg": "2.5",
           "rank": 34,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 52000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2633",
@@ -211019,14 +210396,7 @@
           "close": 323.5,
           "chg": "14.5",
           "rank": 36,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 77000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "3596",
@@ -211044,14 +210414,7 @@
           "close": 499.0,
           "chg": "18.5",
           "rank": 38,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 70000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "5876",
@@ -211087,14 +210450,7 @@
           "close": 398.0,
           "chg": "13.5",
           "rank": 42,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -77000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "6409",
@@ -211112,14 +210468,7 @@
           "close": 1205.0,
           "chg": "75",
           "rank": 44,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -137000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "4958",
@@ -211128,14 +210477,7 @@
           "close": 270.5,
           "chg": "12",
           "rank": 45,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -141000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "3706",
@@ -211153,14 +210495,7 @@
           "close": 58.8,
           "chg": "1.4",
           "rank": 47,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -439000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "6715",
@@ -211218,14 +210553,7 @@
           "close": 1785.0,
           "chg": "135",
           "rank": 3,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -63000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "8069",
@@ -211243,14 +210571,7 @@
           "close": 577.0,
           "chg": "52",
           "rank": 5,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -190000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "5483",
@@ -211295,14 +210616,7 @@
           "close": 61.3,
           "chg": "2",
           "rank": 10,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 500000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "00719B",
@@ -211329,14 +210643,7 @@
           "close": 3985.0,
           "chg": "160",
           "rank": 13,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 58000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "6223",
@@ -211345,14 +210652,7 @@
           "close": 3130.0,
           "chg": "180",
           "rank": 14,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -13000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "3293",
@@ -211361,14 +210661,7 @@
           "close": 818.0,
           "chg": "23",
           "rank": 15,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 242000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "3078",
@@ -211586,14 +210879,7 @@
           "close": 1390.0,
           "chg": "70",
           "rank": 7,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -11000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "6727",
@@ -211620,14 +210906,7 @@
           "close": 1745.0,
           "chg": "70",
           "rank": 10,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -10000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "6121",
@@ -211645,14 +210924,7 @@
           "close": 1490.0,
           "chg": "-15",
           "rank": 12,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -245000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "4966",
@@ -211751,14 +211023,7 @@
           "close": 9995.0,
           "chg": "390",
           "rank": 23,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -5000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "4979",
@@ -211857,14 +211122,7 @@
           "close": 555.0,
           "chg": "44",
           "rank": 34,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -80000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "5289",
@@ -211896,441 +211154,13 @@
       ]
     },
     "cross": {
-      "buy": [
-        {
-          "ticker": "2301",
-          "name": "光寶科",
-          "lots": 6433,
-          "close": 230.0,
-          "chg": "14.5",
-          "rank": 2,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 133000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3036",
-          "name": "文曄",
-          "lots": 4015,
-          "close": 217.5,
-          "chg": "-6.5",
-          "rank": 5,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 28000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3702",
-          "name": "大聯大",
-          "lots": 2261,
-          "close": 91.7,
-          "chg": "-3.6",
-          "rank": 12,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 400000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2376",
-          "name": "技嘉",
-          "lots": 1692,
-          "close": 260.0,
-          "chg": "9.5",
-          "rank": 16,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 187000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2345",
-          "name": "智邦",
-          "lots": 706,
-          "close": 1710.0,
-          "chg": "75",
-          "rank": 30,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 50000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "6213",
-          "name": "聯茂",
-          "lots": 551,
-          "close": 425.0,
-          "chg": "15",
-          "rank": 38,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 316000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2637",
-          "name": "慧洋-KY",
-          "lots": 541,
-          "close": 88.2,
-          "chg": "1.3",
-          "rank": 39,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 441000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "5904",
-          "name": "寶雅*",
-          "lots": 494,
-          "close": 61.3,
-          "chg": "2",
-          "rank": 10,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 500000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "2308",
-          "name": "台達電",
-          "lots": 441,
-          "close": 1100.0,
-          "chg": "55",
-          "rank": 45,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 46000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3529",
-          "name": "力旺",
-          "lots": 367,
-          "close": 3985.0,
-          "chg": "160",
-          "rank": 13,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 58000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "6139",
-          "name": "亞翔",
-          "lots": 364,
-          "close": 616.0,
-          "chg": "17",
-          "rank": 49,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 93000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3293",
-          "name": "鈊象",
-          "lots": 264,
-          "close": 818.0,
-          "chg": "23",
-          "rank": 15,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 242000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        }
-      ],
-      "sell": [
-        {
-          "ticker": "1303",
-          "name": "南亞",
-          "lots": -4850,
-          "close": 190.0,
-          "chg": "9.5",
-          "rank": 7,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -264000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3231",
-          "name": "緯創",
-          "lots": -2290,
-          "close": 151.0,
-          "chg": "4.5",
-          "rank": 16,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -236000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2303",
-          "name": "聯電",
-          "lots": -2017,
-          "close": 84.8,
-          "chg": "3.2",
-          "rank": 23,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -460000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2344",
-          "name": "華邦電",
-          "lots": -1461,
-          "close": 101.5,
-          "chg": "5",
-          "rank": 29,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -1462000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3081",
-          "name": "聯亞",
-          "lots": -666,
-          "close": 1390.0,
-          "chg": "70",
-          "rank": 7,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -11000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "2049",
-          "name": "上銀",
-          "lots": -448,
-          "close": 398.0,
-          "chg": "13.5",
-          "rank": 42,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -77000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3665",
-          "name": "貿聯-KY",
-          "lots": -415,
-          "close": 1205.0,
-          "chg": "75",
-          "rank": 44,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -137000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "6510",
-          "name": "精測",
-          "lots": -397,
-          "close": 1745.0,
-          "chg": "70",
-          "rank": 10,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -10000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "4958",
-          "name": "臻鼎-KY",
-          "lots": -387,
-          "close": 270.5,
-          "chg": "12",
-          "rank": 45,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -141000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2885",
-          "name": "元大金",
-          "lots": -370,
-          "close": 58.8,
-          "chg": "1.4",
-          "rank": 47,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -439000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "3491",
-          "name": "昇達科",
-          "lots": -229,
-          "close": 1490.0,
-          "chg": "-15",
-          "rank": 12,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -245000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "5274",
-          "name": "信驊",
-          "lots": -10,
-          "close": 9995.0,
-          "chg": "390",
-          "rank": 23,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -5000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "6274",
-          "name": "台燿",
-          "lots": -1,
-          "close": 555.0,
-          "chg": "44",
-          "rank": 34,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -80000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上櫃"
-        }
-      ]
+      "buy": [],
+      "sell": []
     },
     "etf_same_day": [
       "00409A",
       "00412A",
-      "00990A",
-      "00993A"
+      "00990A"
     ],
     "etf_other_day": [
       "00401A(2026-12-30)",
@@ -212345,6 +211175,7 @@
       "00985A(2026-12-30)",
       "00991A(2026-12-30)",
       "00992A(2026-12-30)",
+      "00993A(2026-12-30)",
       "00994A(2026-12-30)",
       "00995A(2026-12-30)",
       "00996A(2026-12-30)"
@@ -212370,14 +211201,7 @@
           "close": 84.8,
           "chg": "3.2",
           "rank": 2,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -460000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "00403A",
@@ -212431,14 +211255,7 @@
           "close": 101.5,
           "chg": "5",
           "rank": 8,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -1462000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "6770",
@@ -212492,14 +211309,7 @@
           "close": 287.5,
           "chg": "17.5",
           "rank": 14,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -354000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "4540",
@@ -212526,14 +211336,7 @@
           "close": 151.0,
           "chg": "4.5",
           "rank": 17,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -236000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2327",
@@ -212704,14 +211507,7 @@
           "close": 608.0,
           "chg": "55",
           "rank": 36,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -60000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2885",
@@ -212720,14 +211516,7 @@
           "close": 58.8,
           "chg": "1.4",
           "rank": 37,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -439000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "1301",
@@ -212763,14 +211552,7 @@
           "close": 78.0,
           "chg": "4.7",
           "rank": 41,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -1073000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2449",
@@ -212797,14 +211579,7 @@
           "close": 190.0,
           "chg": "9.5",
           "rank": 44,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -264000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "8070",
@@ -212923,14 +211698,7 @@
           "close": 391.5,
           "chg": "35.5",
           "rank": 7,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -200000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "3702",
@@ -212939,14 +211707,7 @@
           "close": 91.7,
           "chg": "-3.6",
           "rank": 8,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 400000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "6213",
@@ -212955,14 +211716,7 @@
           "close": 425.0,
           "chg": "15",
           "rank": 9,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 316000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "00985B",
@@ -212980,14 +211734,7 @@
           "close": 270.5,
           "chg": "12",
           "rank": 11,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -141000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "00418A",
@@ -213041,14 +211788,7 @@
           "close": 46.65,
           "chg": "0.5",
           "rank": 17,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -343000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2884",
@@ -213138,14 +211878,7 @@
           "close": 230.0,
           "chg": "14.5",
           "rank": 27,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 133000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "2385",
@@ -213217,14 +211950,7 @@
           "close": 217.5,
           "chg": "-6.5",
           "rank": 35,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 28000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "3016",
@@ -213417,14 +212143,7 @@
           "close": 577.0,
           "chg": "52",
           "rank": 6,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -190000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "3163",
@@ -213757,14 +212476,7 @@
           "close": 1745.0,
           "chg": "70",
           "rank": 43,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -10000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "5864",
@@ -213874,14 +212586,7 @@
           "close": 555.0,
           "chg": "44",
           "rank": 5,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -80000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "6697",
@@ -213998,14 +212703,7 @@
           "close": 61.3,
           "chg": "2",
           "rank": 18,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 500000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "4721",
@@ -214095,14 +212793,7 @@
           "close": 3130.0,
           "chg": "180",
           "rank": 28,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -13000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "00955",
@@ -214156,14 +212847,7 @@
           "close": 3985.0,
           "chg": "160",
           "rank": 34,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": 58000,
-              "is_new": true,
-              "is_removed": false
-            }
-          ]
+          "etfs": []
         },
         {
           "ticker": "7714",
@@ -214313,99 +212997,12 @@
     },
     "cross": {
       "buy": [],
-      "sell": [
-        {
-          "ticker": "3189",
-          "name": "景碩",
-          "lots": -4564,
-          "close": 391.5,
-          "chg": "35.5",
-          "rank": 7,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -200000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "4958",
-          "name": "臻鼎-KY",
-          "lots": -3765,
-          "close": 270.5,
-          "chg": "12",
-          "rank": 11,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -141000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "2027",
-          "name": "大成鋼",
-          "lots": -2696,
-          "close": 46.65,
-          "chg": "0.5",
-          "rank": 17,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -343000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上市"
-        },
-        {
-          "ticker": "6274",
-          "name": "台燿",
-          "lots": -996,
-          "close": 555.0,
-          "chg": "44",
-          "rank": 5,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -80000,
-              "is_new": false,
-              "is_removed": true
-            }
-          ],
-          "market": "上櫃"
-        },
-        {
-          "ticker": "6223",
-          "name": "旺矽",
-          "lots": -245,
-          "close": 3130.0,
-          "chg": "180",
-          "rank": 28,
-          "etfs": [
-            {
-              "fund_name": "主動安聯台灣",
-              "delta": -13000,
-              "is_new": false,
-              "is_removed": false
-            }
-          ],
-          "market": "上櫃"
-        }
-      ]
+      "sell": []
     },
     "etf_same_day": [
       "00409A",
       "00412A",
-      "00990A",
-      "00993A"
+      "00990A"
     ],
     "etf_other_day": [
       "00401A(2026-12-30)",
@@ -214420,6 +213017,7 @@
       "00985A(2026-12-30)",
       "00991A(2026-12-30)",
       "00992A(2026-12-30)",
+      "00993A(2026-12-30)",
       "00994A(2026-12-30)",
       "00995A(2026-12-30)",
       "00996A(2026-12-30)"
@@ -214439,14 +213037,7 @@
         "t_lots": 218,
         "amount": 52.74,
         "pct_vol": 25.6,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": 50000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "2317",
@@ -214506,14 +213097,7 @@
         "t_lots": 442,
         "amount": 9.84,
         "pct_vol": 9.8,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": 46000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "3711",
@@ -214549,14 +213133,7 @@
         "t_lots": 49,
         "amount": 6.61,
         "pct_vol": 6.7,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": 6000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "1519",
@@ -214604,14 +213181,7 @@
         "t_lots": 1692,
         "amount": 4.58,
         "pct_vol": 24.6,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": 187000,
-            "is_new": true,
-            "is_removed": false
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "6446",
@@ -214647,14 +213217,7 @@
         "t_lots": 55,
         "amount": 3.65,
         "pct_vol": 38.1,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": 46000,
-            "is_new": true,
-            "is_removed": false
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "3481",
@@ -214702,14 +213265,7 @@
         "t_lots": 264,
         "amount": 2.64,
         "pct_vol": 39.3,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": 242000,
-            "is_new": true,
-            "is_removed": false
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "2337",
@@ -214769,14 +213325,7 @@
         "t_lots": 48,
         "amount": 1.8,
         "pct_vol": 8.7,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": 23000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "1301",
@@ -214812,14 +213361,7 @@
         "t_lots": 276,
         "amount": 1.57,
         "pct_vol": 6.8,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": 140000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "1802",
@@ -214903,14 +213445,7 @@
         "t_lots": 98,
         "amount": 0.83,
         "pct_vol": 16.6,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": 131000,
-            "is_new": true,
-            "is_removed": false
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "6515",
@@ -215188,14 +213723,7 @@
         "t_lots": -388,
         "amount": -11.23,
         "pct_vol": -13.7,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": -141000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "3260",
@@ -215219,14 +213747,7 @@
         "t_lots": -1,
         "amount": -5.53,
         "pct_vol": -13.1,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": -80000,
-            "is_new": false,
-            "is_removed": true
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "2890",
@@ -215250,14 +213771,7 @@
         "t_lots": -107,
         "amount": -2.61,
         "pct_vol": -5.4,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": -29000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "5269",
@@ -215293,14 +213807,7 @@
         "t_lots": -2,
         "amount": -1.74,
         "pct_vol": -5.2,
-        "etfs": [
-          {
-            "fund_name": "主動安聯台灣",
-            "delta": -33000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ]
+        "etfs": []
       },
       {
         "ticker": "1102",
