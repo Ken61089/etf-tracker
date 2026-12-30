@@ -418,20 +418,20 @@
         "clear": false
       },
       {
-        "code": "2345",
-        "name": "智邦",
-        "lots": 4,
-        "money": 0.07,
-        "chg": -0.29,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "6531",
         "name": "愛普*",
         "lots": 16,
         "money": 0.07,
         "chg": -2.62,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2345",
+        "name": "智邦",
+        "lots": 4,
+        "money": 0.07,
+        "chg": -0.29,
         "new": false,
         "clear": false
       },
@@ -445,47 +445,11 @@
         "clear": false
       },
       {
-        "code": "6139",
-        "name": "亞翔",
-        "lots": 7,
-        "money": 0.04,
-        "chg": 0.65,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "2308",
-        "name": "台達電",
-        "lots": 4,
-        "money": 0.04,
-        "chg": -0.91,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "2301",
         "name": "光寶科",
         "lots": 18,
         "money": 0.04,
         "chg": -1.74,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "2379",
-        "name": "瑞昱",
-        "lots": 4,
-        "money": 0.04,
-        "chg": 0.77,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "3008",
-        "name": "大立光",
-        "lots": 1,
-        "money": 0.04,
-        "chg": -1.06,
         "new": false,
         "clear": false
       },
@@ -499,11 +463,38 @@
         "clear": false
       },
       {
-        "code": "7750",
-        "name": "新代",
-        "lots": 2,
-        "money": 0.03,
-        "chg": -3.12,
+        "code": "6139",
+        "name": "亞翔",
+        "lots": 7,
+        "money": 0.04,
+        "chg": 0.65,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3008",
+        "name": "大立光",
+        "lots": 1,
+        "money": 0.04,
+        "chg": -1.06,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "lots": 4,
+        "money": 0.04,
+        "chg": -0.91,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2379",
+        "name": "瑞昱",
+        "lots": 4,
+        "money": 0.04,
+        "chg": 0.77,
         "new": false,
         "clear": false
       },
@@ -517,11 +508,11 @@
         "clear": false
       },
       {
-        "code": "6782",
-        "name": "視陽",
-        "lots": 3,
-        "money": 0.01,
-        "chg": 0.43,
+        "code": "7750",
+        "name": "新代",
+        "lots": 2,
+        "money": 0.03,
+        "chg": -3.12,
         "new": false,
         "clear": false
       },
@@ -531,6 +522,15 @@
         "lots": 12,
         "money": 0.01,
         "chg": 4.99,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6782",
+        "name": "視陽",
+        "lots": 3,
+        "money": 0.01,
+        "chg": 0.43,
         "new": false,
         "clear": false
       }
