@@ -319,15 +319,6 @@
         "clear": false
       },
       {
-        "code": "3029",
-        "name": "零壹",
-        "lots": 106,
-        "money": 0.2,
-        "chg": 5.15,
-        "new": true,
-        "clear": false
-      },
-      {
         "code": "2049",
         "name": "上銀",
         "lots": 51,
@@ -343,6 +334,15 @@
         "money": 0.2,
         "chg": 1.38,
         "new": false,
+        "clear": false
+      },
+      {
+        "code": "3029",
+        "name": "零壹",
+        "lots": 106,
+        "money": 0.2,
+        "chg": 5.15,
+        "new": true,
         "clear": false
       },
       {
