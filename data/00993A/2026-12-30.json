@@ -314,7 +314,7 @@
         "name": "高力",
         "lots": 74,
         "money": 0.91,
-        "chg": 1.61,
+        "chg": 0.0,
         "new": false,
         "clear": false
       },
@@ -323,7 +323,7 @@
         "name": "聯發科",
         "lots": 24,
         "money": 0.88,
-        "chg": 1.22,
+        "chg": 0.54,
         "new": false,
         "clear": false
       },
@@ -332,7 +332,7 @@
         "name": "寶雅*",
         "lots": 1000,
         "money": 0.62,
-        "chg": 0.65,
+        "chg": -0.65,
         "new": false,
         "clear": false
       },
@@ -341,7 +341,7 @@
         "name": "奇鋐",
         "lots": 13,
         "money": 0.32,
-        "chg": -2.79,
+        "chg": -2.25,
         "new": false,
         "clear": false
       },
@@ -350,7 +350,7 @@
         "name": "創意",
         "lots": 3,
         "money": 0.2,
-        "chg": 3.47,
+        "chg": -0.66,
         "new": false,
         "clear": false
       },
@@ -359,7 +359,7 @@
         "name": "大聯大",
         "lots": 209,
         "money": 0.19,
-        "chg": -3.38,
+        "chg": 0.56,
         "new": false,
         "clear": false
       },
@@ -368,7 +368,7 @@
         "name": "富世達",
         "lots": 14,
         "money": 0.18,
-        "chg": -0.75,
+        "chg": 0.0,
         "new": false,
         "clear": false
       },
@@ -377,7 +377,7 @@
         "name": "力旺",
         "lots": 4,
         "money": 0.16,
-        "chg": -0.13,
+        "chg": 1.38,
         "new": false,
         "clear": false
       },
@@ -386,7 +386,7 @@
         "name": "鈊象",
         "lots": 18,
         "money": 0.15,
-        "chg": -0.73,
+        "chg": -0.49,
         "new": false,
         "clear": false
       },
@@ -395,7 +395,7 @@
         "name": "聯茂",
         "lots": 32,
         "money": 0.13,
-        "chg": 1.65,
+        "chg": -2.55,
         "new": false,
         "clear": false
       },
@@ -404,7 +404,7 @@
         "name": "健策",
         "lots": 2,
         "money": 0.11,
-        "chg": 1.0,
+        "chg": -1.97,
         "new": false,
         "clear": false
       },
@@ -413,16 +413,7 @@
         "name": "藥華藥",
         "lots": 7,
         "money": 0.1,
-        "chg": -2.4,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "6531",
-        "name": "愛普*",
-        "lots": 16,
-        "money": 0.07,
-        "chg": -2.62,
+        "chg": 1.4,
         "new": false,
         "clear": false
       },
@@ -431,7 +422,16 @@
         "name": "智邦",
         "lots": 4,
         "money": 0.07,
-        "chg": -0.29,
+        "chg": 9.97,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "6531",
+        "name": "愛普*",
+        "lots": 16,
+        "money": 0.07,
+        "chg": -4.21,
         "new": false,
         "clear": false
       },
@@ -440,25 +440,7 @@
         "name": "全新",
         "lots": 21,
         "money": 0.06,
-        "chg": -0.35,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "2301",
-        "name": "光寶科",
-        "lots": 18,
-        "money": 0.04,
-        "chg": -1.74,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "2376",
-        "name": "技嘉",
-        "lots": 14,
-        "money": 0.04,
-        "chg": -0.38,
+        "chg": -2.83,
         "new": false,
         "clear": false
       },
@@ -467,25 +449,7 @@
         "name": "亞翔",
         "lots": 7,
         "money": 0.04,
-        "chg": 0.65,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "3008",
-        "name": "大立光",
-        "lots": 1,
-        "money": 0.04,
-        "chg": -1.06,
-        "new": false,
-        "clear": false
-      },
-      {
-        "code": "2308",
-        "name": "台達電",
-        "lots": 4,
-        "money": 0.04,
-        "chg": -0.91,
+        "chg": 6.29,
         "new": false,
         "clear": false
       },
@@ -494,16 +458,43 @@
         "name": "瑞昱",
         "lots": 4,
         "money": 0.04,
-        "chg": 0.77,
+        "chg": 4.58,
         "new": false,
         "clear": false
       },
       {
-        "code": "3044",
-        "name": "健鼎",
-        "lots": 7,
-        "money": 0.03,
-        "chg": 0.2,
+        "code": "3008",
+        "name": "大立光",
+        "lots": 1,
+        "money": 0.04,
+        "chg": 3.44,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "lots": 4,
+        "money": 0.04,
+        "chg": 2.29,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2376",
+        "name": "技嘉",
+        "lots": 14,
+        "money": 0.04,
+        "chg": -1.54,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2301",
+        "name": "光寶科",
+        "lots": 18,
+        "money": 0.04,
+        "chg": 1.55,
         "new": false,
         "clear": false
       },
@@ -512,16 +503,16 @@
         "name": "新代",
         "lots": 2,
         "money": 0.03,
-        "chg": -3.12,
+        "chg": 6.75,
         "new": false,
         "clear": false
       },
       {
-        "code": "2637",
-        "name": "慧洋-KY",
-        "lots": 12,
-        "money": 0.01,
-        "chg": 4.99,
+        "code": "3044",
+        "name": "健鼎",
+        "lots": 7,
+        "money": 0.03,
+        "chg": -0.1,
         "new": false,
         "clear": false
       },
@@ -530,7 +521,16 @@
         "name": "視陽",
         "lots": 3,
         "money": 0.01,
-        "chg": 0.43,
+        "chg": -0.72,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "2637",
+        "name": "慧洋-KY",
+        "lots": 12,
+        "money": 0.01,
+        "chg": 0.0,
         "new": false,
         "clear": false
       }
@@ -541,7 +541,7 @@
         "name": "景碩",
         "lots": -180,
         "money": -0.7,
-        "chg": 1.02,
+        "chg": -0.51,
         "new": false,
         "clear": false
       },
@@ -550,7 +550,7 @@
         "name": "穩懋",
         "lots": -100,
         "money": -0.56,
-        "chg": -1.91,
+        "chg": -0.71,
         "new": false,
         "clear": false
       },
@@ -559,7 +559,7 @@
         "name": "台光電",
         "lots": -12,
         "money": -0.4,
-        "chg": -1.44,
+        "chg": -1.32,
         "new": false,
         "clear": false
       },
@@ -568,7 +568,7 @@
         "name": "川湖",
         "lots": -6,
         "money": -0.38,
-        "chg": -3.18,
+        "chg": -0.8,
         "new": false,
         "clear": false
       },
@@ -577,7 +577,7 @@
         "name": "玉晶光",
         "lots": -15,
         "money": -0.1,
-        "chg": -1.14,
+        "chg": -2.45,
         "new": false,
         "clear": false
       },
@@ -586,7 +586,7 @@
         "name": "欣興",
         "lots": -10,
         "money": -0.06,
-        "chg": 3.78,
+        "chg": -0.63,
         "new": false,
         "clear": false
       },
@@ -595,7 +595,7 @@
         "name": "南亞",
         "lots": -22,
         "money": -0.04,
-        "chg": 2.11,
+        "chg": -6.44,
         "new": false,
         "clear": false
       },
@@ -604,7 +604,7 @@
         "name": "昇達科",
         "lots": -2,
         "money": -0.03,
-        "chg": 0.0,
+        "chg": 2.68,
         "new": false,
         "clear": false
       },
@@ -613,7 +613,7 @@
         "name": "聯亞",
         "lots": -1,
         "money": -0.01,
-        "chg": 0.72,
+        "chg": -2.14,
         "new": false,
         "clear": false
       }

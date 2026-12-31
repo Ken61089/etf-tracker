@@ -1,0 +1,26 @@
+{
+  "etfid": "00409A",
+  "fund_name": "主動復華全球50",
+  "data_date": "2026-12-30",
+  "source": "xiaoyu",
+  "lot_precision": true,
+  "holdings": {
+    "3017": {
+      "name": "奇鋐",
+      "pct": 1.23,
+      "shares": 54000,
+      "price": 2440.0
+    },
+    "3653": {
+      "name": "健策",
+      "pct": 1.04,
+      "shares": 20000,
+      "price": 5570.0
+    }
+  },
+  "xy_d1": {
+    "base": "2026-12-29",
+    "buy": [],
+    "sell": []
+  }
+}
