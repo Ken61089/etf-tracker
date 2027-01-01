@@ -328,15 +328,6 @@
         "clear": false
       },
       {
-        "code": "2049",
-        "name": "上銀",
-        "lots": 51,
-        "money": 0.2,
-        "chg": 2.72,
-        "new": false,
-        "clear": false
-      },
-      {
         "code": "3529",
         "name": "力旺",
         "lots": 5,
@@ -346,11 +337,11 @@
         "clear": false
       },
       {
-        "code": "3680",
-        "name": "家登",
-        "lots": 25,
-        "money": 0.1,
-        "chg": -1.66,
+        "code": "2049",
+        "name": "上銀",
+        "lots": 51,
+        "money": 0.2,
+        "chg": 2.72,
         "new": false,
         "clear": false
       },
@@ -360,6 +351,15 @@
         "lots": 9,
         "money": 0.1,
         "chg": 0.44,
+        "new": false,
+        "clear": false
+      },
+      {
+        "code": "3680",
+        "name": "家登",
+        "lots": 25,
+        "money": 0.1,
+        "chg": -1.66,
         "new": false,
         "clear": false
       }
