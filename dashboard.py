@@ -47,7 +47,10 @@ PAGE = r"""<!DOCTYPE html>
   .card h2{font-size:18px;margin:0 0 2px}
   .card .sub{color:var(--sub);font-size:13px;margin-bottom:14px}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  .box{min-width:0;overflow-x:auto}
+  .dsel{flex-wrap:wrap}
+  .dsel select{min-width:0;max-width:100%}
+  @media(max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}}
   .box{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#13161c}
   .box h3{font-size:14px;margin:0 0 10px;display:flex;align-items:center;gap:6px}
   .pill{font-size:11px;color:var(--sub);font-weight:400}
@@ -67,6 +70,19 @@ PAGE = r"""<!DOCTYPE html>
   .chip.foreign{background:#10242c;color:#8fd8ec;border-color:#1d5260}
   .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
   .rk2{display:block;font-size:11px;color:var(--sub);font-weight:400}
+  .dates{color:var(--sub);font-size:13px;margin:2px 0 0}
+  .dates b{color:var(--txt);font-weight:600;font-variant-numeric:tabular-nums}
+  .dates .lag{color:#e8d27a}
+  table.mine th{white-space:normal;vertical-align:bottom}
+  table.mine td{border-bottom:0}
+  table.mine tbody tr.m td{border-top:1px solid var(--line)}
+  table.mine tr.e td{padding-top:0;white-space:normal}
+  table.mine td:first-child{white-space:normal;min-width:4em}
+  table.mine .gh th{border-bottom:0;padding-bottom:0;font-size:11px}
+  table.mine .l{border-left:1px solid var(--line)}
+  table.mine.lag td.i{opacity:.5}
+  @media(max-width:560px){.box.mb{padding:10px 4px} .box.mb h3{padding:0 6px}
+    table.mine th,table.mine td{padding:6px 4px} table.mine{font-size:12.5px} table.mine th{font-size:11px}}
   td.wrap{white-space:normal}
   .empty{color:var(--sub);font-size:13px;padding:8px 2px}
   .baseline{background:#2a2410;border:1px solid #5a4d18;color:#e8d27a;
@@ -147,10 +163,11 @@ PAGE = r"""<!DOCTYPE html>
       <button data-u="shares">股</button><button data-u="lots">張</button>
     </span>
   </header>
+  <div class="dates" id="dates"></div>
   <div class="tabs" id="tabs"></div>
   <div id="pages"></div>
   <footer>
-    資料來源：ETF 持股＝籌碼小宇（備援 MoneyDJ 理財網）、投信／外資買賣超＝富邦 DJ ｜ 紅=買入/新增，綠=賣出/剔除（依台股慣例）<br>
+    資料來源：ETF 持股＝籌碼小宇（備援 MoneyDJ 理財網）、投信／外資買賣超＝證交所、櫃買中心 ｜ 紅=買入/新增，綠=賣出/剔除（依台股慣例）<br>
     比對基準為「資料日期」變化，非日曆日。<br>
     🙏 感謝 <a href="https://xiaoyu-etf.pages.dev/" target="_blank" rel="noopener">籌碼小宇 ETF</a> 公開整理主動型 ETF 持股與加減碼資料，更完整的分析請到原站查看。<br>
     「經理人在想什麼」由 AI（Claude）依持股異動推論，非經理人本人說法。<br>
@@ -174,6 +191,24 @@ const fmt = n => (n==null?'':numStr(n));
 const delta = n => (n>0?'+':'') + numStr(n);
 
 document.getElementById('genAt').textContent = '更新時間：' + DATA.generated_at;
+
+// ===== 資料日期:投信/外資與主動 ETF 不是同一天,就不做任何交叉比對 =====
+const D = DATA.dates;
+const md = d => d ? d.slice(5).replace('-','/') : '—';
+const etfReady = `${md(D.etf)}・${D.etf_ready}/${D.etf_total} 檔已更新`;
+function lagText(){
+  if(D.synced) return '';
+  if(!D.inst) return '外資投信沒有資料';
+  return D.inst < D.etf ? `外資投信停在 ${md(D.inst)}，主動 ETF 是 ${md(D.etf)}`
+                        : `主動 ETF 停在 ${md(D.etf)}，外資投信是 ${md(D.inst)}`;
+}
+const lagNote = () => D.synced ? '' :
+  `<div class="baseline">⏳ ${lagText()}。日期不同，交叉比對停用，等兩邊同一天才恢復。</div>`;
+const lateNote = () => (D.etf_late||[]).length
+  ? `<div class="note">還沒更新到 ${md(D.etf)}、不列入計算：${D.etf_late.map(e=>`${shortName(e.name)}（${md(e.date)}）`).join('、')}</div>` : '';
+document.getElementById('dates').innerHTML =
+  `資料日期｜主動 ETF <b>${md(D.etf)}</b>（${D.etf_ready}/${D.etf_total} 檔）・外資投信 <b class="${D.synced?'':'lag'}">${md(D.inst)}</b>`+
+  (D.synced ? '' : ` <span class="lag">⏳ ${lagText()}，交叉比對停用</span>`);
 
 // ===== 各 ETF:小宇式「全部/新增/加碼/減碼/出清」清單 =====
 const ACTS = [['all','全部'],['new','新增'],['add','加碼'],['reduce','減碼'],['clear','出清']];
@@ -347,40 +382,39 @@ function paintDetail(){
 
 // ===== 跨 ETF 共同動作 =====
 const shortName = n => n.replace(/^主動/,'');
-// 法人買賣超查表(只在法人資料日期 = ETF 資料日期時才標)
+// 投信/外資買賣超查表(同一天才標)
 const INST = [['trust','投信','🏦'],['foreign','外資','🌏']];
 const INST_MAP = {};
 INST.forEach(([kind])=>{
   INST_MAP[kind] = {};
-  if(!DATA[kind]) return;
+  if(!D.synced || !DATA[kind]) return;
   ['twse','tpex'].forEach(k=>['buy','sell'].forEach(side=>
-    (DATA[kind][k]?.[side]||[]).forEach(r=>{ INST_MAP[kind][r.ticker] = r; })));
+    DATA[kind][k][side].forEach(r=>{ INST_MAP[kind][r.ticker] = r; })));
 });
-function instChips(ticker, etfDate){
+function instChips(ticker){
   return INST.map(([kind,who,icon])=>{
     const r = INST_MAP[kind][ticker];
-    if(!r || (etfDate && DATA[kind].data_date !== etfDate)) return '';
-    return `<span class="chip ${kind}">${icon} ${who}${r.lots>0?'買超':'賣超'} ${r.lots.toLocaleString()} 張</span>`;
+    return r ? `<span class="chip ${kind}">${icon} ${who}${r.lots>0?'買超':'賣超'} ${r.lots.toLocaleString()} 張</span>` : '';
   }).join('');
 }
-const latestEtfDate = () => DATA.etfs.reduce((m,e)=>e.data_date>m?e.data_date:m,'');
+const latestEtfDate = () => D.etf || '';
 
 function consTable(list, kind){
   const th = DATA.consensus.threshold;
-  if(!list.length) return `<div class="empty">— 今日沒有 ${th} 家以上同步${kind==='buy'?'買進/新增':'賣出/剔除'} —</div>`;
+  if(!list.length) return `<div class="empty">— ${md(D.etf)} 沒有 ${th} 家以上同步${kind==='buy'?'買進/新增':'賣出/剔除'} —</div>`;
   const cls = kind==='buy'?'buy':'sell';
   return `<table><thead><tr>
       <th>個股</th><th class="num">家數</th><th>哪幾檔 ETF（變化${unitName()}數）</th>
     </tr></thead><tbody>` +
     list.map(x=>`<tr>
-      <td>${x.name}<span class="pill"> ${x.ticker}</span><br>${instChips(x.ticker, latestEtfDate())}</td>
+      <td class="wrap">${x.name}<span class="pill"> ${x.ticker}</span><br>${instChips(x.ticker)}</td>
       <td class="num ${cls}" style="font-weight:600">${x.count} 家${x.flag_count?`<br><span class="pill">${kind==='buy'?'🆕 新進':'✖ 剔除'} ${x.flag_count}</span>`:''}</td>
       <td class="wrap">${x.etfs.map(e=>`<span class="chip ${cls}">${shortName(e.fund_name)} ${delta(e.delta)}${e.is_new?' 🆕':''}${e.is_removed?' ✖':''}</span>`).join('')}</td>
     </tr>`).join('') + `</tbody></table>`;
 }
 
 function divTable(list){
-  if(!list.length) return `<div class="empty">— 今日沒有同一檔同時被買進與賣出 —</div>`;
+  if(!list.length) return `<div class="empty">— ${md(D.etf)} 沒有同一檔同時被買進與賣出 —</div>`;
   return `<table><thead><tr>
       <th>個股</th><th>🔴 買進方</th><th>🟢 賣出方</th>
     </tr></thead><tbody>` +
@@ -397,10 +431,11 @@ function renderConsensus(c){
       <div class="baseline">⚠️ 目前各檔多為首次建立基準，還沒有可比對的變化。等資料日期更新、且有至少一檔產生變化後，這裡會列出「多檔 ETF 在同一天對同一檔股票做出相同動作」的個股。</div></div>`;
   }
   const none = (!c.buy.length && !c.sell.length)
-    ? `<div class="baseline">今日沒有 ${c.threshold} 家以上 ETF 對同一檔股票做出相同方向的動作。</div>` : '';
+    ? `<div class="baseline">${md(D.etf)} 沒有 ${c.threshold} 家以上 ETF 對同一檔股票做出相同方向的動作。</div>` : '';
   return `<div class="card">
-    <h2>🤝 跨 ETF 共同動作 <span class="pill">${c.threshold} 家以上同動作</span></h2>
+    <h2>🤝 跨 ETF 共同動作 <span class="pill">${etfReady}・${c.threshold} 家以上同動作</span></h2>
     <div class="sub">同一天有多檔 ETF 對同一檔股票做出相同方向（買進 / 賣出）的動作，視為投信共識訊號。家數越多訊號越強。</div>
+    ${lateNote()}${D.synced?'':`<div class="baseline">⏳ ${lagText()}。日期不同，個股旁不標外資投信張數。</div>`}
     ${none}
     <div class="grid">
       <div class="box"><h3>🔴 多檔同步買進 / 新增 <span class="pill">${c.buy.length}</span></h3>${consTable(c.buy,'buy')}</div>
@@ -419,19 +454,19 @@ function trustTable(list, kind){
   if(!list || !list.length) return '<div class="empty">— 無 —</div>';
   const cls = kind==='buy'?'buy':'sell';
   return `<table><thead><tr>
-      <th class="num">#</th><th>個股</th><th class="num">超張數</th><th class="num">收盤</th><th class="num">漲跌</th><th>主動 ETF 同日動作</th>
+      <th class="num">#</th><th>個股</th><th class="num">超張數</th><th class="num">收盤</th><th class="num">漲跌</th>${D.synced?'<th>主動 ETF 同日動作</th>':''}
     </tr></thead><tbody>` +
     list.map(r=>`<tr>
       <td class="num">${r.rank}</td>
       <td>${r.name}<span class="pill"> ${r.ticker}</span></td>
       <td class="num ${cls}">${r.lots.toLocaleString()}</td>
-      <td class="num">${r.close}</td>
-      <td class="num">${r.chg}</td>
-      <td class="wrap">${etfChips(r.etfs)}</td>
+      <td class="num">${r.close ?? '—'}</td>
+      <td class="num">${esc(r.chg)||'—'}</td>
+      ${D.synced?`<td class="wrap">${etfChips(r.etfs)}</td>`:''}
     </tr>`).join('') + `</tbody></table>`;
 }
 function crossTable(list, kind, who){
-  if(!list.length) return `<div class="empty">— 今日沒有${who}${kind==='buy'?'買超':'賣超'}且主動 ETF 同步${kind==='buy'?'加碼':'減碼'}的個股 —</div>`;
+  if(!list.length) return `<div class="empty">— ${md(D.inst)} 沒有${who}${kind==='buy'?'買超':'賣超'}且主動 ETF 同步${kind==='buy'?'加碼':'減碼'}的個股 —</div>`;
   const cls = kind==='buy'?'buy':'sell';
   return `<table><thead><tr>
       <th>個股</th><th class="num">${who}超張數</th><th>同向的主動 ETF（變化${unitName()}數）</th>
@@ -444,21 +479,20 @@ function crossTable(list, kind, who){
 }
 // 投信、外資共用同一版面
 function renderInst(t, who, icon){
-  const other = (t.etf_other_day||[]).length
-    ? `<div class="baseline">⏳ 以下 ETF 資料日期與${who}（${t.data_date}）不同，未納入交叉比對：${t.etf_other_day.join('、')}</div>` : '';
-  const cross = t.cross || {buy:[],sell:[]};
   const note = who==='外資' ? '外資排行常有債券 ETF、主動 ETF（申購）上榜，照原始排行列出。' : '';
-  return `<div class="card">
-    <h2>${icon} ${who} × 主動 ETF 同向 <span class="pill">${t.data_date}</span></h2>
-    <div class="sub">${who}買賣超排行（上市＋上櫃前 50）中，追蹤的主動 ETF 當天也同方向加碼／減碼的個股。ETF 家數越多排越前面。</div>
-    ${other}
+  const cross = !D.synced ? `<div class="card">
+    <h2>${icon} ${who} × 主動 ETF 同向</h2>${lagNote()}</div>` : `<div class="card">
+    <h2>${icon} ${who} × 主動 ETF 同向 <span class="pill">兩邊都是 ${md(t.data_date)}</span></h2>
+    <div class="sub">${who}買賣超排行（上市＋上櫃前 50）中，追蹤的主動 ETF 同一天也同方向加碼／減碼的個股。ETF 家數越多排越前面。</div>
+    ${lateNote()}
     <div class="grid">
-      <div class="box"><h3>🔴 ${who}買超 ＋ ETF 加碼 <span class="pill">${cross.buy.length}</span></h3>${crossTable(cross.buy,'buy',who)}</div>
-      <div class="box"><h3>🟢 ${who}賣超 ＋ ETF 減碼 <span class="pill">${cross.sell.length}</span></h3>${crossTable(cross.sell,'sell',who)}</div>
+      <div class="box"><h3>🔴 ${who}買超 ＋ ETF 加碼 <span class="pill">${t.cross.buy.length}</span></h3>${crossTable(t.cross.buy,'buy',who)}</div>
+      <div class="box"><h3>🟢 ${who}賣超 ＋ ETF 減碼 <span class="pill">${t.cross.sell.length}</span></h3>${crossTable(t.cross.sell,'sell',who)}</div>
     </div>
-  </div>` + [['twse','上市'],['tpex','上櫃']].map(([k,label])=>`<div class="card">
-    <h2>${label}${who}買賣超一日排行 <span class="pill">${t.data_date}・單位：張</span></h2>
-    <div class="sub">來源：富邦 DJ。最右欄標出追蹤的主動 ETF 當天對該股的加減碼。${note}</div>
+  </div>`;
+  return cross + [['twse','上市'],['tpex','上櫃']].map(([k,label])=>`<div class="card">
+    <h2>${label}${who}買賣超一日排行 <span class="pill">${md(t.data_date)}・單位：張</span></h2>
+    <div class="sub">來源：${k==='twse'?'證交所':'櫃買中心'}三大法人買賣超，各取前 50。當晚是初版，到隔天早上都可能修正。${D.synced?'最右欄標出追蹤的主動 ETF 同一天對該股的加減碼。':''}${note}</div>
     <div class="box" style="margin-bottom:14px"><h3>🔴 買超 <span class="pill">${t[k].buy.length}</span></h3><div class="tscroll">${trustTable(t[k].buy,'buy')}</div></div>
     <div class="box" style="margin-bottom:14px"><h3>🟢 賣超 <span class="pill">${t[k].sell.length}</span></h3><div class="tscroll">${trustTable(t[k].sell,'sell')}</div></div>
   </div>`).join('');
@@ -468,47 +502,85 @@ function renderInst(t, who, icon){
 const CO_SHOW = 30;   // 共同買超先列前 30 檔，其餘收進「顯示其餘」
 function coRows(list, kind, from){
   const cls = kind==='buy'?'buy':'sell';
-  const rk = n => n ? `<span class="rk2">排行第 ${n} 名</span>` : '';
   return list.map((r,i)=>`<tr>
       <td class="num">${from+i+1}</td>
       <td>${esc(r.name)}<span class="pill"> ${r.ticker}・${r.market}</span><span class="rk2">收盤 ${r.close ?? '—'}・漲跌 ${esc(r.chg)||'—'}</span></td>
-      <td class="num ${cls}">${r.f_lots.toLocaleString()}${rk(r.f_rank)}</td>
-      <td class="num ${cls}">${r.t_lots.toLocaleString()}${rk(r.t_rank)}</td>
+      <td class="num ${cls}">${r.f_lots.toLocaleString()}</td>
+      <td class="num ${cls}">${r.t_lots.toLocaleString()}</td>
       <td class="num ${cls}" style="font-weight:600">${r.amount!=null?r.amount.toFixed(2)+' 億':'—'}${r.pct_vol!=null?`<span class="rk2">占成交量 ${Math.abs(r.pct_vol)}%</span>`:''}</td>
-      <td class="wrap">${etfChips(r.etfs)}</td>
+      ${D.synced?`<td class="wrap">${etfChips(r.etfs)}</td>`:''}
     </tr>`).join('');
 }
 function coTable(list, kind){
   const word = kind==='buy' ? '買超' : '賣超';
-  if(!list.length) return `<div class="empty">— 今日沒有外資、投信同時${word}的個股 —</div>`;
+  if(!list.length) return `<div class="empty">— ${md(D.inst)} 沒有外資、投信同時${word}的個股 —</div>`;
   const head = `<thead><tr>
       <th class="num">#</th><th>個股</th><th class="num">🌏 外資(張)</th><th class="num">🏦 投信(張)</th>
-      <th class="num">合計約</th><th>主動 ETF 同向</th></tr></thead>`;
+      <th class="num">合計約</th>${D.synced?'<th>主動 ETF 同向</th>':''}</tr></thead>`;
   const rest = list.slice(CO_SHOW);
   return `<div class="tscroll"><table>${head}<tbody>${coRows(list.slice(0,CO_SHOW), kind, 0)}</tbody></table></div>` +
     (rest.length ? `<details><summary>顯示其餘 ${rest.length} 檔</summary>
       <div class="tscroll"><table>${head}<tbody>${coRows(rest, kind, CO_SHOW)}</tbody></table></div></details>` : '');
 }
 function renderCo(c){
-  const src = c.source==='rank'
-    ? `<div class="baseline">⚠️ 今天抓不到證交所／櫃買的全市場資料，暫用富邦排行（上市＋上櫃各前 50）交集，名單會短很多。系統每小時會再試。</div>`
-    : '';
-  const head = `<h2>👥 外資投信共同買超 <span class="pill">${c.data_date}</span></h2>
-    <div class="sub">同一天外資（不含外資自營商）與投信都買超的個股，依合計金額排序。資料：證交所、櫃買中心三大法人買賣超（全市場）。
-      合計約＝（外資＋投信股數）× 收盤價，是估算；占成交量＝兩者合計 ÷ 當日成交股數。只列 4 位數普通股（排除 ETF、債券 ETF、特別股）。</div>`;
-  if(!c.same_day){
-    return `<div class="card">${head}
-      <div class="baseline">⏳ 外資資料日期（${c.foreign_date||'—'}）與投信（${c.data_date}）不同，等兩邊都更新到同一天才比對。系統每小時會再試。</div></div>`;
-  }
-  return `<div class="card">${head}${src}
+  return `<div class="card">
+    <h2>👥 外資投信共同買超 <span class="pill">${md(c.data_date)}</span></h2>
+    <div class="sub">同一天外資（不含外資自營商）與投信都買超的個股，依合計金額排序。資料：證交所、櫃買中心三大法人買賣超（全市場），當晚是初版，到隔天早上都可能修正。
+      合計約＝（外資＋投信股數）× 收盤價，是估算；占成交量＝兩者合計 ÷ 當日成交股數。只列 4 位數普通股（排除 ETF、債券 ETF、特別股）。</div>
+    ${D.synced?'':`<div class="baseline">⏳ ${lagText()}。日期不同，不標主動 ETF 同向。</div>`}
     <div class="box" style="margin-bottom:14px"><h3>🔴 共同買超 <span class="pill">${c.buy.length} 檔</span></h3>${coTable(c.buy,'buy')}</div>
   </div>
   <div class="card">
-    <h2>👥 外資投信共同賣超 <span class="pill">${c.data_date}</span></h2>
+    <h2>👥 外資投信共同賣超 <span class="pill">${md(c.data_date)}</span></h2>
     <div class="sub">同上，外資與投信同一天都賣超的個股。</div>
     <div class="box" style="margin-bottom:14px"><h3>🟢 共同賣超 <span class="pill">${c.sell.length} 檔</span></h3>${coTable(c.sell,'sell')}</div>
   </div>`;
 }
+
+// ===== 我的產業 =====
+let MINE = 'all';
+const lotCell = n => `<span class="${n>0?'buy':n<0?'sell':''}">${n>0?'+':''}${n.toLocaleString()}</span>`;
+function dayCell(s){
+  const one = (who,n,more) => n ? `${who}${more?'≥':''}${n}` : '';
+  return [one('外',s.f,s.f_more), one('投',s.t,s.t_more)].filter(Boolean).join('<br>') || '—';
+}
+function etfCell(r){
+  const b = r.etf_buy.length, s = r.etf_sell.length;
+  return [b?`<b class="buy">買${b}</b>`:'', s?`<b class="sell">賣${s}</b>`:''].filter(Boolean).join(' ') || '—';
+}
+function mineTable(rows){
+  return `<div class="tscroll"><table class="mine${D.synced?'':' lag'}"><thead>
+    <tr class="gh"><th></th><th colspan="4" class="l">外資投信 ${md(D.inst)}</th><th class="num l">ETF ${md(D.etf)}</th></tr>
+    <tr><th>個股</th><th class="num l">外資</th><th class="num">投信</th><th class="num">連買天數</th><th class="num">占成交量</th><th class="num l">主動ETF 家數</th></tr>
+    </thead><tbody>` + rows.map(r=>{
+      const i = r.inst;
+      const cells = i ? `<td class="num i l">${lotCell(i.f)}</td><td class="num i">${lotCell(i.t)}</td>
+        <td class="num i">${dayCell(i.days)}</td><td class="num i">${i.pct_vol!=null?sgn(i.pct_vol,1)+'%':'—'}</td>`
+        : `<td class="i l" colspan="4"><span class="pill">${D.inst?'沒有三大法人資料（興櫃）':'沒有資料'}</span></td>`;
+      const who = [...r.etf_buy, ...r.etf_sell];
+      return `<tr class="m" data-tk="${r.ticker}"><td>${esc(r.name)}<span class="rk2">${r.ticker}</span></td>${cells}<td class="num l">${etfCell(r)}</td></tr>`+
+        (who.length?`<tr class="e"><td colspan="6">${etfChips(who)}</td></tr>`:'');
+    }).join('') + `</tbody></table></div>`;
+}
+function renderMine(){
+  const gs = DATA.mine, on = gs.filter(g=>MINE==='all'||g.name===MINE);
+  return `<div class="card" id="mineCard">
+    <h2>🎯 我的產業 <span class="pill">外資投信 ${md(D.inst)}・主動 ETF ${etfReady}</span></h2>
+    <div class="sub">外資、投信單位是張。連買天數＝各自連續買超幾天，「外3」是外資連買 3 天，有賣超或不到 1 張就歸零，≥ 表示存檔只到這裡、實際可能更久。占成交量＝（外資＋投信）÷ 當日成交股數，負數是賣超。
+      家數＝${D.etf_total} 檔主動 ETF 當天有幾家買進／賣出。ETF 買進家數多的排前面。</div>
+    ${D.synced?'':`<div class="baseline">⏳ ${lagText()}。左右兩邊不是同一天，不要互相對照（外資投信已調淡）。</div>`}
+    ${lateNote()}
+    <div class="fbar">${[['all','全部',gs.reduce((n,g)=>n+g.rows.length,0)],...gs.map(g=>[g.name,g.name,g.rows.length])]
+      .map(([k,l,n])=>`<button class="fchip ${MINE===k?'on':''}" data-mine="${esc(k)}">${esc(l)}<b>${n}</b></button>`).join('')}</div>
+    ${on.map(g=>`<div class="box mb" style="margin-bottom:14px"><h3>${esc(g.name)} <span class="pill">${g.rows.length} 檔</span></h3>${mineTable(g.rows)}</div>`).join('')}
+  </div>`;
+}
+document.addEventListener('click', ev=>{
+  const b = ev.target.closest('[data-mine]');
+  if(!b) return;
+  MINE = b.dataset.mine;
+  document.getElementById('mineCard').outerHTML = renderMine();
+});
 
 // ===== 分頁建立 =====
 const tabs = document.getElementById('tabs');
@@ -540,6 +612,7 @@ function buildAll(){
     return;
   }
   addTab('🧠 經理人在想什麼', renderAnalysis(), false);
+  if(DATA.mine) addTab('🎯 我的產業', renderMine(), false);
   if(DATA.etfs.length){
     addTab(`📋 各檔明細 <span class="pill">${DATA.etfs.length} 檔</span>`,
            `<div class="esel" id="esel"></div><div id="etfDetail"></div>`, false);

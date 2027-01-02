@@ -9,12 +9,15 @@
   2. 剔除持股（上一份有、現在完全沒持有的）
   3. 今日買入前五名（持有股數增加最多）
   4. 今日賣出前五名（持有股數減少最多）
-另抓富邦 DJ 上市/上櫃投信買賣超一日排行，與 ETF 加減碼交叉比對。
+另抓證交所／櫃買全市場投信、外資買賣超，與同一天的 ETF 加減碼交叉比對（日期不同就停用比對）。
 最後產生一個自包含的網頁儀表板 docs/index.html。
 
 用法：
     python3 etf_tracker.py          # 抓資料 + 產生儀表板
     python3 etf_tracker.py --build  # 只用既有快照重新產生儀表板（不重新抓）
+    python3 etf_tracker.py --backfill-inst 30   # 補抓近 30 個平日的投信／外資（算連買天數用）
+    python3 etf_tracker.py --build --inst-date 2026-12-29 --out /tmp/x
+                                    # 測試用：假裝投信／外資停在某天，輸出到別的資料夾
 """
 
 import os
@@ -22,6 +25,7 @@ import re
 import sys
 import json
 import html
+import time
 import subprocess
 from collections import defaultdict
 from datetime import datetime, timezone, timedelta
@@ -59,11 +63,11 @@ TOP_N = 5
 XY_URL = "https://xiaoyu-etf.pages.dev/data/etf/{etfid}.json"
 # 備援來源：MoneyDJ（單位為「股」，加減碼由本系統自行比對）
 BASE_URL = "https://www.moneydj.com/ETF/X/Basic/Basic0007B.xdjhtm?etfid={etfid}.TW"
-# 法人買賣超一日排行（富邦 DJ）：A=DD 投信、A=D 外資；B=0 上市、B=1 上櫃；C=1 一日
-INST_URL = "https://fubon-ebrokerdj.fbs.com.tw/z/zg/zgk.djhtm?A={a}&B={b}&C=1"
-INSTS = {"trust": ("投信", "DD"), "foreign": ("外資", "D")}   # 存檔資料夾 data/<key>/
-INST_MARKETS = {"twse": ("上市", 0), "tpex": ("上櫃", 1)}
-# 外資投信共同買超用全市場三大法人資料（排行只有前 50，交集會漏掉大半）；抓不到才退回富邦排行交集
+# 投信／外資買賣超：證交所 T86＋櫃買 dailyTrade 全市場資料（富邦 DJ 2026-12-30 起回 410，已移除）
+INST_MARKETS = {"twse": "上市", "tpex": "上櫃"}
+INST_TOP = 50        # 排行每邊列幾名
+INST_LOOKBACK = 10   # 每次執行往回補幾個日曆天的缺漏
+INST_REFRESH = 2     # 幾天內的資料每次都重抓：投信晚上 18:30 是初版，到隔天早上都可能修正
 T86_URL = "https://www.twse.com.tw/rwd/zh/fund/T86?date={ymd}&selectType=ALLBUT0999&response=json"
 TWSE_QUOTE_URL = ("https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX"
                   "?date={ymd}&type=ALLBUT0999&response=json")
@@ -78,6 +82,8 @@ SITE_DIR = os.path.join(ROOT, "docs")        # 產生的儀表板（GitHub Pages
 
 TPE = timezone(timedelta(hours=8))           # 台灣時區
 HIST_DAYS = 20                               # 網頁日期切換可回看的資料日數
+INST_DIR = os.path.join(DATA_DIR, "inst")    # 全市場投信／外資，一天一檔
+MINE_PATH = os.path.join(ROOT, "my_industries.json")   # 「我的產業」名單，直接改這個檔
 PX_DIR = os.path.join(DATA_DIR, "_prices")   # 小宇的每日收盤價/均價（算歷史市值與金額用）
 
 # ---- 抓取與解析 -------------------------------------------------------
@@ -390,15 +396,16 @@ def diff_from_xiaoyu(curr, top_n=5):
     return _pack_diff(added, removed, changes, top_n)
 
 
-def build_consensus(results, threshold=2):
-    """跨 ETF 共同動作：找出同一天有 >=threshold 檔 ETF 做相同方向動作的個股。"""
+def build_consensus(results, date, threshold=2):
+    """跨 ETF 共同動作：找出同一天有 >=threshold 檔 ETF 做相同方向動作的個股。
+    只納入資料日期 = date 的 ETF；還停在前一天的不混進來算家數。"""
     buy_map = defaultdict(list)   # ticker -> [{etfid, fund_name, delta, is_new}]
     sell_map = defaultdict(list)
     names = {}
     has_data = False
 
     for r in results:
-        if r["is_baseline"]:
+        if r["is_baseline"] or r["data_date"] != date:
             continue
         has_data = True
         for c in r["diff"]["changes"]:
@@ -446,6 +453,7 @@ def build_consensus(results, threshold=2):
 
     return {
         "has_data": has_data,
+        "data_date": date,
         "threshold": threshold,
         "buy": collect(buy_map, "is_new"),
         "sell": collect(sell_map, "is_removed"),
@@ -453,119 +461,13 @@ def build_consensus(results, threshold=2):
     }
 
 
-# ---- 法人買賣超（富邦 DJ：投信、外資）-------------------------------
-
-INST_DATE_RE = re.compile(r"日期：(\d{1,2})/(\d{1,2})")
-INST_ROW_RE = re.compile(
-    r"Link2Stk\('([^']+)'\)\">([^<]+)</a></td>\s*"
-    r"<td class=\"t3n1\">([-\d,]+)</td>\s*"
-    r"<td class=\"t3n1\">([\d.,]+)</td>\s*"
-    r"<td class=\"t3\w+\">([^<]*)</td>",
-    re.S | re.I,
-)
-
-
-def fetch_inst_market(kind, key):
-    """抓一個法人、一個市場的買賣超一日排行，回傳 (資料日期, {buy, sell})。
-    網頁買超/賣超兩欄交錯排列，以超張數正負號分邊；投信、外資頁面格式相同。"""
-    who, a = INSTS[kind]
-    label, b = INST_MARKETS[key]
-    text = curl_bytes(INST_URL.format(a=a, b=b)).decode("cp950", errors="replace")
-    m = INST_DATE_RE.search(text)
-    if not m:
-        raise RuntimeError(f"{who}{label}：找不到資料日期")
-    # 網頁只給月/日，年份用台灣今天推（跨年時月份比今天大 → 去年）
-    now = datetime.now(TPE)
-    mon, day = int(m.group(1)), int(m.group(2))
-    year = now.year - 1 if (mon, day) > (now.month, now.day) else now.year
-    data_date = f"{year}-{mon:02d}-{day:02d}"
-    buy, sell = [], []
-    for code, raw, lots, close, chg in INST_ROW_RE.findall(text):
-        name = html.unescape(raw).strip()
-        if name.startswith(code):
-            name = name[len(code):]
-        row = {"ticker": code, "name": name.strip(),
-               "lots": int(lots.replace(",", "")),
-               "close": float(close.replace(",", "")),
-               "chg": chg.strip()}
-        (buy if row["lots"] > 0 else sell).append(row)
-    if not buy and not sell:
-        raise RuntimeError(f"{who}{label}：解析不到任何排行（網頁結構可能改了）")
-    for lst in (buy, sell):
-        for i, r in enumerate(lst, 1):
-            r["rank"] = i
-    return data_date, {"buy": buy, "sell": sell}
-
-
-def update_inst(kind, fetch=True):
-    """抓上市+上櫃某法人買賣超，依資料日期存 data/<kind>/<日期>.json；回傳最新一份。"""
-    who, _ = INSTS[kind]
-    folder = os.path.join(DATA_DIR, kind)
-    if fetch:
-        snap = {}
-        for key, (label, _) in INST_MARKETS.items():
-            try:
-                d, data = fetch_inst_market(kind, key)
-                snap.setdefault("data_date", d)
-                if d != snap["data_date"]:
-                    raise RuntimeError(f"{who}{label}日期 {d} 與另一市場 {snap['data_date']} 不一致")
-                snap[key] = data
-                print(f"  ✅ {who}{label} {d}：買超 {len(data['buy'])}、賣超 {len(data['sell'])}",
-                      flush=True)
-            except Exception as e:
-                print(f"  ⚠️  {who}{label} 失敗：{e}", file=sys.stderr)
-        if all(k in snap for k in INST_MARKETS):   # 兩市場都成功才存，避免存半份
-            os.makedirs(folder, exist_ok=True)
-            with open(os.path.join(folder, f"{snap['data_date']}.json"), "w",
-                      encoding="utf-8") as f:
-                json.dump(snap, f, ensure_ascii=False, indent=2)
-    if not os.path.isdir(folder):
-        return None
-    dates = sorted(f[:-5] for f in os.listdir(folder) if f.endswith(".json"))
-    if not dates:
-        return None
-    with open(os.path.join(folder, f"{dates[-1]}.json"), encoding="utf-8") as f:
-        return json.load(f)
-
-
-def etf_acts(results, date):
-    """資料日期 = date 的 ETF 當天加減碼，回傳 (同日 ETF 清單, {代號: [各 ETF 動作]})。"""
-    same_day = [r for r in results if not r["is_baseline"] and r["data_date"] == date]
-    acts = defaultdict(list)
-    for r in same_day:
-        for c in r["diff"]["changes"]:
-            acts[c["ticker"]].append({
-                "fund_name": r["fund_name"], "delta": c["delta"],
-                "is_new": c.get("is_new", False),
-                "is_removed": c.get("is_removed", False)})
-    for lst in acts.values():
-        lst.sort(key=lambda e: abs(e["delta"]), reverse=True)
-    return same_day, acts
-
-
-def build_inst_cross(snap, results):
-    """法人買賣超 × 主動 ETF 加減碼交叉：只拿資料日期與該法人排行同一天的 ETF 比。
-    在每筆排行上掛 etfs（哪幾檔 ETF 當天也有動作），並整理同向清單。"""
-    same_day, acts = etf_acts(results, snap["data_date"])
-    cross = {"buy": [], "sell": []}
-    for key, (label, _) in INST_MARKETS.items():
-        for side in ("buy", "sell"):
-            for row in snap[key][side]:
-                lst = acts.get(row["ticker"], [])
-                row["etfs"] = sorted(lst, key=lambda e: abs(e["delta"]), reverse=True)
-                same = [e for e in lst if (e["delta"] > 0) == (side == "buy")]
-                if same:
-                    cross[side].append({**row, "market": label, "etfs": same})
-    for side in cross:
-        cross[side].sort(key=lambda x: (len(x["etfs"]), abs(x["lots"])), reverse=True)
-    snap["cross"] = cross
-    snap["etf_same_day"] = [r["etfid"] for r in same_day]
-    snap["etf_other_day"] = [f"{r['etfid']}({r['data_date']})" for r in results
-                             if r not in same_day]
-    return snap
-
+# ---- 投信／外資買賣超（證交所＋櫃買，全市場）-------------------------
 
 STOCK_RE = re.compile(r"[1-9]\d{3}")   # 4 位數普通股（排除 ETF／債券 ETF／特別股）
+
+
+class NoInstData(Exception):
+    """當天沒有資料：休市，或還沒公布。"""
 
 
 def _num(x):
@@ -575,20 +477,50 @@ def _num(x):
         return None
 
 
-def fetch_full_inst(date):
-    """全市場外資（不含外資自營商）＋投信買賣超與收盤價、成交量（單位：股）。
-    上市＝證交所 T86＋MI_INDEX，上櫃＝櫃買 dailyTrade＋dailyQuotes；任一份失敗就整個 raise。"""
+def _lots(shares):
+    return round(shares / 1000)
+
+
+def fetch_full_inst(date, quotes=True):
+    """全市場外資（不含外資自營商）＋投信買賣超，quotes=True 另附收盤價、漲跌、成交量（單位：股）。
+    上市＝證交所 T86＋MI_INDEX，上櫃＝櫃買 dailyTrade＋dailyQuotes；任一份失敗就整個 raise，不存半份。"""
     y, m, d = date.split("-")
     ymd, roc = y + m + d, f"{int(y) - 1911}/{m}/{d}"
     out = {}
+
+    def add(tk, name, market, f=0, t=0):
+        return out.setdefault(tk, {"name": name, "market": market, "f": f, "t": t,
+                                   "close": None, "vol": None, "chg": ""})
+
     j = json.loads(curl_bytes(T86_URL.format(ymd=ymd)))
-    if j.get("stat") != "OK" or j.get("date") != ymd:
-        raise RuntimeError(f"證交所 T86 {date}：{j.get('stat')}（資料日 {j.get('date')}）")
+    if j.get("stat") != "OK":
+        if "沒有符合條件" in str(j.get("stat")):
+            raise NoInstData(date)
+        raise RuntimeError(f"證交所 T86 {date}：{j.get('stat')}")
+    if j.get("date") != ymd:
+        raise RuntimeError(f"證交所 T86 要 {date}，回傳資料日 {j.get('date')}")
     f = j["fields"]
     fi, ti = f.index("外陸資買賣超股數(不含外資自營商)"), f.index("投信買賣超股數")
     for r in j["data"]:
-        out[r[0].strip()] = {"name": r[1].strip(), "market": "上市",
-                             "f": int(_num(r[fi])), "t": int(_num(r[ti]))}
+        add(r[0].strip(), r[1].strip(), "上市", int(_num(r[fi])), int(_num(r[ti])))
+
+    # 上櫃：欄位名稱重複，只能依位置取。4＝外資及陸資(不含外資自營商)、13＝投信、
+    # 7＝外資自營商、22＝自營商合計、23＝三大法人合計 → 用加總對得上當結構檢查
+    j = json.loads(curl_bytes(TPEX_INST_URL.format(y=y, m=m, d=d)))
+    t0 = (j.get("tables") or [{}])[0]
+    if t0.get("date") != roc:
+        raise RuntimeError(f"櫃買三大法人要 {date}，回傳資料日 {t0.get('date')}")
+    if not t0.get("data"):
+        raise NoInstData(date)
+    for r in t0["data"]:
+        v = [_num(x) for x in r[2:24]]
+        if None in v or len(v) != 22 or v[2] + v[5] + v[11] + v[20] != v[21]:
+            raise RuntimeError(f"櫃買三大法人欄位對不上（網頁結構可能改了）：{r[:3]}")
+        add(r[0].strip(), r[1].strip(), "上櫃", int(v[2]), int(v[11]))
+    if not quotes:
+        return out
+
+    # 收盤行情：當天沒有法人進出的普通股也補一筆 0，才分得出「沒買賣」和「沒有資料（興櫃）」
     q = json.loads(curl_bytes(TWSE_QUOTE_URL.format(ymd=ymd)))
     tbl = next((t for t in q.get("tables", []) if "收盤價" in t.get("fields", [])), None)
     if not tbl:
@@ -597,21 +529,11 @@ def fetch_full_inst(date):
     ci, vi, si, di = (f.index("收盤價"), f.index("成交股數"),
                       f.index("漲跌(+/-)"), f.index("漲跌價差"))
     for r in tbl["data"]:
-        if r[0] in out:
+        tk = r[0].strip()
+        if tk in out or STOCK_RE.fullmatch(tk):
             sign = "-" if "-" in r[si] else ("+" if "+" in r[si] else "")
-            out[r[0]].update(close=_num(r[ci]), vol=_num(r[vi]), chg=sign + r[di].strip())
-    # 上櫃：欄位名稱重複，只能依位置取。4＝外資及陸資(不含外資自營商)、13＝投信、
-    # 7＝外資自營商、22＝自營商合計、23＝三大法人合計 → 用加總對得上當結構檢查
-    j = json.loads(curl_bytes(TPEX_INST_URL.format(y=y, m=m, d=d)))
-    t0 = (j.get("tables") or [{}])[0]
-    if t0.get("date") != roc or not t0.get("data"):
-        raise RuntimeError(f"櫃買三大法人 {date}：資料日 {t0.get('date')}")
-    for r in t0["data"]:
-        v = [_num(x) for x in r[2:24]]
-        if None in v or len(v) != 22 or v[2] + v[5] + v[11] + v[20] != v[21]:
-            raise RuntimeError(f"櫃買三大法人欄位對不上（網頁結構可能改了）：{r[:3]}")
-        out[r[0].strip()] = {"name": r[1].strip(), "market": "上櫃",
-                             "f": int(v[2]), "t": int(v[11])}
+            add(tk, r[1].strip(), "上市").update(close=_num(r[ci]), vol=_num(r[vi]),
+                                                chg=sign + r[di].strip())
     q = json.loads(curl_bytes(TPEX_QUOTE_URL.format(y=y, m=m, d=d)))
     tbl = next((t for t in q.get("tables", []) if t.get("date") == roc), None)
     if not tbl:
@@ -619,86 +541,212 @@ def fetch_full_inst(date):
     f = tbl["fields"]
     ci, vi, di = f.index("收盤"), f.index("成交股數"), f.index("漲跌")
     for r in tbl["data"]:
-        if r[0] in out and out[r[0]]["market"] == "上櫃":
-            out[r[0]].update(close=_num(r[ci]), vol=_num(r[vi]), chg=r[di].strip())
+        tk = r[0].strip()
+        if tk in out or STOCK_RE.fullmatch(tk):
+            add(tk, r[1].strip(), "上櫃").update(close=_num(r[ci]), vol=_num(r[vi]),
+                                                chg=r[di].strip())
     return out
 
 
-def co_from_full(full, date):
-    co = {"data_date": date, "source": "full", "buy": [], "sell": []}
-    for tk, x in full.items():
-        if not STOCK_RE.fullmatch(tk):
+def list_inst_dates():
+    if not os.path.isdir(INST_DIR):
+        return []
+    return sorted(f[:-5] for f in os.listdir(INST_DIR) if f.endswith(".json"))
+
+
+INST_COLS = ("name", "market", "f", "t", "close", "vol", "chg")
+
+
+def save_inst(date, full):
+    """一檔一列存成陣列（欄位順序＝INST_COLS），比每列重複欄位名省一半以上。"""
+    os.makedirs(INST_DIR, exist_ok=True)
+    rows = ",\n".join(f"{json.dumps(tk)}:" + json.dumps([x[c] for c in INST_COLS], ensure_ascii=False,
+                                                       separators=(",", ":"))
+                      for tk, x in sorted(full.items()))
+    with open(os.path.join(INST_DIR, f"{date}.json"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(f'{{"data_date":"{date}","cols":{json.dumps(INST_COLS)},"rows":{{\n{rows}\n}}}}\n')
+
+
+def load_inst(date):
+    with open(os.path.join(INST_DIR, f"{date}.json"), encoding="utf-8") as f:
+        return {tk: dict(zip(INST_COLS, r)) for tk, r in json.load(f)["rows"].items()}
+
+
+def update_inst(days=INST_LOOKBACK, quotes=True, pause=3):
+    """補齊最近 days 個日曆天裡還沒存的平日，並重抓 INST_REFRESH 天內的（會修正）。
+    某天失敗不影響其他天，已存的舊檔也不會被弄壞，下次執行會再補。"""
+    have = set(list_inst_dates())
+    today = datetime.now(TPE).date()
+    asked = False
+    for i in range(days, -1, -1):
+        day = today - timedelta(days=i)
+        date = day.isoformat()
+        if day.weekday() >= 5 or (date in have and not (quotes and i <= INST_REFRESH)):
             continue
-        fl, tl = round(x["f"] / 1000), round(x["t"] / 1000)
-        side = "buy" if fl > 0 and tl > 0 else "sell" if fl < 0 and tl < 0 else None
-        if not side:
-            continue
-        close, vol = x.get("close"), x.get("vol")
-        co[side].append({
-            "ticker": tk, "name": x["name"], "market": x["market"],
-            "close": close, "chg": x.get("chg", ""), "f_lots": fl, "t_lots": tl,
-            "amount": round((x["f"] + x["t"]) * close / 1e8, 2) if close else None,
-            "pct_vol": round((x["f"] + x["t"]) / vol * 100, 1) if vol else None})
-    return co
-
-
-def co_from_rank(foreign, trust):
-    """備援：富邦兩份排行（上市＋上櫃各前 50）同方向都上榜的個股。"""
-    co = {"data_date": trust["data_date"], "source": "rank", "buy": [], "sell": []}
-    for key, (label, _) in INST_MARKETS.items():
-        for side in ("buy", "sell"):
-            tmap = {r["ticker"]: r for r in trust[key][side]}
-            for f in foreign[key][side]:
-                t = tmap.get(f["ticker"])
-                if not t or not STOCK_RE.fullmatch(f["ticker"]):
-                    continue
-                co[side].append({
-                    "ticker": f["ticker"], "name": f["name"], "market": label,
-                    "close": f["close"], "chg": f["chg"],
-                    "f_lots": f["lots"], "f_rank": f["rank"],
-                    "t_lots": t["lots"], "t_rank": t["rank"],
-                    "amount": round((f["lots"] + t["lots"]) * f["close"] / 1e5, 2),
-                    "pct_vol": None})
-    return co
-
-
-def build_co(foreign, trust, results, fetch=True):
-    """外資 × 投信 共同買超／賣超（同一天、同方向），依資料日期存 data/co/<日期>.json。
-    主來源：證交所＋櫃買全市場三大法人；失敗才用富邦排行前 50 交集（名單會短很多）。
-    金額＝（外資＋投信股數）× 收盤價，只是估算；排除 ETF／債券 ETF／特別股，只留 4 位數普通股。"""
-    if not trust:
-        return None
-    date = trust["data_date"]
-    folder = os.path.join(DATA_DIR, "co")
-    path = os.path.join(folder, f"{date}.json")
-    co = None
-    if os.path.exists(path):
-        with open(path, encoding="utf-8") as f:
-            co = json.load(f)
-    if fetch and (not co or co.get("source") != "full"):   # 已有全市場版就不重抓
+        if asked:
+            time.sleep(pause)   # 證交所對連續請求敏感，慢慢來
+        asked = True
         try:
-            co = co_from_full(fetch_full_inst(date), date)
-            print(f"  ✅ 全市場共同買超 {date}：買 {len(co['buy'])}、賣 {len(co['sell'])}", flush=True)
+            full = fetch_full_inst(date, quotes=quotes)
+            save_inst(date, full)
+            print(f"  ✅ 投信／外資 {date}：{len(full)} 檔", flush=True)
+        except NoInstData:
+            print(f"  ·  {date} 沒有資料（休市或尚未公布）", flush=True)
         except Exception as e:
-            print(f"  ⚠️  全市場三大法人失敗，改用富邦排行交集：{e}", file=sys.stderr)
-            if foreign and foreign["data_date"] == date:
-                co = co_from_rank(foreign, trust)
-        if co:
-            os.makedirs(folder, exist_ok=True)
-            with open(path, "w", encoding="utf-8") as f:
-                json.dump(co, f, ensure_ascii=False, indent=2)
-    if not co:   # 沒存檔、也沒得抓（例如外資排行還停在前一天）
-        if not foreign or foreign["data_date"] != date:
-            return {"data_date": date, "foreign_date": (foreign or {}).get("data_date"),
-                    "same_day": False, "buy": [], "sell": []}
-        co = co_from_rank(foreign, trust)
-    co["same_day"] = True
-    _, acts = etf_acts(results, date)   # ETF 動作每次現算（ETF 可能比法人晚更新）
+            print(f"  ⚠️  投信／外資 {date} 失敗：{e}", file=sys.stderr)
+
+
+def rank_from_full(full, date, col):
+    """某法人（col＝f 外資／t 投信）上市、上櫃各買超前 50、賣超前 50。"""
+    snap = {"data_date": date}
+    for key, label in INST_MARKETS.items():
+        rows = [{"ticker": tk, "name": x["name"], "lots": _lots(x[col]),
+                 "close": x["close"], "chg": x["chg"], "_s": x[col]}
+                for tk, x in full.items() if x["market"] == label]
+        snap[key] = {
+            "buy": sorted((r for r in rows if r["lots"] > 0), key=lambda r: -r["_s"])[:INST_TOP],
+            "sell": sorted((r for r in rows if r["lots"] < 0), key=lambda r: r["_s"])[:INST_TOP]}
+        for lst in snap[key].values():
+            for i, r in enumerate(lst, 1):
+                r["rank"] = i
+                del r["_s"]
+    return snap
+
+
+def etf_acts(results, date):
+    """資料日期 = date 的 ETF 當天加減碼，回傳 {代號: [各 ETF 動作]}，依變化量大到小。"""
+    acts = defaultdict(list)
+    for r in results:
+        if r["is_baseline"] or r["data_date"] != date:
+            continue
+        for c in r["diff"]["changes"]:
+            acts[c["ticker"]].append({
+                "fund_name": r["fund_name"], "delta": c["delta"],
+                "is_new": c.get("is_new", False),
+                "is_removed": c.get("is_removed", False)})
+    for lst in acts.values():
+        lst.sort(key=lambda e: abs(e["delta"]), reverse=True)
+    return acts
+
+
+def build_dates(results, inst_date):
+    """各區塊的資料日期。synced＝投信／外資與主動 ETF 是同一天；不是同一天就不做任何交叉比對。"""
+    live = [r for r in results if not r["is_baseline"]]
+    etf = max((r["data_date"] for r in live), default=None)
+    return {"etf": etf, "inst": inst_date, "synced": bool(etf) and etf == inst_date,
+            "etf_total": len(live), "etf_ready": sum(r["data_date"] == etf for r in live),
+            "etf_late": [{"name": r["fund_name"], "etfid": r["etfid"], "date": r["data_date"]}
+                         for r in live if r["data_date"] != etf]}
+
+
+def add_cross(snap, acts):
+    """法人買賣超 × 主動 ETF 加減碼（呼叫前要先確定同一天）：每筆掛 etfs，並整理同向清單。"""
+    cross = {"buy": [], "sell": []}
+    for key, label in INST_MARKETS.items():
+        for side in cross:
+            for row in snap[key][side]:
+                row["etfs"] = acts.get(row["ticker"], [])
+                same = [e for e in row["etfs"] if (e["delta"] > 0) == (side == "buy")]
+                if same:
+                    cross[side].append({**row, "market": label, "etfs": same})
+    for lst in cross.values():
+        lst.sort(key=lambda x: (len(x["etfs"]), abs(x["lots"])), reverse=True)
+    snap["cross"] = cross
+
+
+def pct_vol(x):
+    """（外資＋投信）買賣超占當日成交量 %；沒有成交量就回 None。"""
+    return round((x["f"] + x["t"]) / x["vol"] * 100, 1) if x["vol"] else None
+
+
+def build_co(full, date, acts=None):
+    """外資 × 投信 共同買超／賣超（同一天、同方向），只留 4 位數普通股。
+    金額＝（外資＋投信股數）× 收盤價，只是估算。acts＝None 表示 ETF 不是同一天，不掛 ETF 動作。"""
+    co = {"data_date": date, "buy": [], "sell": []}
+    for tk, x in full.items():
+        fl, tl = _lots(x["f"]), _lots(x["t"])
+        side = "buy" if fl > 0 and tl > 0 else "sell" if fl < 0 and tl < 0 else None
+        if not side or not STOCK_RE.fullmatch(tk):
+            continue
+        row = {"ticker": tk, "name": x["name"], "market": x["market"],
+               "close": x["close"], "chg": x["chg"], "f_lots": fl, "t_lots": tl,
+               "amount": round((x["f"] + x["t"]) * x["close"] / 1e8, 2) if x["close"] else None,
+               "pct_vol": pct_vol(x)}
+        if acts is not None:
+            row["etfs"] = [e for e in acts.get(tk, []) if (e["delta"] > 0) == (side == "buy")]
+        co[side].append(row)
     for side in ("buy", "sell"):
-        for r in co[side]:
-            r["etfs"] = [e for e in acts.get(r["ticker"], []) if (e["delta"] > 0) == (side == "buy")]
         co[side].sort(key=lambda x: abs(x["amount"] or 0), reverse=True)
     return co
+
+
+def buy_streaks(tickers, inst_date):
+    """外資、投信各自連續買超幾天（從 inst_date 往回數，買超不到 1 張就斷）。
+    回傳 {代號: {f: 天數, t: 天數, f_more/t_more: 還沒斷但資料只到這裡}}。
+    ETF 有快照、投信外資卻沒存到的那天算缺漏，數到那裡為止，不跳過去接著數。"""
+    dates = [d for d in list_inst_dates() if d <= inst_date]
+    traded = {d for e in ETFS for d in list_snapshot_dates(e)}
+    usable = []
+    for d in reversed(dates):
+        if usable and any(d < t < usable[-1] for t in traded):
+            break
+        usable.append(d)
+    out = {tk: {"f": 0, "t": 0, "f_more": True, "t_more": True} for tk in tickers}
+    for d in usable:
+        full = load_inst(d)
+        for tk, s in out.items():
+            for c in ("f", "t"):
+                if s[c + "_more"]:
+                    if _lots(full.get(tk, {}).get(c, 0)) > 0:
+                        s[c] += 1
+                    else:
+                        s[c + "_more"] = False
+        if not any(s["f_more"] or s["t_more"] for s in out.values()):
+            break
+    return out
+
+
+def build_mine(results, full, dates):
+    """「我的產業」籌碼表。投信外資與主動 ETF 各用自己的日期，網頁分兩組標示、不互相比對。"""
+    if not os.path.exists(MINE_PATH):
+        return None
+    with open(MINE_PATH, encoding="utf-8") as f:
+        groups = json.load(f)["groups"]
+    acts = etf_acts(results, dates["etf"])
+    streaks = buy_streaks({tk for g in groups for tk in g["stocks"]}, dates["inst"]) if full else {}
+    out = []
+    for g in groups:
+        rows = []
+        for tk, name in g["stocks"].items():
+            row = {"ticker": tk, "name": name, "inst": None,
+                   "etf_buy": [e for e in acts.get(tk, []) if e["delta"] > 0],
+                   "etf_sell": [e for e in acts.get(tk, []) if e["delta"] < 0]}
+            x = (full or {}).get(tk)
+            if x:   # 興櫃沒有三大法人資料 → inst 留 None
+                row["inst"] = {"f": _lots(x["f"]), "t": _lots(x["t"]), "pct_vol": pct_vol(x),
+                               "days": streaks[tk]}
+            rows.append(row)
+        rows.sort(key=lambda r: (len(r["etf_buy"]), -len(r["etf_sell"])), reverse=True)
+        out.append({"name": g["name"], "rows": rows})
+    return out
+
+
+def build_inst_blocks(results, inst_date=None):
+    """投信、外資、共同買超、我的產業四個區塊。inst_date 可指定（測試用），預設用最新一天。"""
+    have = [d for d in list_inst_dates() if not inst_date or d <= inst_date]
+    date = have[-1] if have else None
+    dates = build_dates(results, date)
+    full = load_inst(date) if date else None
+    out = {"dates": dates, "trust": None, "foreign": None, "co": None,
+           "mine": build_mine(results, full, dates)}
+    if full:
+        acts = etf_acts(results, date) if dates["synced"] else None
+        for kind, col in (("trust", "t"), ("foreign", "f")):
+            out[kind] = rank_from_full(full, date, col)
+            if acts is not None:
+                add_cross(out[kind], acts)
+        out["co"] = build_co(full, date, acts)
+    return out
 
 
 # ---- 主流程 -----------------------------------------------------------
@@ -870,8 +918,16 @@ def main():
     if "--export" in sys.argv:
         export_archive()
         return
+    def opt(name):
+        return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else None
+    if opt("--backfill-inst"):
+        update_inst(days=int(opt("--backfill-inst")) * 7 // 5 + 1, quotes=False)
+        return
     fetch = "--build" not in sys.argv
-    os.makedirs(SITE_DIR, exist_ok=True)
+    inst_date, site_dir = opt("--inst-date"), opt("--out") or SITE_DIR
+    if inst_date and site_dir == SITE_DIR:
+        sys.exit("--inst-date 是測試用，要搭配 --out 輸出到別的資料夾，免得蓋掉正式網頁")
+    os.makedirs(site_dir, exist_ok=True)
     results = []
     for etfid in ETFS:
         try:
@@ -880,21 +936,18 @@ def main():
         except Exception as e:  # 單檔失敗不影響其他檔
             print(f"  ⚠️  {etfid} 失敗：{e}", file=sys.stderr)
 
-    inst = {}
-    for kind, (who, _) in INSTS.items():
-        print(f"[{'抓取' if fetch else '讀取'}] {who}買賣超 ...", flush=True)
-        try:
-            snap = update_inst(kind, fetch=fetch)
-            if snap:
-                inst[kind] = build_inst_cross(snap, results)
-        except Exception as e:  # 法人排行失敗不影響 ETF 部分
-            print(f"  ⚠️  {who}買賣超失敗：{e}", file=sys.stderr)
-    trust, foreign = inst.get("trust"), inst.get("foreign")
+    if fetch:
+        print("[抓取] 投信／外資買賣超 ...", flush=True)
+        update_inst()
     try:
-        co = build_co(foreign, trust, results, fetch=fetch)
-    except Exception as e:
-        co = None
-        print(f"  ⚠️  共同買超失敗：{e}", file=sys.stderr)
+        blocks = build_inst_blocks(results, inst_date)
+    except Exception as e:  # 投信外資失敗不影響 ETF 部分
+        print(f"  ⚠️  投信／外資區塊失敗：{e}", file=sys.stderr)
+        blocks = {"dates": build_dates(results, None), "trust": None, "foreign": None,
+                  "co": None, "mine": None}
+    dates = blocks["dates"]
+    if not dates["synced"]:
+        print(f"  ⏳ 投信／外資 {dates['inst']} 與 ETF {dates['etf']} 不同天，交叉比對停用", flush=True)
 
     # 每列標「追蹤的 ETF 中，今天有幾檔加碼/減碼這檔」（小宇的 買N / 賣N）
     # （依資料日期分開算，切到舊日期時也正確）
@@ -911,7 +964,7 @@ def main():
                 row["nbuy"], row["nsell"] = nbuy[k], nsell[k]
 
     generated_at = datetime.now(TPE).strftime("%Y-%m-%d %H:%M")
-    consensus = build_consensus(results)
+    consensus = build_consensus(results, dates["etf"])
     # 共同動作算完後，把每檔完整 changes 從 payload 移除，保持檔案精簡
     for r in results:
         r["diff"].pop("changes", None)
@@ -926,23 +979,24 @@ def main():
     # 網頁依估算規模排序（大到小），沒估到的放最後
     results.sort(key=lambda r: -(r.get("aum") or 0))
     payload = {"generated_at": generated_at, "consensus": consensus, "etfs": results,
-               "trust": trust, "foreign": foreign, "co": co, "top": top, "analysis": analysis.load_recent(HIST_DAYS)}
+               **blocks, "top": top, "analysis": analysis.load_recent(HIST_DAYS)}
 
     # 存一份 JSON 方便除錯 / 之後做 API
-    with open(os.path.join(SITE_DIR, "data.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(site_dir, "data.json"), "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
 
     # 產生自包含儀表板
     from dashboard import render
     html_out = render(payload)
-    with open(os.path.join(SITE_DIR, "index.html"), "w", encoding="utf-8") as f:
+    with open(os.path.join(site_dir, "index.html"), "w", encoding="utf-8") as f:
         f.write(html_out)
 
     # 每次都輸出完整 CSV 封存（可從網站下載、供人工比對）
-    export_archive()
+    if site_dir == SITE_DIR:
+        export_archive()
 
     print(f"\n✅ 完成！產生於 {generated_at}")
-    print(f"   儀表板：{os.path.join(SITE_DIR, 'index.html')}")
+    print(f"   儀表板：{os.path.join(site_dir, 'index.html')}")
     for r in results:
         tag = "（首次建立基準）" if r["is_baseline"] else f"（對比 {r['prev_date']}）"
         d = r["diff"]
