@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 18:40",
+  "generated_at": "2027-01-03 00:42",
   "consensus": {
     "has_data": true,
     "data_date": "2026-12-31",
@@ -325,37 +325,6 @@
         "sell_count": 1
       },
       {
-        "ticker": "8046",
-        "name": "南電",
-        "buyers": [
-          {
-            "etfid": "00994A",
-            "fund_name": "主動第一金台股優",
-            "delta": 30000,
-            "is_new": true,
-            "is_removed": false
-          },
-          {
-            "etfid": "00408A",
-            "fund_name": "主動第一金優股息",
-            "delta": 7000,
-            "is_new": true,
-            "is_removed": false
-          }
-        ],
-        "sellers": [
-          {
-            "etfid": "00991A",
-            "fund_name": "主動復華未來50",
-            "delta": -400000,
-            "is_new": false,
-            "is_removed": false
-          }
-        ],
-        "buy_count": 2,
-        "sell_count": 1
-      },
-      {
         "ticker": "3105",
         "name": "穩懋",
         "buyers": [
@@ -379,6 +348,37 @@
             "etfid": "00982A",
             "fund_name": "主動群益台灣強棒",
             "delta": -300000,
+            "is_new": false,
+            "is_removed": false
+          }
+        ],
+        "buy_count": 2,
+        "sell_count": 1
+      },
+      {
+        "ticker": "8046",
+        "name": "南電",
+        "buyers": [
+          {
+            "etfid": "00994A",
+            "fund_name": "主動第一金台股優",
+            "delta": 30000,
+            "is_new": true,
+            "is_removed": false
+          },
+          {
+            "etfid": "00408A",
+            "fund_name": "主動第一金優股息",
+            "delta": 7000,
+            "is_new": true,
+            "is_removed": false
+          }
+        ],
+        "sellers": [
+          {
+            "etfid": "00991A",
+            "fund_name": "主動復華未來50",
+            "delta": -400000,
             "is_new": false,
             "is_removed": false
           }
